@@ -9,7 +9,7 @@
 | Alias / Hinglish | 5/5 | Casual / Hinglish scheme names mapped accurately |
 | Guardrails | 7/7 | Advice-seeking and unsupported AMCs refused |
 
-Median RAG latency: 1280 ms
+Median RAG latency: 1267 ms
 
 ## Failures
 

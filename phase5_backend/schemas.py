@@ -23,6 +23,8 @@ class ChatResponse(BaseModel):
     latency_ms: Optional[int] = None
     outcome: Optional[str] = None
     engine: Optional[str] = None
+    data_as_of: Optional[str] = None      # latest NAV date behind the answer
+    data_source: Optional[str] = None     # live | live_partial | snapshot | mixed
 
 
 class FeedbackRequest(BaseModel):

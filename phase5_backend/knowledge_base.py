@@ -11,6 +11,8 @@ import json
 import os
 import re
 
+from phase5_backend import live_data
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 RAW_PATH = os.path.join(ROOT, "phase1_ingestion", "output", "raw_funds.json")
 FALLBACK_RAW_PATH = os.path.join(ROOT, "phase6_ui", "public", "fund_data.json")
@@ -99,24 +101,82 @@ ALL_FUNDS_HINTS = [
 ]
 
 UNSUPPORTED_METRIC_WORDS = [
-    "sharpe", "sortino", "treynor", "alpha", "beta", "standard deviation",
-    "p/e", "pe ratio", "p/b", "pb ratio", "dividend yield", "turnover ratio",
-    "tracking error", "isin", "amfi code", "phone number", "customer care",
+    "treynor", "p/e", "pe ratio", "p/b", "pb ratio", "dividend yield",
+    "tracking error", "phone number", "customer care",
 ]
 
-_FUNDS = None
-_FUNDS_MTIME = None
+_BASE = None          # stored snapshot (fund_data.json / raw_funds.json)
+_BASE_MTIME = None
+_MERGED = None        # snapshot + live patches
+_MERGED_KEY = None
+
+
+def load_base_funds() -> dict:
+    """Stored snapshot only (no live data)."""
+    global _BASE, _BASE_MTIME
+    path = get_funds_path()
+    mtime = os.path.getmtime(path) if os.path.exists(path) else None
+    if _BASE is None or (mtime is not None and mtime != _BASE_MTIME):
+        with open(path, "r", encoding="utf-8") as f:
+            _BASE = {d["fund_name"]: d for d in json.load(f)}
+        _BASE_MTIME = mtime
+    return _BASE
 
 
 def load_funds() -> dict:
-    global _FUNDS, _FUNDS_MTIME
-    path = get_funds_path()
-    mtime = os.path.getmtime(path) if os.path.exists(path) else None
-    if _FUNDS is None or (mtime is not None and mtime != _FUNDS_MTIME):
-        with open(path, "r", encoding="utf-8") as f:
-            _FUNDS = {d["fund_name"]: d for d in json.load(f)}
-        _FUNDS_MTIME = mtime
-    return _FUNDS
+    """Latest known data: stored snapshot with the freshest live patch layered on top."""
+    global _MERGED, _MERGED_KEY
+    base = load_base_funds()
+    key = (_BASE_MTIME, live_data.version())
+    if _MERGED is None or key != _MERGED_KEY:
+        _MERGED = {
+            name: live_data.apply_patch(rec, live_data.get_patch(rec.get("source_url", "")))
+            for name, rec in base.items()
+        }
+        _MERGED_KEY = key
+    return _MERGED
+
+
+def refresh_live(names=None, deadline: float = 8.0) -> dict:
+    """Pull the latest numbers for the given schemes (default: all) before answering."""
+    base = load_base_funds()
+    names = list(base) if names is None else [n for n in names if n in base]
+    targets = []
+    for n in names:
+        rec = base[n]
+        code = (rec.get("scheme_info") or {}).get("amfi_scheme_code")
+        if rec.get("source_url"):
+            targets.append((rec["source_url"], code))
+    return live_data.refresh_many(targets, deadline=deadline)
+
+
+def data_freshness() -> dict:
+    """Summary of how fresh the served data is (for /api/status and the UI)."""
+    funds = load_funds()
+    sources = {}
+    nav_dates, fetched = [], []
+    for rec in funds.values():
+        live = rec.get("live") or {}
+        src = live.get("source") or "snapshot"
+        sources[src] = sources.get(src, 0) + 1
+        if rec.get("nav_date"):
+            nav_dates.append(rec["nav_date"])
+        if live.get("fetched_at"):
+            fetched.append(live["fetched_at"])
+    return {
+        "sources": sources,
+        "latest_nav_date": max(nav_dates, key=_nav_sort_key) if nav_dates else None,
+        "oldest_nav_date": min(nav_dates, key=_nav_sort_key) if nav_dates else None,
+        "last_live_fetch": max(fetched) if fetched else None,
+    }
+
+
+def _nav_sort_key(label: str):
+    from datetime import datetime
+    try:
+        return datetime.strptime(label, "%d %b '%y")
+    except (TypeError, ValueError):
+        return datetime.min
 
 
 def short_name(name: str) -> str:
@@ -179,7 +239,12 @@ def _kv(d: dict, skip_empty=True) -> str:
 
 
 def build_summary_table() -> str:
-    lines = ["=== MASTER SUMMARY OF ALL INDEXED SCHEMES ==="]
+    fresh = data_freshness()
+    lines = [
+        "=== MASTER SUMMARY OF ALL INDEXED SCHEMES ===",
+        f"(Latest NAV date in data: {fresh['latest_nav_date']}. Data sources: {fresh['sources']}. "
+        "Each scheme's own NAV date is shown next to its NAV.)",
+    ]
     for fname, f in load_funds().items():
         ann = f.get("annualised_returns") or {}
         comp = f.get("portfolio_composition") or {}
@@ -199,16 +264,30 @@ def build_fund_section(f: dict, max_holdings: int | None = 20) -> str:
     lines = [
         f"=== {f['fund_name']} ===",
         f"Source URL: {f.get('source_url', '')}",
+        f"Data freshness: {live_data.freshness_label(f)}",
         f"Category: {f.get('fund_category')} | Sub-Category: {f.get('fund_sub_category')} | Risk Level: {f.get('risk_level')}",
         f"NAV: {f.get('nav')} (as of {f.get('nav_date')}) | Expense Ratio: {f.get('expense_ratio')} | "
         f"Minimum SIP: {f.get('minimum_sip')} | Fund Size (AUM): {f.get('fund_size_aum')}",
         f"Fund Managers: {f.get('fund_managers')}",
         f"Performance Metrics: {_kv(f.get('performance_metrics'))}",
-        f"Historical SIP Returns: {_kv(f.get('historical_returns'))}",
+        f"Historical SIP Returns (SIP-calculator table from the last full scrape, may lag the live NAV date): {_kv(f.get('historical_returns'))}",
         f"Annualised Returns & Category Rank: {_kv(f.get('annualised_returns'))}",
         f"Portfolio Asset Allocation: {_kv(f.get('portfolio_composition'))}",
         f"Equity Sector Allocation: {_kv(f.get('equity_sector_allocation'))}",
     ]
+    if f.get("trailing_returns"):
+        lines.append(f"Trailing Returns (point-to-point, as of NAV date): {_kv(f.get('trailing_returns'))}")
+    if f.get("sip_returns_xirr"):
+        lines.append(f"SIP Returns (XIRR, annualised, live): {_kv(f.get('sip_returns_xirr'))}")
+    if f.get("risk_ratios"):
+        lines.append(f"Risk Ratios: {_kv(f.get('risk_ratios'))}")
+    info = f.get("scheme_info") or {}
+    if info:
+        lines.append(
+            "Scheme Info: "
+            + _kv({k: v for k, v in info.items() if k not in ("lock_in", "amc_phone", "amc_email") and v})
+            + (f"; holdings portfolio date: {f.get('holdings_as_of')}" if f.get("holdings_as_of") else "")
+        )
     if f.get("debt_sector_allocation"):
         lines.append(f"Debt Sector Allocation: {_kv(f.get('debt_sector_allocation'))}")
     lines += [
@@ -352,9 +431,9 @@ def wants_all_funds(text: str) -> bool:
     return any(h in q for h in ALL_FUNDS_HINTS)
 
 
-def build_context(query: str, history=None, preferred_fund=None):
-    """Build compact, fast context across all 26 schemes + detailed dossiers for matched funds."""
-    funds = load_funds()
+def resolve_targets(query: str, history=None, preferred_fund=None):
+    """Decide which scheme(s) a question is about. Returns (detected, used, primary, cross_fund)."""
+    funds = load_base_funds()
     detected = detect_funds(query)
     if not detected and preferred_fund in funds:
         detected = [preferred_fund]
@@ -370,6 +449,14 @@ def build_context(query: str, history=None, preferred_fund=None):
 
     cross_fund = wants_all_funds(query) and (len(detected) != 1 or not carried)
     used = detected if (detected and not cross_fund) else list(funds)
+    primary = detected[0] if len(detected) == 1 and not cross_fund else None
+    return detected, used, primary, cross_fund
+
+
+def build_context(query: str, history=None, preferred_fund=None):
+    """Build compact, fast context across all schemes + detailed dossiers for matched funds."""
+    funds = load_funds()
+    detected, used, primary, cross_fund = resolve_targets(query, history, preferred_fund)
 
     sections = [build_summary_table()]
 
@@ -396,7 +483,7 @@ def deterministic_fallback_answer(query: str, used_funds: list[str], primary_fun
     all_list = [funds[n] for n in used_funds if n in funds] or list(funds.values())
     all_sources = [f["source_url"] for f in all_list if f.get("source_url")]
 
-    if any(w in q for w in UNSUPPORTED_METRIC_WORDS):
+    if any(re.search(r'(?<![a-z0-9])' + re.escape(w) + r'(?![a-z0-9])', q) for w in UNSUPPORTED_METRIC_WORDS):
         return {
             "answer": (
                 "I couldn't find that information in the knowledge base yet. "
@@ -524,6 +611,23 @@ def deterministic_fallback_answer(query: str, used_funds: list[str], primary_fun
         if any(w in q for w in ("risk", "category", "type", "sub-category")):
             parts.append(f"category: {f.get('fund_category')} ({f.get('fund_sub_category')}), risk: {f.get('risk_level')}")
 
+        rr = f.get("risk_ratios") or {}
+        if rr and any(w in q for w in ("sharpe", "sortino", "alpha", "beta", "standard deviation", "volatility", "std dev", "turnover", "information ratio", "risk ratio")):
+            parts.append(
+                f"risk ratios: Sharpe {rr.get('sharpe_ratio')}, Sortino {rr.get('sortino_ratio')}, Alpha {rr.get('alpha')}, "
+                f"Beta {rr.get('beta')}, Standard Deviation {rr.get('standard_deviation')}, "
+                f"Information Ratio {rr.get('information_ratio')}, Portfolio Turnover {rr.get('portfolio_turnover')}%"
+            )
+        info = f.get("scheme_info") or {}
+        if info and any(w in q for w in ("isin", "amfi", "scheme code", "benchmark", "launch", "inception", "rating", "registrar")):
+            parts.append(
+                f"AMFI scheme code {info.get('amfi_scheme_code')}, ISIN {info.get('isin')}, benchmark {info.get('benchmark')}, "
+                f"launch date {info.get('launch_date')}, Groww rating {info.get('groww_rating')}/5"
+            )
+        tr = f.get("trailing_returns") or {}
+        if tr and re.search(r"\b(1|3|6)\s*(m|month|months|mahine)\b|\b1\s*(w|week)\b|\b(1d|1\s*day|today|aaj)\b", q):
+            parts.append("trailing returns: " + ", ".join(f"{k.upper()} {v}" for k, v in tr.items()))
+
         if not parts:
             parts.append(
                 f"NAV {f.get('nav')} ({f.get('nav_date')}), expense ratio {f.get('expense_ratio')}, "
@@ -537,6 +641,9 @@ def deterministic_fallback_answer(query: str, used_funds: list[str], primary_fun
             lines.append(f"- {name}: " + "; ".join(parts) + ".")
 
     answer = "\n".join(lines)
+    stamps = sorted({live_data.freshness_label(f) for f in targets})
+    if stamps:
+        answer += "\n\nData: " + "; ".join(stamps) + "."
     if sources:
-        answer += f"\n\nSource: {sources[0]}"
+        answer += f"\nSource: {sources[0]}"
     return {"answer": answer, "sources": sources}

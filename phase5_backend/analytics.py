@@ -4,7 +4,12 @@ import sqlite3
 import threading
 from datetime import datetime, timezone
 
+import tempfile
+
 DB_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+# Serverless platforms (Vercel/Lambda) have a read-only code dir; only /tmp is writable (and ephemeral).
+if os.environ.get("VERCEL") or os.environ.get("AWS_LAMBDA_FUNCTION_NAME"):
+    DB_DIR = os.path.join(tempfile.gettempdir(), "mf_rag_analytics")
 DB_PATH = os.path.join(DB_DIR, "analytics.db")
 _lock = threading.Lock()
 

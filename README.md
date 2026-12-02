@@ -33,6 +33,28 @@ A source-cited AI research assistant and analytics workspace covering **26 mutua
 - **AI Analytics**: total queries, cited-answer rate, helpful rate, avg/P95 latency, engine split, entry-point funnel, AMC demand, data freshness, Golden Eval Scorecard, and **Export CSV**
 - **Evaluation Harness** (`eval/run_eval.py`): 24-case multi-AMC benchmark (factual, holdings, Hinglish/alias, guardrails). See [eval/RESULTS.md](eval/RESULTS.md) and the [case study](CASE_STUDY.md)
 
+## Live, always-latest data
+
+Answers never rely on a stale copy. For every question the backend refreshes the schemes involved before answering:
+
+1. **Groww scheme page** (embedded JSON, plain HTTPS, no browser): NAV, NAV date, expense ratio, AUM, min SIP, returns, ranks, holdings, sector split, Sharpe/Sortino/Alpha/Beta/Std-Dev, ISIN, AMFI code.
+2. **AMFI `NAVAll.txt`** (official): NAV and date if Groww is unreachable.
+3. **Stored snapshot** (`phase6_ui/public/fund_data.json`): last resort, clearly labelled as a snapshot in the answer.
+
+Live results are cached for 5 minutes (`LIVE_TTL_SECONDS`). Each chat response carries `data_as_of` and `data_source` (`live` / `live_partial` / `snapshot`), and the UI shows them. A GitHub Action (`.github/workflows/refresh-data.yml`) refreshes the committed snapshot daily, which triggers a Vercel redeploy. Manual refresh: `python scripts/refresh_live.py`, or `GET /api/refresh`.
+
+## Deploy everything on Vercel
+
+One Vercel project (Root Directory = repository root) serves the React build and the FastAPI backend (`api/index.py`).
+
+1. Import the GitHub repo in Vercel; leave the Root Directory empty. `vercel.json` already sets the build, the `/api/*` rewrite and `maxDuration`.
+2. Add the environment variable `GEMINI_API_KEY` (optional: without it the deterministic engine answers).
+3. Deploy. Check `/health`, `/api/status` and `/api/refresh`.
+
+Notes: analytics are stored in `/tmp` on Vercel, so they are ephemeral. Offline pipeline tooling (Playwright, ChromaDB) is in `requirements-ingest.txt` to keep the function small.
+
+Tests: `python -m unittest discover -s tests -v` (offline) and `python eval/run_eval.py` (golden benchmark).
+
 ## Run locally
 
 ```bash

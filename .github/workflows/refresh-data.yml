@@ -1,0 +1,35 @@
+name: Refresh fund data
+
+# Keeps the committed snapshot (the fallback used when a live fetch fails) at most one day old.
+# The commit triggers a normal Vercel redeploy. Live numbers are also fetched at question time.
+on:
+  schedule:
+    - cron: "45 12 * * 1-6"   # 18:15 IST, Mon-Sat (after AMCs publish the day's NAV)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Refresh snapshot from live sources
+        run: python scripts/refresh_live.py
+      - name: Commit if changed
+        run: |
+          git config user.name "fund-data-bot"
+          git config user.email "fund-data-bot@users.noreply.github.com"
+          git add phase6_ui/public/fund_data.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore(data): refresh fund snapshot $(date -u +%F)"
+            git push
+          fi

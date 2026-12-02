@@ -1,0 +1,14 @@
+# Keep the serverless bundle small and never upload secrets.
+.env
+.env.*
+**/.env
+.git
+node_modules
+phase6_ui/node_modules
+phase3_embeddings/output
+phase1_ingestion/output
+phase2_processing/output
+phase5_backend/data
+**/__pycache__
+*.zip
+debug_managers.*

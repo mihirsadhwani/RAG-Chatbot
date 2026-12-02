@@ -1,0 +1,9 @@
+# Only needed to run the offline pipeline (phase1 scraper, phase2/3 embeddings, phase7 scheduler).
+-r requirements.txt
+playwright
+chromadb
+google-generativeai
+numpy
+pandas
+apscheduler
+groq

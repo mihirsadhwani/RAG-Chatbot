@@ -2,6 +2,7 @@ import os
 import re
 import time
 import json
+from datetime import datetime, timedelta, timezone
 import requests
 from dotenv import load_dotenv, find_dotenv
 from phase5_backend import knowledge_base as kb
@@ -41,7 +42,31 @@ Capabilities & Rules:
 4. Use conversation history if the user asks a follow-up question ("aur iska exit load?", "what about its manager?", "top 5 holdings?").
 5. Never give subjective investment advice or tell the user which fund they should buy/sell. Factual comparisons and rankings from the data ARE allowed.
 6. If the requested fact is genuinely absent from the context, state that it is not available in the provided context.
-7. Always include the relevant source URL(s) from the context at the end of your answer."""
+7. Always include the relevant source URL(s) from the context at the end of your answer.
+8. FRESHNESS (most important): every scheme dossier has a "Data freshness" line. Values marked LIVE are the latest published numbers. Always quote the figures from the Knowledge Base Context and state the NAV date, e.g. "NAV is ₹128.58 as of 01 Dec '26". Never use numbers from memory, and if the conversation history contains different (older) numbers, the Knowledge Base Context wins. If freshness says STORED SNAPSHOT, say the live refresh was unavailable and give the as-of date.
+9. Precision: give the exact fund name, value, unit and date. "Expense Ratio" is the figure shown on Groww (before GST and statutory charges); mention "Total expense ratio incl. GST" (in Scheme Info) only if the user asks for it. Annualised returns are % per year; trailing returns are point-to-point to the NAV date; SIP "would become" figures are from the SIP calculator tables.
+10. If a value is missing from the context, reply "not available in the indexed sources" instead of guessing. Never invent numbers, dates, holdings or ranks.
+11. Reply in the language of the question (English, Hindi or Hinglish)."""
+
+
+def freshness_meta(used_funds: list) -> dict:
+    """NAV date + live/snapshot status for the schemes an answer was built from."""
+    funds = kb.load_funds()
+    recs = [funds[n] for n in used_funds if n in funds]
+    if not recs:
+        return {"data_as_of": None, "data_source": None}
+    srcs = {(r.get("live") or {}).get("source") for r in recs}
+    if srcs == {"groww_live"}:
+        source = "live"
+    elif srcs <= {"groww_live", "amfi_nav_only"} and None not in srcs:
+        source = "live_partial"
+    elif srcs == {None}:
+        source = "snapshot"
+    else:
+        source = "mixed"
+    dates = [r.get("nav_date") for r in recs if r.get("nav_date")]
+    latest = max(dates, key=kb._nav_sort_key) if dates else None
+    return {"data_as_of": latest, "data_source": source}
 
 
 class RAGService:
@@ -55,7 +80,8 @@ class RAGService:
 
         self.api_key = os.environ.get("GOOGLE_API_KEY") or os.environ.get("GEMINI_API_KEY")
         if not self.api_key:
-            raise ValueError("GOOGLE_API_KEY / GEMINI_API_KEY is not set.")
+            # Do not crash the whole API (e.g. on a fresh Vercel deploy): the deterministic KB engine still answers.
+            print("[RAGService] WARNING: GEMINI_API_KEY not set; using the deterministic KB engine only.")
 
         self.embedding_model = "models/gemini-embedding-001"
         self.system_instruction = SYSTEM_INSTRUCTION
@@ -63,7 +89,9 @@ class RAGService:
         self.cooldown_until = {}
 
         self.store_data = []
-        if os.path.exists(self.embeddings_path):
+        # The 50 MB embeddings file is only used for a lexical confidence score (never for answer text),
+        # and its text predates live data, so it is opt-in (RAG_LOAD_CHUNKS=1) and skipped on serverless.
+        if os.environ.get("RAG_LOAD_CHUNKS") == "1" and os.path.exists(self.embeddings_path):
             with open(self.embeddings_path, "r", encoding="utf-8") as f:
                 raw_chunks = json.load(f)
             # Keep lightweight text metadata in memory (no need to iterate 3072-float arrays on CPU)
@@ -113,7 +141,7 @@ class RAGService:
     def _call_gemini_rest(self, model_name: str, user_prompt: str, timeout: float = 5.5) -> str | None:
         """Direct REST call to Gemini with strict timeout and 429 cooldown tracking."""
         now = time.time()
-        if self.cooldown_until.get(model_name, 0) > now:
+        if not self.api_key or self.cooldown_until.get(model_name, 0) > now:
             return None
 
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
@@ -174,6 +202,11 @@ class RAGService:
                 "engine": "greeting",
             }
 
+        # Pull the latest published numbers for the schemes this question is about (cached, parallel, bounded).
+        _, live_targets, _, _ = kb.resolve_targets(query, history, fund)
+        live_report = kb.refresh_live(live_targets)
+        print(f"[RAGService] Live refresh: {live_report}")
+
         kb_context, used_funds, primary_fund = kb.build_context(
             query, history=history, preferred_fund=fund
         )
@@ -199,7 +232,9 @@ class RAGService:
             if formatted_turns:
                 history_str = "Recent Conversation History:\n" + "\n".join(formatted_turns) + "\n\n"
 
+        ist_now = datetime.now(timezone(timedelta(hours=5, minutes=30))).strftime("%d %b %Y, %H:%M IST")
         user_prompt = (
+            f"Current date/time: {ist_now}\n\n"
             f"Knowledge Base Context:\n{kb_context}\n\n"
             f"{history_str}"
             f"User Question:\n{query}\n\n"
@@ -227,6 +262,7 @@ class RAGService:
                 "top_score": top_score,
                 "fund": primary_fund,
                 "engine": "kb_fallback",
+                **freshness_meta(used_funds),
             }
 
         not_avail_phrases = [
@@ -234,6 +270,7 @@ class RAGService:
             "not found in the provided context",
             "information is not available",
             "no information available",
+            "not available in the indexed sources",
         ]
         if any(phrase in answer.lower() for phrase in not_avail_phrases):
             answer = NO_INFO_RESPONSE
@@ -245,4 +282,5 @@ class RAGService:
             "top_score": top_score,
             "fund": primary_fund,
             "engine": engine_used,
+            **freshness_meta(used_funds),
         }

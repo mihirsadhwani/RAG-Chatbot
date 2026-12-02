@@ -19,9 +19,10 @@ export async function sendChatQuery(query, fund = null, history = null, sourceUi
   return response.json();
 }
 
-export async function fetchFunds() {
+// live=true asks the backend to pull the latest published numbers first (slower, ~1-3 s).
+export async function fetchFunds(live = false) {
   try {
-    const res = await fetch(`${API_BASE}/api/funds`);
+    const res = await fetch(`${API_BASE}/api/funds${live ? '?live=1' : ''}`);
     if (res.ok) return await res.json();
   } catch {
     // Fallback to static asset if backend is unavailable

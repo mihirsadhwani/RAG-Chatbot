@@ -67,6 +67,28 @@ export default function Dashboard() {
     return () => clearTimeout(timer);
   }, []);
 
+  // Fast first paint from the stored snapshot, then upgrade to live numbers (and keep them fresh).
+  useEffect(() => {
+    let cancelled = false;
+    const loadLive = async () => {
+      const live = await fetchFunds(true).catch(() => null);
+      if (!cancelled && Array.isArray(live) && live.length > 0) setAllFunds(live);
+    };
+    loadLive();
+    const id = setInterval(loadLive, 5 * 60 * 1000);
+    return () => {
+      cancelled = true;
+      clearInterval(id);
+    };
+  }, []);
+
+  const latestNavDate = allFunds
+    .map((f) => f.nav_date)
+    .filter(Boolean)
+    .sort((a, b) => new Date(a.replace("'", '20')) - new Date(b.replace("'", '20')))
+    .pop();
+  const isLive = allFunds.some((f) => f.live?.source === 'groww_live' || f.live?.source === 'amfi_nav_only');
+
   useEffect(() => {
     const html = document.documentElement;
     if (isDarkMode) html.classList.add('dark');
@@ -140,7 +162,9 @@ export default function Dashboard() {
                   {SECTION_TITLES[activeSection] || 'Dashboard'}
                 </h2>
                 <Badge variant={apiOnline ? 'success' : 'warning'} className="hidden sm:inline-flex">
-                  {apiOnline ? 'KB Connected' : 'Connecting...'}
+                  {apiOnline
+                    ? `${isLive ? 'Live data' : 'KB Connected'}${latestNavDate ? ` · NAV ${latestNavDate}` : ''}`
+                    : 'Connecting...'}
                 </Badge>
               </div>
             </div>

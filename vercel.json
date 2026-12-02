@@ -3,18 +3,21 @@
   "installCommand": "cd phase6_ui && npm install",
   "buildCommand": "cd phase6_ui && npm run build",
   "outputDirectory": "phase6_ui/dist",
+  "functions": {
+    "api/index.py": {
+      "maxDuration": 30,
+      "memory": 1024
+    }
+  },
   "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index" },
+    { "source": "/health", "destination": "/api/index" },
+    { "source": "/((?!assets/).*)", "destination": "/index.html" }
+  ],
+  "headers": [
     {
-      "source": "/api/(.*)",
-      "destination": "https://rag-chatbot-p0d5.onrender.com/api/$1"
-    },
-    {
-      "source": "/health",
-      "destination": "https://rag-chatbot-p0d5.onrender.com/health"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/fund_data.json",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
     }
   ]
 }

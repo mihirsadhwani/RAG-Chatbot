@@ -1,12 +1,8 @@
-fastapi
-uvicorn
-chromadb
-google-generativeai
-python-dotenv
-playwright
-numpy
-pandas
-requests
-apscheduler
-pydantic
-groq
+# Runtime dependencies for the API (Vercel serverless function / Render / local uvicorn).
+# Keep this file small: Vercel's function bundle limit is 250 MB.
+# Ingestion / scheduler / embedding tooling lives in requirements-ingest.txt.
+fastapi>=0.100.0
+uvicorn>=0.23.0
+pydantic>=2.0.0
+python-dotenv>=0.21.0
+requests>=2.31.0

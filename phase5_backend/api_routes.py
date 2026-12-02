@@ -2,11 +2,11 @@ import os
 import json
 import time
 from datetime import datetime, timezone
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Response
 from phase5_backend.schemas import ChatRequest, ChatResponse, FeedbackRequest, EventRequest
 from phase5_backend.guardrails import validate_query
 from phase5_backend.rag_service import RAGService, GENERATION_MODELS
-from phase5_backend import analytics, knowledge_base as kb
+from phase5_backend import analytics, knowledge_base as kb, live_data
 
 router = APIRouter()
 
@@ -20,29 +20,53 @@ def _funds_path():
 
 
 @router.get("/api/funds")
-def get_funds():
-    path = _funds_path()
-    if not os.path.exists(path):
+def get_funds(response: Response, live: bool = False):
+    """All schemes. ``?live=1`` first pulls the latest numbers (cached for a few minutes)."""
+    if not os.path.exists(_funds_path()):
         raise HTTPException(status_code=404, detail="Knowledge base funds file not found.")
-    with open(path, "r", encoding="utf-8") as f:
-        return json.load(f)
+    if live:
+        kb.refresh_live()
+        response.headers["Cache-Control"] = "public, s-maxage=120, stale-while-revalidate=600"
+    else:
+        response.headers["Cache-Control"] = "no-cache"
+    return list(kb.load_funds().values())
+
+
+@router.get("/api/refresh")
+def refresh_data(response: Response):
+    """Force-refresh every scheme from the live sources (used by schedulers / manual checks)."""
+    response.headers["Cache-Control"] = "no-store"
+    report = live_data.refresh_many(
+        [
+            (rec["source_url"], (rec.get("scheme_info") or {}).get("amfi_scheme_code"))
+            for rec in kb.load_base_funds().values()
+            if rec.get("source_url")
+        ],
+        ttl=0,
+        deadline=20.0,
+    )
+    return {"report": report, **kb.data_freshness()}
 
 
 @router.get("/api/status")
 def get_status():
     """Data freshness and knowledge-base health for the UI."""
     path = _funds_path()
-    nav_dates, last_sync = [], None
-    if os.path.exists(path):
-        last_sync = datetime.fromtimestamp(os.path.getmtime(path), tz=timezone.utc).isoformat()
-        with open(path, "r", encoding="utf-8") as f:
-            nav_dates = [d.get("nav_date") for d in json.load(f) if d.get("nav_date")]
+    last_sync = (
+        datetime.fromtimestamp(os.path.getmtime(path), tz=timezone.utc).isoformat()
+        if os.path.exists(path)
+        else None
+    )
     funds = kb.load_funds()
+    fresh = kb.data_freshness()
     return {
         "funds_indexed": len(funds),
-        "chunks_indexed": len(rag_service.store_data),
-        "latest_nav_date": nav_dates[0] if nav_dates else None,
+        "chunks_indexed": len(rag_service.store_data) or sum(1 + len(f.get("holdings") or []) for f in funds.values()),
+        "latest_nav_date": fresh["latest_nav_date"],
+        "oldest_nav_date": fresh["oldest_nav_date"],
         "last_data_sync": last_sync,
+        "last_live_fetch": fresh["last_live_fetch"],
+        "data_sources": fresh["sources"],
         "generator_model": " -> ".join(GENERATION_MODELS) + " -> kb_fallback",
         "embedding_model": rag_service.embedding_model,
     }
@@ -156,4 +180,6 @@ def chat(request: ChatRequest):
         latency_ms=ms,
         outcome=outcome,
         engine=engine,
+        data_as_of=result.get("data_as_of"),
+        data_source=result.get("data_source"),
     )

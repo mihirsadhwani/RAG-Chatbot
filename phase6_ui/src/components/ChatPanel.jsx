@@ -62,6 +62,8 @@ export default function ChatPanel({ allFunds = [], onResultReceived, onSaveQuery
           sources: data.sources || [],
           queryId: data.query_id,
           originalQuery: rawQuery,
+          dataAsOf: data.data_as_of,
+          dataSource: data.data_source,
         };
         setMessages((prev) => [...prev, botMsg]);
         if (onResultReceived) onResultReceived(data);
@@ -71,7 +73,7 @@ export default function ChatPanel({ allFunds = [], onResultReceived, onSaveQuery
           {
             id: Date.now() + 1,
             role: 'assistant',
-            text: 'Unable to reach the backend RAG service. Please ensure the FastAPI server is running on port 8001.',
+            text: 'Unable to reach the backend service right now. Please try again in a moment.',
             sources: [],
           },
         ]);
@@ -178,6 +180,16 @@ export default function ChatPanel({ allFunds = [], onResultReceived, onSaveQuery
                 )}
               >
                 <div className="whitespace-pre-wrap break-words">{msg.text}</div>
+
+                {!isUser && msg.dataAsOf && (
+                  <div className="mt-2 text-[11px] text-muted-foreground">
+                    NAV as of {msg.dataAsOf}
+                    {' · '}
+                    {msg.dataSource === 'live' || msg.dataSource === 'live_partial'
+                      ? 'live data'
+                      : 'stored snapshot (live refresh unavailable)'}
+                  </div>
+                )}
 
                 {!isUser && msg.sources && msg.sources.length > 0 && (
                   <div className="mt-3 pt-2.5 border-t border-border flex flex-wrap gap-1.5">
