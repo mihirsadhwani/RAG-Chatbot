@@ -140,7 +140,7 @@ export default function Dashboard() {
                   {SECTION_TITLES[activeSection] || 'Dashboard'}
                 </h2>
                 <Badge variant={apiOnline ? 'success' : 'warning'} className="hidden sm:inline-flex">
-                  {apiOnline ? 'KB Connected' : 'Offline'}
+                  {apiOnline ? 'KB Connected' : 'Connecting...'}
                 </Badge>
               </div>
             </div>

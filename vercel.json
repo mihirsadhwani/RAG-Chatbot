@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "cd phase6_ui && npm install",
+  "buildCommand": "cd phase6_ui && npm run build",
+  "outputDirectory": "phase6_ui/dist",
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://rag-chatbot-p0d5.onrender.com/api/$1"
+    },
+    {
+      "source": "/health",
+      "destination": "https://rag-chatbot-p0d5.onrender.com/health"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

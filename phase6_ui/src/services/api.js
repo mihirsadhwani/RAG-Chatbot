@@ -1,4 +1,4 @@
-const API_BASE = '';
+const API_BASE = (import.meta.env.VITE_API_BASE || '').replace(/\/$/, '');
 
 export async function sendChatQuery(query, fund = null, history = null, sourceUi = 'chat_input') {
   const response = await fetch(`${API_BASE}/api/chat`, {
