@@ -19,17 +19,40 @@ export async function sendChatQuery(query, fund = null, history = null, sourceUi
   return response.json();
 }
 
+// fetch() with a hard timeout so a cold / hanging backend can never block the UI.
+async function fetchWithTimeout(url, ms = 8000, options = {}) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), ms);
+  try {
+    return await fetch(url, { ...options, signal: ctrl.signal });
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// Bundled snapshot served by the CDN: instant, works even when the backend is cold or down.
+export async function fetchStaticFunds() {
+  try {
+    const res = await fetchWithTimeout('/fund_data.json', 8000);
+    return res.ok ? await res.json() : [];
+  } catch {
+    return [];
+  }
+}
+
 // live=true asks the backend to pull the latest published numbers first (slower, ~1-3 s).
+// Never throws: falls back to the bundled snapshot.
 export async function fetchFunds(live = false) {
   try {
-    const res = await fetch(`${API_BASE}/api/funds${live ? '?live=1' : ''}`);
-    if (res.ok) return await res.json();
+    const res = await fetchWithTimeout(`${API_BASE}/api/funds${live ? '?live=1' : ''}`, live ? 20000 : 8000);
+    if (res.ok) {
+      const data = await res.json();
+      if (Array.isArray(data) && data.length) return data;
+    }
   } catch {
-    // Fallback to static asset if backend is unavailable
+    // backend unavailable or slow: use the bundled snapshot
   }
-  const fallback = await fetch('/fund_data.json');
-  if (!fallback.ok) return [];
-  return fallback.json();
+  return fetchStaticFunds();
 }
 
 export async function healthCheck() {

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { SlidersHorizontal, ArrowRight } from 'lucide-react';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './ui/select';
 import { Button } from './ui/button';
+import { FUNDS } from '../constants/funds';
 
 const ATTRIBUTES = [
   { id: 'nav', label: 'Current NAV' },
@@ -17,7 +18,12 @@ const ATTRIBUTES = [
 ];
 
 export default function QueryDropdown({ allFunds = [], funds = [], onQueryGenerated }) {
-  const fundList = allFunds.length ? allFunds : funds;
+  // Never show an empty dropdown: fall back to the built-in scheme list until live data arrives.
+  const fundList = allFunds.length
+    ? allFunds
+    : funds.length
+      ? funds
+      : FUNDS.map((f) => ({ fund_name: f.scheme }));
   const [selectedAttribute, setSelectedAttribute] = useState('');
   const [selectedFund, setSelectedFund] = useState('');
 
@@ -35,7 +41,7 @@ export default function QueryDropdown({ allFunds = [], funds = [], onQueryGenera
       </div>
       <div className="flex flex-col sm:flex-row gap-2">
         <div className="flex-1 min-w-0">
-          <Select value={selectedAttribute} onValueChange={setSelectedAttribute}>
+          <Select value={selectedAttribute || undefined} onValueChange={setSelectedAttribute}>
             <SelectTrigger>
               <SelectValue placeholder="Choose attribute..." />
             </SelectTrigger>
@@ -50,7 +56,7 @@ export default function QueryDropdown({ allFunds = [], funds = [], onQueryGenera
         </div>
 
         <div className="flex-1 min-w-0">
-          <Select value={selectedFund} onValueChange={setSelectedFund}>
+          <Select value={selectedFund || undefined} onValueChange={setSelectedFund}>
             <SelectTrigger>
               <SelectValue placeholder="Choose fund..." />
             </SelectTrigger>

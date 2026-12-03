@@ -12,7 +12,7 @@ import ComparePanel from '../components/ComparePanel';
 import SipCalculator from '../components/SipCalculator';
 import AnalyticsPanel from '../components/AnalyticsPanel';
 import ThemeSwitcher from '../components/ThemeSwitcher';
-import { fetchFunds, healthCheck } from '../services/api';
+import { fetchFunds, fetchStaticFunds, healthCheck } from '../services/api';
 import { Button } from '../components/ui/button';
 import { Badge } from '../components/ui/badge';
 
@@ -42,29 +42,34 @@ export default function Dashboard() {
   const [isFundExplorerCollapsed, setIsFundExplorerCollapsed] = useState(false);
   const [apiOnline, setApiOnline] = useState(false);
 
+  // 1) Instant first paint from the bundled snapshot so dropdowns and panels are never empty.
+  // 2) Upgrade to the backend copy; keep retrying the health check while the backend wakes up.
   useEffect(() => {
     let timer;
-    const loadInitial = async () => {
-      try {
-        const [fundsData, health] = await Promise.all([
-          fetchFunds(),
-          healthCheck().catch(() => null),
-        ]);
-        if (Array.isArray(fundsData) && fundsData.length > 0) {
-          setAllFunds(fundsData);
-        }
-        const ok = health?.status === 'ok';
-        setApiOnline(ok);
-        if (!ok || !fundsData?.length) {
-          timer = setTimeout(loadInitial, 3000);
-        }
-      } catch {
-        setApiOnline(false);
-        timer = setTimeout(loadInitial, 3000);
+    let cancelled = false;
+    fetchStaticFunds().then((data) => {
+      if (!cancelled && Array.isArray(data) && data.length) {
+        setAllFunds((prev) => (prev.length ? prev : data));
       }
+    });
+    const loadInitial = async () => {
+      const [fundsData, health] = await Promise.all([
+        fetchFunds(),
+        healthCheck().catch(() => null),
+      ]);
+      if (cancelled) return;
+      if (Array.isArray(fundsData) && fundsData.length > 0) {
+        setAllFunds(fundsData);
+      }
+      const ok = health?.status === 'ok';
+      setApiOnline(ok);
+      if (!ok) timer = setTimeout(loadInitial, 4000);
     };
     loadInitial();
-    return () => clearTimeout(timer);
+    return () => {
+      cancelled = true;
+      clearTimeout(timer);
+    };
   }, []);
 
   // Fast first paint from the stored snapshot, then upgrade to live numbers (and keep them fresh).

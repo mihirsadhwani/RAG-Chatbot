@@ -27,8 +27,11 @@ export function SelectContent({ className, children, position = 'popper', ...pro
     <SelectPrimitive.Portal>
       <SelectPrimitive.Content
         position={position}
+        sideOffset={position === 'popper' ? 6 : undefined}
+        collisionPadding={12}
         className={cn(
-          'relative z-50 max-h-72 min-w-[8rem] overflow-hidden rounded-xl border border-border bg-card text-foreground shadow-xl',
+          // z-[100]: always above sticky toolbars / mobile drawers; height clamps to the space actually available
+          'relative z-[100] max-h-[min(18rem,var(--radix-select-content-available-height,18rem))] min-w-[8rem] overflow-hidden rounded-xl border border-border bg-card text-foreground shadow-xl',
           position === 'popper' && 'data-[side=bottom]:translate-y-1 data-[side=top]:-translate-y-1',
           className
         )}
@@ -36,7 +39,7 @@ export function SelectContent({ className, children, position = 'popper', ...pro
       >
         <SelectPrimitive.Viewport
           className={cn(
-            'p-1',
+            'p-1 overflow-y-auto overscroll-contain',
             position === 'popper' && 'w-full min-w-[var(--radix-select-trigger-width)]'
           )}
         >
