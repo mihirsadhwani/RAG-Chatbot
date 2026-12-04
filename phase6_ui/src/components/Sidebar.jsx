@@ -65,10 +65,10 @@ export default function Sidebar({
           {!isCollapsed && (
             <div className="min-w-0">
               <div className="text-sm font-semibold tracking-tight text-sidebar-foreground truncate">
-                Mutual Fund Advisor
+                MF Facts
               </div>
               <div className="text-[11px] text-muted-foreground truncate">
-                Banking & Investment Intelligence
+                Facts-only fund assistant
               </div>
             </div>
           )}

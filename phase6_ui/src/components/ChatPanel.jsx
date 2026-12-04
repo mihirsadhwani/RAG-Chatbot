@@ -2,6 +2,7 @@ import { useState, useRef, useEffect, useCallback } from 'react';
 import { Bot, User, Send, Copy, Check, Bookmark, Sparkles, Loader2, ThumbsUp, ThumbsDown } from 'lucide-react';
 import SourceCard from './SourceCard';
 import QueryDropdown from './QueryDropdown';
+import FormattedMessage from './FormattedMessage';
 import { sendChatQuery, sendFeedback, trackEvent } from '../services/api';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
@@ -20,7 +21,7 @@ export default function ChatPanel({ allFunds = [], onResultReceived, onSaveQuery
     {
       id: 1,
       role: 'assistant',
-      text: "Hello! I'm your mutual fund research assistant. Ask me about NAV, SIP amounts, expense ratios, returns, holdings, or fund managers across HDFC, ICICI Prudential, SBI, Axis, and Bandhan (formerly IDFC) schemes.",
+      text: "Hello! I'm MF Facts, a facts-only mutual fund assistant. I share cited, dated facts such as NAV, SIP amounts, expense ratios, returns, holdings and fund managers for schemes from five fund houses (HDFC, ICICI Prudential, SBI, Axis and Bandhan). I don't recommend funds or give investment advice.",
       sources: [],
     },
   ]);
@@ -179,7 +180,11 @@ export default function ChatPanel({ allFunds = [], onResultReceived, onSaveQuery
                     : 'surface-card border border-white/80 text-card-foreground rounded-tl-md dark:border-white/10'
                 )}
               >
-                <div className="whitespace-pre-wrap break-words">{msg.text}</div>
+                {isUser ? (
+                  <div className="whitespace-pre-wrap break-words">{msg.text}</div>
+                ) : (
+                  <FormattedMessage text={msg.text} />
+                )}
 
                 {!isUser && msg.dataAsOf && (
                   <div className="mt-2 text-[11px] text-muted-foreground">

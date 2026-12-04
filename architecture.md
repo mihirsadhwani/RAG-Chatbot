@@ -1,6 +1,6 @@
-# Mutual Fund RAG Intelligence Dashboard - System Architecture
+# MF Facts (facts-only mutual fund assistant) - System Architecture
 
-This document outlines the end-to-end system architecture of the Multi-AMC Mutual Fund RAG Intelligence Dashboard. The system is built using a modular phase-wise architecture where ingestion, processing, hybrid retrieval/generation, product analytics, evaluation, and the frontend dashboard operate cleanly via file checkpoints and REST APIs.
+This document outlines the end-to-end system architecture of the multi-AMC MF Facts assistant. The system is built using a modular phase-wise architecture where ingestion, processing, hybrid retrieval/generation, product analytics, evaluation, and the frontend dashboard operate cleanly via file checkpoints and REST APIs.
 
 ---
 
@@ -46,7 +46,7 @@ This document outlines the end-to-end system architecture of the Multi-AMC Mutua
   - `GET /api/eval` — Serves the latest Golden Eval benchmark scorecard
 
 ### Phase 6: Frontend Dashboard Application (`phase6_ui`)
-**Purpose:** Complete financial analytics & AI research workspace.
+**Purpose:** Facts-only assistant UI: chat, scheme explorer, factual comparison, and product analytics.
 - **Technology:** React 19, Vite 7, Tailwind CSS v4, shadcn/ui primitives (`@radix-ui/*`, `class-variance-authority`, `clsx`, `tailwind-merge`), `lucide-react` icons (zero emojis), `recharts`
 - **Views & Features:**
   - **Professional Collapsible Sidebar (`Sidebar.jsx`)**: Grouped navigation (`Workspace`, `Tools`, `Resources`), live `Gemini RAG Active` status, and scheme/saved counts.

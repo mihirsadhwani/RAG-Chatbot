@@ -127,10 +127,10 @@ export default function OverviewDashboard({
               </span>
             </div>
             <h3 className="text-lg font-semibold tracking-tight text-foreground">
-              Mutual Fund Banking &amp; AI Intelligence
+              Facts-only mutual fund assistant
             </h3>
             <p className="text-sm text-muted-foreground">
-              Explore live scheme metrics, compare historical returns, or ask the RAG assistant any factual question.
+              Explore live scheme metrics, compare historical returns, or ask a factual question. Information only, not investment advice.
             </p>
           </div>
 

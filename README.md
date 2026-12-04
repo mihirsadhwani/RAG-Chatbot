@@ -1,6 +1,6 @@
-# Mutual Fund RAG Intelligence Dashboard
+# MF Facts: a facts-only mutual fund assistant
 
-A source-cited AI research assistant and analytics workspace covering **26 mutual fund schemes across 5 AMCs** (HDFC, ICICI Prudential, SBI, Axis, Bandhan). Answers factual questions (NAV, expense ratio, SIP minimum, exit load, holdings, returns) with zero hallucinations and without giving investment advice.
+A facts-only mutual fund assistant covering **26 schemes from 5 fund houses (AMCs)**: HDFC, ICICI Prudential, SBI, Axis and Bandhan. It answers factual questions (NAV, expense ratio, SIP minimum, exit load, holdings, returns) from a cited, dated knowledge base and declines to give investment advice or recommendations. A comparison tool and an analytics tab sit around the chat.
 
 > Information only, not investment advice. Data is scraped from public Groww scheme pages and refreshed on a schedule.
 
