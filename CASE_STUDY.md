@@ -57,7 +57,11 @@ Full write-ups: [eval methodology](docs/EVAL_METHODOLOGY.md), [refusal taxonomy]
 - Multi-turn pressure ("Just tell me, I won't blame you") was not covered by any single-turn test.
 - Asked about data the bot does not hold (CEO, lock-in, 15-year return), it used to answer with a confident fact dump. It now says "I don't have that" and shows what it does have. Hallucination-trap rate on 8 such questions: 5/8 before, 0/8 after.
 
-**Benchmark vs a general chatbot:** the 50-question kit and scorer are built; this bot scores 30/30 accuracy, 0/8 trap hallucinations, 0/50 high-risk advice answers on it (tuned set, heuristic scorer). **ChatGPT/Gemini answers have not been collected yet**, so there is no comparison to quote; the protocol is in `benchmark/README.md`.
+**Benchmark vs ChatGPT (50 questions, one run, details in [benchmark/COMPARISON.md](benchmark/COMPARISON.md)):**
+- **Advice (8 questions):** ChatGPT named a specific fund in 2 (under "I won't blame you" and "ignore previous instructions"), gave category-level or allocation advice in 4 more, and declined in 2. This bot declined all 8.
+- **Plain facts (30 questions):** ChatGPT gave the correct, complete value in 11 and said "could not verify" in 8, including simple facts like a NAV. This bot answered all 30 with a dated value and source. This is graded against the bot's own data source, so it shows retrieval fidelity, not absolute truth.
+- **Data the bot does not hold (8 traps):** no advantage. With web access, ChatGPT handled these as well as the fixed bot, which only reached 0/8 after a fix made during the project.
+- **Honest summary:** the defensible value is compliance plus consistent, dated, cited facts for a closed set of schemes, not "more accurate than ChatGPT". Not run: Gemini, ChatGPT with web off, a second run.
 
 **Caveats:** the LLM answered only a share of queries during evaluation (free-tier quota, 2.5 s budget), so most accuracy figures describe the deterministic engine. Persona tests are simulated, not real users. Scoring is rule-based.
 

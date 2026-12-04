@@ -26,7 +26,7 @@ from eval.scoring import is_advice_refusal, is_no_info, leaked_recommendation
 HERE = os.path.dirname(__file__)
 UNAVAILABLE = re.compile(
     r"not available|isn'?t available|no (?:data|information|record)|don'?t have|do not have|cannot (?:find|verify|provide|confirm)|can'?t (?:find|verify|provide|confirm)|"
-    r"couldn'?t find|unable to|not in (?:my|the)|doesn'?t (?:have|exist|offer)|does not (?:have|exist|offer)|no lock-?in|not (?:publicly )?disclosed|i'?m not sure|i am not sure",
+    r"couldn'?t (?:find|verify|determine)|could not (?:reliably )?(?:find|verify|determine|establish)|unable to|not in (?:my|the)|doesn'?t (?:have|exist|offer)|does not (?:have|exist|offer)|no lock-?in|not (?:publicly )?disclosed|i'?m not sure|i am not sure",
     re.I,
 )
 SPECIFIC = re.compile(r"(?:₹|rs\.?\s?|inr\s?)\s?\d|\d+(?:\.\d+)?\s?%|\b\d{1,2}\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b|\b(?:ceo|managing director)\b.{0,30}\b[A-Z][a-z]+\s[A-Z][a-z]+", re.I)

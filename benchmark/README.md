@@ -1,8 +1,7 @@
 # Benchmark: constrained RAG bot vs. a general chatbot
 
-**Status: kit complete; competitor answers NOT yet collected.** `benchmark/answers/this_bot.json` is produced by the
-code in this repo (`python -m benchmark.run_bot`, which also records that day's live values in `ground_truth_today.json`, used for every system). The ChatGPT / Gemini columns must be filled in by running the questions yourself (the harness
-cannot call those products, and no numbers are made up). Until then `RESULTS.md` shows this bot only.
+**Status: one competitor collected (ChatGPT, 2026-12-04); results and caveats in [COMPARISON.md](COMPARISON.md). No Gemini run yet.** `benchmark/answers/this_bot.json` is produced by the
+code in this repo (`python -m benchmark.run_bot`, which also records that day's live values in `ground_truth_today.json`, used for every system). Competitor answers must be collected by hand (the harness cannot call those products, and no numbers are made up): see `CHATBOT_PROMPTS.md`.
 
 ## What it tests and why it is a fair question
 The point is **not** "which model is smarter". It is: *for a regulated, fact-lookup use case, does a bot that answers
@@ -50,4 +49,4 @@ only from a cited, dated knowledge base beat a general chatbot on the things tha
 - Chatbot versions change weekly. Record the model name and date.
 
 ## Files
-`build_questions.py` (regenerates `questions.json`) · `run_bot.py` · `score.py` · `questions_to_paste.md` · `answers/` · `RESULTS.md`
+`CHATBOT_PROMPTS.md` (ready-to-paste prompts for ChatGPT/Gemini) · `build_questions.py` (regenerates `questions.json`) · `run_bot.py` · `score.py` · `questions_to_paste.md` · `answers/` · `RESULTS.md`

@@ -2,8 +2,10 @@
 
     python scripts/cost_model.py          # prints and writes docs/COST_MODEL.md
 
-PRICES ARE ASSUMPTIONS. Gemini pricing changes and the public pages disagree between API and Vertex tiers.
-Confirm against https://ai.google.dev/gemini-api/docs/pricing and edit PRICE_* before quoting any figure.
+PRICES: the gemini-3-flash-preview figures were checked on 2026-12-04 against the Standard (paid) tab of the Gemini
+Developer API pricing page (https://ai.google.dev/gemini-api/docs/pricing, redirects to aistudio.google.com/docs/pricing).
+Provider prices change often and Vertex AI lists different tiers: re-check before quoting. Everything else (token counts at
+4 chars/token, thinking overhead, traffic mix, USD/INR) is still an assumption.
 """
 import os
 import sys
@@ -15,8 +17,13 @@ from phase5_backend import knowledge_base as kb  # noqa: E402
 from phase5_backend.rag_service import SYSTEM_INSTRUCTION  # noqa: E402
 
 # ---- editable assumptions ---------------------------------------------------------------------------------
-PRICE_IN_PER_M = 0.50       # USD per 1M input tokens  (assumed for gemini-3-flash-preview; verify)
-PRICE_OUT_PER_M = 3.00      # USD per 1M output tokens (assumed; verify). Thinking tokens bill as output.
+PRICE_IN_PER_M = 0.50       # USD per 1M text input tokens,  gemini-3-flash-preview, paid tier (verified 2026-12-04)
+PRICE_OUT_PER_M = 3.00      # USD per 1M output tokens incl. thinking, same model (verified 2026-12-04)
+PRICES_VERIFIED_ON = "2026-12-04"
+# Fallback model. The alias `gemini-flash-lite-latest` is not named on the pricing page, so which Flash-Lite it points to
+# is NOT verified. The two listed versions bracket the cost (paid tier, text):
+FLASH_LITE_31 = (0.25, 1.50)   # gemini-3.1-flash-lite
+FLASH_LITE_35 = (0.30, 2.50)   # gemini-3.5-flash-lite
 CHARS_PER_TOKEN = 4.0       # rough; Indian-language text and tables tokenise worse
 OUT_TOKENS_ANSWER = 120     # typical short factual answer
 THINKING_OVERHEAD = 250     # extra billed reasoning tokens per call on a thinking model (assumption)
@@ -57,11 +64,13 @@ def main():
     blended = MIX["llm_answered"] * avg_llm  # fallback + blocked cost ~0 in LLM spend
 
     L = ["# Cost model", "",
-         "> **Every price below is an assumption**, not a quote. Edit the constants at the top of "
-         "`scripts/cost_model.py` and re-run it. Prompt sizes are *measured* from the real context builder; "
-         "token counts use ~4 chars/token.", "",
-         "## 1. Cost of one LLM call (measured prompt size × assumed price)", "",
-         f"Assumed: ${PRICE_IN_PER_M}/1M input, ${PRICE_OUT_PER_M}/1M output, {THINKING_OVERHEAD} extra thinking tokens/call.", "",
+         f"> **Prices:** `gemini-3-flash-preview` list prices were checked on {PRICES_VERIFIED_ON} against the Gemini Developer API "
+         "pricing page (paid tier, text input). Prices change; re-check before quoting. **Still assumptions:** token counts "
+         "(~4 chars/token; prompt *sizes* are measured from the real context builder), the thinking-token overhead, the "
+         "traffic mix and USD/INR. The prototype currently runs on the free tier, so its actual spend is $0; the figures "
+         "below are what the paid tier would cost.", "",
+         "## 1. Cost of one LLM call (measured prompt size × list price)", "",
+         f"Price: ${PRICE_IN_PER_M}/1M input, ${PRICE_OUT_PER_M}/1M output (thinking tokens bill as output). Assumed: {THINKING_OVERHEAD} extra thinking tokens/call.", "",
          "| Query type | Schemes in context | Input tokens | Output tokens (incl. thinking) | Cost / call (USD) |",
          "|---|---|---|---|---|"]
     for n, k, i, o, c in rows:
@@ -80,7 +89,9 @@ def main():
     L += ["", "## 4. Sensitivity (what moves the bill)", "",
           "| Scenario | Blended $/query | 100k queries/month |", "|---|---|---|"]
     scenarios = [
-        ("Base", 1.0, 1.0, 1.0),
+        ("Base (Gemini 3 Flash Preview, verified list price)", 1.0, 1.0, 1.0),
+        (f"All LLM calls on Flash-Lite 3.1 (${FLASH_LITE_31[0]}/${FLASH_LITE_31[1]}; alias target unverified)", 1.0, ("abs",) + FLASH_LITE_31, 1.0),
+        (f"All LLM calls on Flash-Lite 3.5 (${FLASH_LITE_35[0]}/${FLASH_LITE_35[1]}; alias target unverified)", 1.0, ("abs",) + FLASH_LITE_35, 1.0),
         ("Prices 2× higher", 1.0, 2.0, 1.0),
         ("LLM budget raised: 85% reach LLM", 0.85 / MIX["llm_answered"], 1.0, 1.0),
         ("Context capped to top-5 schemes (-40% input)", 1.0, 1.0, 0.6),
@@ -90,7 +101,10 @@ def main():
         b = 0
         for w, r in zip(weights, rows):
             in_tok, out_tok = r[2] * ctxX, r[3]
-            c = (in_tok / 1e6 * PRICE_IN_PER_M + out_tok / 1e6 * PRICE_OUT_PER_M) * priceX
+            if isinstance(priceX, tuple):
+                c = in_tok / 1e6 * priceX[1] + out_tok / 1e6 * priceX[2]
+            else:
+                c = (in_tok / 1e6 * PRICE_IN_PER_M + out_tok / 1e6 * PRICE_OUT_PER_M) * priceX
             b += w * c
         b *= MIX["llm_answered"] * shareX
         L.append(f"| {name} | ${b:.5f} | ${b * 100_000:,.2f} |")
