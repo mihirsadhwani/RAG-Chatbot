@@ -178,12 +178,15 @@ export default function AnalyticsPanel() {
                   </div>
                   {Object.entries(evalData.summary).map(([cat, vals]) => (
                     <div key={cat} className="flex justify-between border-b border-border/60 pb-2 last:border-0">
-                      <span className="text-muted-foreground capitalize">{cat}</span>
+                      <span className="text-muted-foreground capitalize">{cat.replace(/_/g, ' ')}</span>
                       <span className="font-semibold">
                         {vals.passed}/{vals.total}
                       </span>
                     </div>
                   ))}
+                  <p className="text-xs text-muted-foreground pt-1">
+                    Regression set the guardrails were tuned on. Held-out results are lower: see docs/RED_TEAM_REPORT.md.
+                  </p>
                 </>
               ) : (
                 <p className="text-xs text-muted-foreground">Run `python eval/run_eval.py` to generate scorecard.</p>

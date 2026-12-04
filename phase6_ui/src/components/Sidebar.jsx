@@ -8,7 +8,6 @@ import {
   PanelLeftClose,
   PanelLeftOpen,
   TrendingUp,
-  Database,
   GitCompare,
   Calculator,
   Activity,
@@ -49,7 +48,6 @@ export default function Sidebar({
   onToggleCollapse,
   savedCount = 0,
   fundsCount = 5,
-  apiOnline = true,
 }) {
   return (
     <aside
@@ -123,30 +121,8 @@ export default function Sidebar({
         ))}
       </nav>
 
-      {/* Knowledge Base Status & Collapse Footer */}
+      {/* Collapse Footer */}
       <div className="p-3 border-t border-sidebar-border space-y-2 shrink-0">
-        {!isCollapsed && (
-          <div className="glass-control rounded-xl px-3 py-3 flex items-center gap-2.5">
-            <Database className="w-4 h-4 text-primary/75 shrink-0" />
-            <div className="min-w-0 flex-1">
-              <div className="flex items-center gap-1.5">
-                <span
-                  className={cn(
-                    'w-2 h-2 rounded-full shrink-0',
-                    apiOnline ? 'bg-emerald-500 shadow-[0_0_10px_rgba(16,185,129,0.45)]' : 'bg-amber-400'
-                  )}
-                />
-                <span className="text-xs font-medium text-sidebar-foreground truncate">
-                  {apiOnline ? 'Knowledge base active' : 'Connecting...'}
-                </span>
-              </div>
-              <p className="text-[11px] text-muted-foreground truncate mt-0.5">
-                {fundsCount} schemes indexed
-              </p>
-            </div>
-          </div>
-        )}
-
         <button
           onClick={onToggleCollapse}
           className={cn(

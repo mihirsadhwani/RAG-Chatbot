@@ -22,7 +22,7 @@
   --color-sidebar-muted: var(--sidebar-muted-bg);
   --color-sidebar-border: var(--sidebar-border-col);
 
-  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', sans-serif;
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {
@@ -48,35 +48,6 @@
     --sidebar-border-col: rgba(150, 166, 190, 0.24);
   }
 
-  .dark {
-    --bg: #09090b;
-    --fg: #fafafa;
-    --card-bg: #111114;
-    --card-fg: #fafafa;
-    --muted-bg: #18181b;
-    --muted-fg: #a1a1aa;
-    --secondary-bg: #18181b;
-    --secondary-fg: #fafafa;
-    --border-col: #27272a;
-
-    --sidebar-bg: rgba(18, 24, 35, 0.82);
-    --sidebar-fg: #fafafa;
-    --sidebar-muted-bg: rgba(255, 255, 255, 0.07);
-    --sidebar-border-col: rgba(255, 255, 255, 0.1);
-  }
-
-  .theme-blue {
-    --primary-bg: #087cff;
-    --accent-bg: #43b7d7;
-    --ring-col: #4d9cff;
-  }
-
-  .theme-teal {
-    --primary-bg: #0d9488;
-    --accent-bg: #10b981;
-    --ring-col: #14b8a6;
-  }
-
   * {
     border-color: var(--border-col);
   }
@@ -95,13 +66,6 @@
     radial-gradient(ellipse at 14% 4%, rgba(100, 174, 255, 0.16), transparent 34%),
     radial-gradient(ellipse at 88% 78%, rgba(90, 205, 187, 0.12), transparent 32%),
     linear-gradient(135deg, #f7f9fd 0%, var(--bg) 55%, #eef3fa 100%);
-}
-
-.dark .apple-shell {
-  background:
-    radial-gradient(ellipse at 12% 4%, rgba(42, 113, 209, 0.18), transparent 34%),
-    radial-gradient(ellipse at 88% 78%, rgba(24, 137, 125, 0.11), transparent 32%),
-    linear-gradient(135deg, #111723 0%, var(--bg) 58%, #0c111b 100%);
 }
 
 .glass-sidebar,
@@ -131,26 +95,10 @@
   box-shadow: 0 4px 16px rgba(34, 55, 88, 0.045), inset 0 1px rgba(255, 255, 255, 0.8);
 }
 
-.dark .glass-toolbar,
-.dark .glass-panel {
-  background: rgba(25, 31, 43, 0.74);
-  border-color: rgba(255, 255, 255, 0.1);
-  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.2), inset 0 1px rgba(255, 255, 255, 0.08);
-}
-
-.dark .glass-control {
-  background: rgba(255, 255, 255, 0.07);
-  border-color: rgba(255, 255, 255, 0.1);
-}
-
 @layer components {
   .surface-card {
     background: color-mix(in srgb, var(--card-bg) 94%, transparent);
     box-shadow: 0 8px 26px rgba(35, 55, 83, 0.045), inset 0 1px rgba(255, 255, 255, 0.84);
-  }
-
-  .dark .surface-card {
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14), inset 0 1px rgba(255, 255, 255, 0.045);
   }
 }
 

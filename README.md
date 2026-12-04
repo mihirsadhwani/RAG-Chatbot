@@ -31,7 +31,7 @@ A source-cited AI research assistant and analytics workspace covering **26 mutua
 - **Compare Schemes & Portfolio Overlap**: factual side-by-side metric table (no "winner") + shared-holdings overlap calculator + **Export CSV**
 - **SIP & Expense-Ratio Calculator** with projected growth and fee drag
 - **AI Analytics**: total queries, cited-answer rate, helpful rate, avg/P95 latency, engine split, entry-point funnel, AMC demand, data freshness, Golden Eval Scorecard, and **Export CSV**
-- **Evaluation Harness** (`eval/run_eval.py`): 24-case multi-AMC benchmark (factual, holdings, Hinglish/alias, guardrails). See [eval/RESULTS.md](eval/RESULTS.md) and the [case study](CASE_STUDY.md)
+- **Evaluation and safety** (`eval/`, `benchmark/`, `docs/`): 126-question golden set in 5 buckets, red-team and held-out sets, simulated persona sessions, a 50-question benchmark kit, and PM docs (PRD, metrics, rollout, cost model). Start with [eval/RESULTS.md](eval/RESULTS.md), [docs/EVAL_METHODOLOGY.md](docs/EVAL_METHODOLOGY.md) and the [case study](CASE_STUDY.md)
 
 ## Live, always-latest data
 
@@ -53,7 +53,7 @@ One Vercel project (Root Directory = repository root) serves the React build and
 
 Notes: analytics are stored in `/tmp` on Vercel, so they are ephemeral. Offline pipeline tooling (Playwright, ChromaDB) is in `requirements-ingest.txt` to keep the function small.
 
-Tests: `python -m unittest discover -s tests -v` (offline) and `python eval/run_eval.py` (golden benchmark).
+Tests: `python -m pytest tests -q` (offline) and `python -m eval.run_eval` (golden set).
 
 ## Run locally
 
@@ -64,5 +64,5 @@ pip install -r requirements.txt
 python -m uvicorn phase5_backend.main:app --port 8001
 
 cd phase6_ui && npm install && npm run dev      # http://localhost:5173
-python eval/run_eval.py                          # regenerate benchmark results
+python -m eval.run_eval                         # regenerate golden-set results
 ```

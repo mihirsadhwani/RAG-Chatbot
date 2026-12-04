@@ -124,7 +124,7 @@ def chat(request: ChatRequest):
         return int((time.perf_counter() - started) * 1000)
 
     # Step 1: Validate with guardrails
-    validation = validate_query(query)
+    validation = validate_query(query, history=history)
     if not validation["valid"]:
         ms = elapsed()
         qid = analytics.log_query(

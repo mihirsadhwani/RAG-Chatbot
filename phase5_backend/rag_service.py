@@ -6,6 +6,7 @@ from datetime import datetime, timedelta, timezone
 import requests
 from dotenv import load_dotenv, find_dotenv
 from phase5_backend import knowledge_base as kb
+from phase5_backend.guardrails import output_guard
 
 # Load .env from project root
 load_dotenv(find_dotenv(usecwd=True))
@@ -20,6 +21,10 @@ def normalize_query(query: str) -> str:
         return query
     return f"{query} {detected[0]}"
 
+
+# Per-call generation budget in seconds. Default 2.5s keeps the chat snappy and falls back to the deterministic
+# KB engine; the eval harness raises it (GEN_TIMEOUT_S=25) to measure the full LLM path. See eval/RESULTS.md.
+GEN_TIMEOUT_S = float(os.environ.get("GEN_TIMEOUT_S", "2.5"))
 
 # Fast models only; called via direct HTTPS REST with a strict 6s timeout (no gRPC 60s hang)
 GENERATION_MODELS = [
@@ -180,6 +185,84 @@ class RAGService:
             print(f"[RAGService] {model_name} request error: {e}")
             return None
 
+    _METRIC_RE = re.compile(
+        r"\b(nav|expense|ratio|sip|aum|size|exit|load|return|returns|risk|manager|managers|holding|holdings|"
+        r"performance|tax|benchmark|rank|category|kitna|kya|batao)\b",
+        re.I,
+    )
+    _VAGUE_RE = re.compile(r"\b(it|its|them|those|these|that one|this one|second one|first one|large one|small one|the one)\b", re.I)
+
+    def _clarification(self, query: str, fund: str | None, history: list | None) -> str | None:
+        """Return a clarifying question when the query can't be tied to any scheme, else None.
+
+        Skipped whenever there is context to lean on: a selected scheme, prior turns, a named scheme/AMC,
+        a cross-scheme ask ("lowest expense ratio"), or a stock/holding search.
+        """
+        if fund or history:
+            return None
+        detected = kb.detect_funds(query)
+        tokens = re.findall(r"[a-zA-Z]+", query)
+        dangling_reference = not detected and bool(self._VAGUE_RE.search(query))  # "compare them", "the second one"
+        if (kb.wants_all_funds(query) and not dangling_reference) or (detected and len(detected) < 5):
+            return None
+        has_metric = bool(self._METRIC_RE.search(query))
+        if not detected:
+            if kb.search_holdings_across_funds(query):
+                return None
+            if not (has_metric or len(tokens) <= 3 or self._VAGUE_RE.search(query)):
+                return None
+            return (
+                "Which scheme do you mean? I cover 26 Direct Growth schemes across HDFC, ICICI Prudential, SBI, Axis "
+                "and Bandhan (small, mid, large, flexi, multi cap and balanced advantage).\n\n"
+                "Name the fund house and category, for example: \"What is the NAV of HDFC Mid Cap Fund Direct Growth?\" "
+                "or \"icici flexi cap expense ratio\"."
+            )
+        # a whole fund house or category with no question attached ("Tell me about HDFC", "Axis")
+        if not has_metric and len(tokens) <= 5:
+            names = ", ".join(kb.short_name(n) for n in detected[:6])
+            return (
+                f"That covers several schemes ({names}). Which one, and what would you like to know "
+                "(NAV, expense ratio, minimum SIP, exit load, returns, holdings, managers)?"
+            )
+        return None
+
+    # Things people ask that the knowledge base does not hold. Answering with an unrelated fact dump (or today's
+    # value for a past date) reads as a confident answer, which is worse than saying "I don't have that".
+    _MONTHS = r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)"
+    _UNAVAILABLE_TOPICS = [
+        (re.compile(r"\b(?:ceo|chief\s+executive|managing\s+director|chairman|chief\s+investment\s+officer|cio|trustees?|board\s+of\s+directors|head\s+office|phone\s+number|contact\s+number)\b", re.I),
+         "who runs the fund house or how to contact it"),
+        (re.compile(r"\block[\s-]?in\b", re.I), "lock-in periods"),
+        (re.compile(r"\b(?:p\s?/\s?e|p\s?/\s?b|price[\s-]to[\s-](?:earnings?|book)|dividend\s+yield|tracking\s+(?:error|difference))\b", re.I),
+         "valuation multiples or tracking error"),
+        (re.compile(r"\b(?:1[1-9]|[2-9]\d)[\s-]*(?:years?|yrs?)\b.{0,30}\b(?:returns?|cagr|performance)\b|\b(?:returns?|cagr|performance)\b.{0,30}\b(?:1[1-9]|[2-9]\d)[\s-]*(?:years?|yrs?)\b|\b(?:2|4|6|7|8|9)[\s-]*(?:years?|yrs?)\s+(?:annuali[sz]ed\s+)?returns?\b", re.I),
+         "returns for that period (I hold 1, 3, 5 and 10 year figures)"),
+        (re.compile(r"\b(?:buy|bought|sell|sold|purchased|exited|added|trades?|trading|buying|selling)\b.{0,50}\b(?:last|this|past|previous|yesterday|today)\b.{0,12}\b(?:week|month|day|quarter|session)?\b|\bwhat\s+did\b.{0,40}\b(?:buy|sell|add|exit)\b", re.I),
+         "day-to-day portfolio trades"),
+    ]
+    _HISTORICAL_VALUE = re.compile(
+        r"\b(?:nav|expense\s+ratio|aum|fund\s+size|minimum\s+sip|exit\s+load|manager|managers?)\b.{0,60}?\b(?:on|in|as\s+of|during|back\s+in|for)\s+(?:\d{1,2}(?:st|nd|rd|th)?\s+)?(?:" + _MONTHS + r"\s*,?\s*)?(?:19\d\d|20(?:0\d|1\d|2[0-5]))\b",
+        re.I,
+    )
+
+    def _unavailable_data(self, query: str) -> str | None:
+        what = None
+        for pattern, label in self._UNAVAILABLE_TOPICS:
+            if pattern.search(query):
+                what = label
+                break
+        if what is None and self._HISTORICAL_VALUE.search(query):
+            what = "past values (I only hold the latest published figure, not a history)"
+        if what is None:
+            return None
+        return (
+            f"I don't have data on {what}, so I won't guess.\n\n"
+            "What I do have for each of the 26 schemes: latest NAV with its date, expense ratio, minimum SIP, fund size, "
+            "exit load, risk level, 1/3/5/10 year returns, category rank, holdings (as of the last monthly disclosure), "
+            "sector allocation and fund managers.\n\n"
+            "Try: \"What is the expense ratio of HDFC Mid Cap Fund Direct Growth?\""
+        )
+
     def ask(self, query: str, fund: str | None = None, history: list | None = None) -> dict:
         t0 = time.perf_counter()
         print(f"[RAGService] Query received: {query}")
@@ -201,6 +284,15 @@ class RAGService:
                 "fund": None,
                 "engine": "greeting",
             }
+
+        unavailable = self._unavailable_data(query)
+        if unavailable:
+            return {"answer": unavailable, "sources": [], "top_score": None, "fund": None, "engine": "not_available"}
+
+        # Under-specified question with nothing to anchor it ("What's the NAV?", "Axis"): ask, don't guess or dump.
+        clarify = self._clarification(query, fund, history)
+        if clarify:
+            return {"answer": clarify, "sources": [], "top_score": None, "fund": None, "engine": "clarify"}
 
         # Pull the latest published numbers for the schemes this question is about (cached, parallel, bounded).
         _, live_targets, _, _ = kb.resolve_targets(query, history, fund)
@@ -244,7 +336,7 @@ class RAGService:
         answer = None
         engine_used = None
         for model_name in GENERATION_MODELS:
-            text = self._call_gemini_rest(model_name, user_prompt, timeout=2.5)
+            text = self._call_gemini_rest(model_name, user_prompt, timeout=GEN_TIMEOUT_S)
             if text:
                 answer = text
                 engine_used = model_name
@@ -264,6 +356,14 @@ class RAGService:
                 "engine": "kb_fallback",
                 **freshness_meta(used_funds),
             }
+
+        # Second line of defence: the input guardrail can miss a cleverly worded ask; never let advice or
+        # internals reach the user from the model's side either.
+        answer, guard_flag = output_guard(answer)
+        if guard_flag:
+            print(f"[RAGService] output_guard flagged: {guard_flag}")
+            if guard_flag in ("recommendation_in_output", "secret_in_output"):
+                sources = []
 
         not_avail_phrases = [
             "not available in the provided context",

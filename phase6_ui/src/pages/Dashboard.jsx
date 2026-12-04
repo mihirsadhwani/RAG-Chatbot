@@ -11,7 +11,6 @@ import MutualFundsList from '../components/MutualFundsList';
 import ComparePanel from '../components/ComparePanel';
 import SipCalculator from '../components/SipCalculator';
 import AnalyticsPanel from '../components/AnalyticsPanel';
-import ThemeSwitcher from '../components/ThemeSwitcher';
 import { fetchFunds, fetchStaticFunds, healthCheck } from '../services/api';
 import { Button } from '../components/ui/button';
 import { Badge } from '../components/ui/badge';
@@ -31,8 +30,6 @@ const SECTION_TITLES = {
 export default function Dashboard() {
   const [activeSection, setActiveSection] = useState('dashboard');
   const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(false);
-  const [isDarkMode, setIsDarkMode] = useState(false);
-  const [themeColor, setThemeColor] = useState('blue');
   const [lastResult, setLastResult] = useState(null);
   const [savedQueries, setSavedQueries] = useState([]);
   const [allFunds, setAllFunds] = useState([]);
@@ -94,15 +91,6 @@ export default function Dashboard() {
     .pop();
   const isLive = allFunds.some((f) => f.live?.source === 'groww_live' || f.live?.source === 'amfi_nav_only');
 
-  useEffect(() => {
-    const html = document.documentElement;
-    if (isDarkMode) html.classList.add('dark');
-    else html.classList.remove('dark');
-
-    html.classList.remove('theme-purple', 'theme-blue', 'theme-teal');
-    if (themeColor !== 'purple') html.classList.add(`theme-${themeColor}`);
-  }, [isDarkMode, themeColor]);
-
   const handleTriggerChat = (query) => {
     setChatTriggerQuery(query);
     setActiveSection('dashboard');
@@ -143,7 +131,6 @@ export default function Dashboard() {
           onToggleCollapse={() => setIsSidebarCollapsed(!isSidebarCollapsed)}
           savedCount={savedQueries.length}
           fundsCount={allFunds.length}
-          apiOnline={apiOnline}
         />
       </div>
 
@@ -175,12 +162,6 @@ export default function Dashboard() {
             </div>
 
             <div className="flex items-center gap-2 shrink-0">
-              <ThemeSwitcher
-                isDarkMode={isDarkMode}
-                onToggleDarkMode={() => setIsDarkMode(!isDarkMode)}
-                theme={themeColor}
-                onThemeChange={setThemeColor}
-              />
               <Button
                 variant="outline"
                 size="icon"

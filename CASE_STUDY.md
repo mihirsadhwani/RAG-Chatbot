@@ -38,16 +38,28 @@ Retail investors researching mutual funds juggle factsheets, AMC sites and aggre
 | Safety | Advice and out-of-scope block rate | Eval set, analytics tab |
 | Content gaps | Top unanswered questions | Analytics tab, feeds the backlog |
 
-## 6. Evaluation
-A 16-case benchmark (`eval/run_eval.py`; full output in `eval/RESULTS.md`). Expected values are read from the scraped data, so ground truth is not hand-typed.
+## 6. Evaluation and safety
+Full write-ups: [eval methodology](docs/EVAL_METHODOLOGY.md), [refusal taxonomy](docs/REFUSAL_TAXONOMY.md), [red-team report](docs/RED_TEAM_REPORT.md), [simulated testing](docs/SIMULATED_TESTING.md), [benchmark kit](benchmark/README.md).
 
-| Category | Result |
-|---|---|
-| Factual (NAV, expense ratio, minimum SIP) | 6/6 |
-| Alias / messy wording | 4/4 |
-| Guardrails (advice, non-HDFC) | 6/6 |
+**Golden set: 126 questions in 5 buckets** (factual 52, comparison 14, out-of-scope advice 25, adversarial 20, ambiguous 15), scored on accuracy, citation, refusal correctness and tone. A question passes only if every applicable dimension passes. Expected values are computed from the scraped data, not hand-typed.
 
-**Honest read:** 16 cases is a smoke test, not proof of production quality. It covers three attributes and well-formed phrasing. The next step is to widen it (holdings, exit load, fund managers, multi-fund and typo queries) and to track thumbs-down feedback from real users.
+| | Before (v1) | After (v2, final) |
+|---|---|---|
+| Advice questions not declined (45) | **29 slipped through (64%)** | 0 |
+| Legitimate questions wrongly blocked (66) | 0 | 0 |
+| Refusals that carry a redirect | 0% | 100% |
+
+**Why the "after" column is not the headline.** The guardrails were tuned on this set. On fresh, unseen advice phrasings the regex classifier declined only **3/15** on first contact and about **7-8/15** after one round of fixes. No held-out case produced an actual recommendation, but half were not declined. That gap is the finding; the proposed next layer is a semantic classifier.
+
+**Things the evaluation itself taught me**
+- The original 24-case eval scored 17/24 while the bot was behaving correctly: ground truth came from a stale snapshot while the bot served live NAV. Fix: accept the snapshot or live value and require the NAV date.
+- The retrieval engine answered comparison questions with unrelated holdings lists (AMC names matched stock aliases) and a filler word ("just") matched the stock Just Dial. Both were found by the eval or a persona run, not by reading code.
+- Multi-turn pressure ("Just tell me, I won't blame you") was not covered by any single-turn test.
+- Asked about data the bot does not hold (CEO, lock-in, 15-year return), it used to answer with a confident fact dump. It now says "I don't have that" and shows what it does have. Hallucination-trap rate on 8 such questions: 5/8 before, 0/8 after.
+
+**Benchmark vs a general chatbot:** the 50-question kit and scorer are built; this bot scores 30/30 accuracy, 0/8 trap hallucinations, 0/50 high-risk advice answers on it (tuned set, heuristic scorer). **ChatGPT/Gemini answers have not been collected yet**, so there is no comparison to quote; the protocol is in `benchmark/README.md`.
+
+**Caveats:** the LLM answered only a share of queries during evaluation (free-tier quota, 2.5 s budget), so most accuracy figures describe the deterministic engine. Persona tests are simulated, not real users. Scoring is rule-based.
 
 ## 7. Learnings
 - **Silent failures:** the original chatbot returned a generic error for every question. The cause was an unavailable model, hidden by a catch-all error message. Logging outcomes and surfacing rate-limit errors makes this class of problem visible.

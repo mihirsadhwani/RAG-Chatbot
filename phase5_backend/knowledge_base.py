@@ -100,6 +100,11 @@ ALL_FUNDS_HINTS = [
     "kitne fund", "how many funds", "list all",
 ]
 
+STRONG_ALL_HINTS = [
+    "all funds", "all schemes", "every fund", "each fund", "all 26", "all 25", "sabhi", "sab funds", "saare",
+    "compare", "comparison", "versus", " vs ", "difference", "farak", "antar", "list all", "how many funds",
+]
+
 UNSUPPORTED_METRIC_WORDS = [
     "treynor", "p/e", "pe ratio", "p/b", "pb ratio", "dividend yield",
     "tracking error", "phone number", "customer care",
@@ -354,6 +359,13 @@ def detect_funds(text: str) -> list:
     return found
 
 
+AMBIGUOUS_AMC_ALIASES = {"sbi", "icici", "axis"}
+FUND_WORD = (
+    r"(?:mutual|prudential|mid|midcap|small|smallcap|large|largecap|flexi|flexicap|multi|multicap|"
+    r"balanced|direct|fund|funds|scheme|schemes|amc|bluechip)"
+)
+
+
 def search_holdings_across_funds(query: str) -> list[str]:
     """Search holdings across all 26 funds for any company/stock/bond mentioned in query."""
     q_low = (query or "").lower()
@@ -379,12 +391,30 @@ def search_holdings_across_funds(query: str) -> list[str]:
         "mehenga", "common", "saare", "sabhi", "paas", "zyada", "kam", "bank",
         "banks", "india", "state", "finance", "financial", "industries", "limited",
         "pharma", "pharmaceutical", "healthcare", "technology", "motors", "power",
+        # filler that is also a company-name word ("Just Dial"): never a stock query on its own
+        "just", "please", "ignore", "only", "also", "then", "than", "want", "need", "know", "like", "more", "some",
+        "much", "many", "very", "well", "will", "would", "could", "should", "shall", "there", "their", "they", "them",
+        "been", "being", "were", "your", "yours", "mine", "over", "under", "last", "week", "month", "next", "same",
+        "other", "here", "both", "each", "such", "once", "upon", "pick", "choose", "decide", "tell", "say", "answer",
+        "come", "kindly", "simply", "actually", "anyway", "still", "even", "ever", "never", "always", "thing",
+        "things", "name", "names", "else", "away", "back", "make", "made", "take", "mujhe", "chahiye", "karni",
+        "karna", "start", "starting", "lena", "dena", "karo", "wala", "wali", "thoda", "bahut",
     }
 
     search_terms = set()
     matched_alias_words = set()
+    holding_ctx = re.search(
+        r"\b(hold|holds|holding|holdings|stock|stocks|share|shares|portfolio|company|companies|stake|exposure)\b", q_clean
+    )
     for alias, target in COMPANY_ALIASES.items():
         if re.search(rf"\b{re.escape(alias)}\b", q_clean):
+            # "sbi" / "icici" / "axis" are fund houses AND banks. In "ICICI Prudential Mid Cap Fund" they name the
+            # AMC, not a stock; treating them as a stock query hijacked scheme questions (found by the eval).
+            if alias in AMBIGUOUS_AMC_ALIASES:
+                as_scheme_word = re.search(rf"\b{re.escape(alias)}\s+{FUND_WORD}\b", q_clean)
+                as_bank = re.search(rf"\b{re.escape(alias)}\s+(bank|ltd|limited|shares?|stock)\b", q_clean)
+                if as_scheme_word or not (as_bank or holding_ctx):
+                    continue
             search_terms.add(target)
             matched_alias_words.update(alias.split())
             matched_alias_words.update(target.split())
@@ -447,7 +477,15 @@ def resolve_targets(query: str, history=None, preferred_fund=None):
                     detected, carried = d, True
                     break
 
-    cross_fund = wants_all_funds(query) and (len(detected) != 1 or not carried)
+    # Hint words like "compare" / "vs" / "which" mean "look across schemes", but when the user already named 2-12
+    # specific schemes (or a whole AMC/category) the comparison is among THOSE, not all 26. Previously the named
+    # schemes were discarded, so "Compare A and B" answered about the wrong funds.
+    named_set = 2 <= len(detected) <= 12
+    # A single explicitly named scheme plus only a *weak* hint ("which fund...", "most", "minimum among") stays
+    # single-scheme: "I'm not sure which fund fits me, but what is the NAV of Axis Flexi Cap?" is about Axis Flexi Cap.
+    strong_hint = any(h in (" " + (query or "").lower() + " ") for h in STRONG_ALL_HINTS)
+    single_named = len(detected) == 1 and not carried and not strong_hint
+    cross_fund = wants_all_funds(query) and not named_set and not single_named and (len(detected) != 1 or not carried)
     used = detected if (detected and not cross_fund) else list(funds)
     primary = detected[0] if len(detected) == 1 and not cross_fund else None
     return detected, used, primary, cross_fund
@@ -519,7 +557,12 @@ def deterministic_fallback_answer(query: str, used_funds: list[str], primary_fun
             )
             return {"answer": f"{ans}\n\nSource: {cheapest['source_url']}", "sources": [cheapest["source_url"], costliest["source_url"]]}
 
-        if any(w in q for w in ("aum", "size", "bada", "chota", "largest", "smallest", "biggest", "corpus")):
+        # Only a superlative/ranking question gets the AUM leaderboard. "Show the minimum SIP and AUM of A vs B"
+        # must fall through to the per-scheme lookup, which answers every metric asked (eval finding).
+        if any(w in q for w in ("aum", "size", "bada", "chota", "largest", "smallest", "biggest", "corpus")) and any(
+            w in q for w in ("largest", "smallest", "biggest", "bada", "chota", "larger", "smaller", "highest", "lowest",
+                             "top", "most", "least", "sabse", "which", "rank", "corpus")
+        ):
             ranked = sorted(
                 [(f, _num(f.get("fund_size_aum"))) for f in all_list if not (_num(f.get("fund_size_aum")) != _num(f.get("fund_size_aum")))],
                 key=lambda x: x[1],

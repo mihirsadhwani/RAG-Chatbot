@@ -32,7 +32,7 @@ This document outlines the end-to-end system architecture of the Multi-AMC Mutua
 - **Technology:** FastAPI, Uvicorn, Pydantic, Requests (REST), SQLite (`analytics.db`)
 - **Key Modules:**
   - `knowledge_base.py`: Builds a compact Master Summary Table across all 26 schemes + detailed dossiers for targeted funds, performs cross-fund stock/company holding search, supports dynamic AMC + category detection (English, Hinglish, typos, multi-fund comparisons, and conversation history), auto-reloads `raw_funds.json` on file modification (`mtime`), and provides an instant (`<15ms`) deterministic KB fallback engine.
-  - `guardrails.py`: Blocks subjective investment advice ("Should I invest?", "Recommend a fund") while allowing factual metric comparisons; blocks unsupported AMCs outside the 5 indexed fund houses while allowing stock-holding queries (e.g., SBI/ICICI/Kotak/Tata shares inside portfolios).
+  - `guardrails.py`: Intent taxonomy with decline-then-redirect responses (direct recommendation, suitability, timing, action, verdict, tax, guarantee, injection, extraction, unsupported AMC, off-topic). Normalises obfuscation, strips framing ("pretend you are an advisor"), exempts factual lookups, carries a refusal across pressure follow-ups, and has an output guard that scans LLM replies. See `docs/REFUSAL_TAXONOMY.md`.
   - `rag_service.py`: Combines local fast chunk scoring with direct HTTPS REST calls to Google Gemini (`gemini-3-flash-preview` -> `gemini-flash-lite-latest`) with strict 2.5s timeouts, 429/timeout cooldown tracking, and automatic fallback to the deterministic KB engine.
   - `analytics.py`: SQLite-backed product & AI telemetry (`phase5_backend/data/analytics.db`) logging `queries` (latency, outcome, engine split, entry-point `source_ui`, inferred AMC, and thumbs up/down feedback) and `events` (feature interactions such as `overlap_check`, `csv_export`, `copy_answer`, `save_query`, `source_click`).
 - **REST Endpoints (`api_routes.py`):**
@@ -63,10 +63,11 @@ This document outlines the end-to-end system architecture of the Multi-AMC Mutua
 - **Technology:** APScheduler (Python)
 - **Operation:** Runs daily at `22:30 IST` (`Asia/Kolkata`) or on-demand via `python phase7_scheduler/scheduler.py --run-now`, executing `phase1_scraper.py` -> `phase2_processor.py` -> `phase3_embedder.py` -> `phase3_vector_store.py`. `knowledge_base.py` automatically detects `raw_funds.json` file updates via `mtime` with zero downtime.
 
-### Evaluation Harness (`eval`)
-**Purpose:** Automated regression benchmark for factual accuracy, holdings/managers, Hinglish/alias handling, and guardrail compliance.
-- **Script:** `eval/run_eval.py` (derives ground truth dynamically from `raw_funds.json`)
-- **Outputs:** `eval/results.json` and `eval/RESULTS.md` (currently **24/24 passed / 100%** across all 5 AMCs).
+### Evaluation Harness (`eval`, `benchmark`)
+**Purpose:** Regression, safety and generalisation testing. Details in `docs/EVAL_METHODOLOGY.md`.
+- **Golden set:** `eval/run_eval.py`, 126 questions, 5 buckets, 4 scoring dimensions; expectations derived from `raw_funds.json` and accepted as snapshot or live value.
+- **Red-team:** `eval/run_redteam.py` (42 tuned attacks + two held-out sets); **personas:** `eval/simulate_personas.py` (simulated, not real users); **benchmark kit:** `benchmark/` (50 questions, one rubric for any system).
+- **Outputs:** `eval/results.json` (served at `/api/eval`), `eval/RESULTS.md`, `eval/REDTEAM_RESULTS.md`. Latest: golden 126/126 (tuned set), red-team 42/42 (tuned set), held-out sets lower by design.
 
 ---
 
