@@ -191,8 +191,12 @@ class RAGService:
             candidates = data.get("candidates") or []
             if not candidates:
                 return None
-            parts = candidates[0].get("content", {}).get("parts") or []
-            text = "".join(p.get("text", "") for p in parts).strip()
+            candidate = candidates[0]
+            # Never present a partial completion as a successful factual answer.
+            if candidate.get("finishReason") != "STOP":
+                return None
+            parts = candidate.get("content", {}).get("parts") or []
+            text = "".join(p.get("text", "") for p in parts if not p.get("thought")).strip()
             return text or None
         except requests.Timeout:
             print(f"[RAGService] {model_name} timed out after {timeout}s; cooling down for 120s.")
@@ -325,6 +329,30 @@ class RAGService:
             for n in used_funds
             if n in funds_map and funds_map[n].get("source_url")
         ]
+
+        # Exact two-scheme expense comparisons are a structured lookup, not a
+        # generation problem. Return both records even if one metric is absent.
+        named = kb.detect_funds(query)
+        metric_query = query.lower()
+        if (
+            len(named) == 2 and set(used_funds) == set(named)
+            and re.search(r"\b(compare|comparison|versus|vs|difference|lower|higher)\b", metric_query)
+            and re.search(r"\bexpense\s+ratio\b", metric_query)
+            and not re.search(r"\b(nav|returns?|aum|sip|holdings?|tax|risk|manager|exit|sector|performance|gst|benchmark|fees?)\b", metric_query)
+        ):
+            lines = []
+            for name in named:
+                record = funds_map[name]
+                value = record.get("expense_ratio") or "not available"
+                lines.append(f"- {name}: expense ratio {value}. Data: {kb.live_data.freshness_label(record)}.")
+            return {
+                "answer": "\n".join(lines),
+                "sources": list(dict.fromkeys(sources)),
+                "top_score": None,
+                "fund": None,
+                "engine": "kb_lookup",
+                **freshness_meta(named),
+            }
 
         norm_q = normalize_query(query)
         chunks = self._retrieve_fast(norm_q, fund=primary_fund)
