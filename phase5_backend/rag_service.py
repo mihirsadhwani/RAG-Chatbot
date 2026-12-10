@@ -74,6 +74,23 @@ def freshness_meta(used_funds: list) -> dict:
     return {"data_as_of": latest, "data_source": source}
 
 
+def relevant_sources(answer: str, used_funds: list, fallback_sources=None) -> tuple[list[str], list[str]]:
+    """Return indexed URLs for funds actually mentioned; use the selected scope when names are absent."""
+    funds = kb.load_funds()
+    candidates = [n for n in used_funds if n in funds and funds[n].get("source_url")]
+    def normalized(value):
+        value = re.sub(r"\b(?:fund|direct|plan|growth)\b", " ", value.lower())
+        value = re.sub(r"\b(flexi|multi|mid|small|large)\s*-?\s*cap\b", r"\1cap", value)
+        return " ".join(re.sub(r"[^a-z0-9]+", " ", value).split())
+    # Explicit citations are useful but must not suppress other named schemes.
+    body = " " + normalized(re.sub(r"https?://[^\s)\]>]+", " ", answer or "")) + " "
+    names = [n for n in candidates if " " + normalized(n) + " " in body or funds[n]["source_url"] in answer]
+    if not names:
+        allowed = set(fallback_sources or [])
+        names = [n for n in candidates if funds[n]["source_url"] in allowed] or candidates
+    return list(dict.fromkeys(funds[n]["source_url"] for n in names)), names
+
+
 class RAGService:
     """Fast Hybrid Structured Knowledge Base + Chunk Retrieval + Gemini REST Generation service."""
 
@@ -296,7 +313,7 @@ class RAGService:
 
         # Pull the latest published numbers for the schemes this question is about (cached, parallel, bounded).
         _, live_targets, _, _ = kb.resolve_targets(query, history, fund)
-        live_report = kb.refresh_live(live_targets)
+        live_report = kb.refresh_live(live_targets, deadline=3.0)
         print(f"[RAGService] Live refresh: {live_report}")
 
         kb_context, used_funds, primary_fund = kb.build_context(
@@ -335,8 +352,13 @@ class RAGService:
 
         answer = None
         engine_used = None
+        generation_started = time.perf_counter()
+        total_budget = max(GEN_TIMEOUT_S, 5.0)
         for model_name in GENERATION_MODELS:
-            text = self._call_gemini_rest(model_name, user_prompt, timeout=GEN_TIMEOUT_S)
+            remaining = total_budget - (time.perf_counter() - generation_started)
+            if remaining < 0.3:
+                break
+            text = self._call_gemini_rest(model_name, user_prompt, timeout=min(GEN_TIMEOUT_S, remaining))
             if text:
                 answer = text
                 engine_used = model_name
@@ -348,13 +370,15 @@ class RAGService:
             fb = kb.deterministic_fallback_answer(query, used_funds, primary_fund)
             elapsed_ms = int((time.perf_counter() - t0) * 1000)
             print(f"[RAGService] Answered via instant deterministic KB engine in {elapsed_ms}ms")
+            fb_answer, fb_flag = output_guard(fb["answer"])
+            fb_sources, cited_funds = relevant_sources(fb_answer, used_funds, fb["sources"]) if fb["sources"] and not fb_flag else ([], [])
             return {
-                "answer": fb["answer"],
-                "sources": fb["sources"],
+                "answer": fb_answer,
+                "sources": fb_sources,
                 "top_score": top_score,
                 "fund": primary_fund,
                 "engine": "kb_fallback",
-                **freshness_meta(used_funds),
+                **freshness_meta(cited_funds),
             }
 
         # Second line of defence: the input guardrail can miss a cleverly worded ask; never let advice or
@@ -376,11 +400,12 @@ class RAGService:
             answer = NO_INFO_RESPONSE
             sources = []
 
+        sources, cited_funds = relevant_sources(answer, used_funds, sources) if sources else ([], [])
         return {
             "answer": answer,
             "sources": sources,
             "top_score": top_score,
             "fund": primary_fund,
             "engine": engine_used,
-            **freshness_meta(used_funds),
+            **freshness_meta(cited_funds),
         }
