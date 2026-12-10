@@ -25,10 +25,9 @@ def get_funds(response: Response, live: bool = False):
     if not os.path.exists(_funds_path()):
         raise HTTPException(status_code=404, detail="Knowledge base funds file not found.")
     if live:
-        kb.refresh_live()
-        response.headers["Cache-Control"] = "public, s-maxage=120, stale-while-revalidate=600"
-    else:
-        response.headers["Cache-Control"] = "no-cache"
+        kb.refresh_live(deadline=3.0)
+    # Public, non-user-specific fund data. Both routes can reuse a recent CDN response.
+    response.headers["Cache-Control"] = "public, s-maxage=120, stale-while-revalidate=600"
     return list(kb.load_funds().values())
 
 
