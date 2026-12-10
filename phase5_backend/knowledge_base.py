@@ -319,11 +319,29 @@ def detect_funds(text: str) -> list:
         if name in funds and name not in found:
             found.append(name)
 
-    # 1. Exact scheme names
+    # 1. Canonical scheme aliases. Plan-suffix variations must not cause an
+    # exact match for one comparison scheme to hide the other scheme.
+    def canonical(value):
+        value = re.sub(r"\b(?:fund|direct|plan|growth)\b", " ", value.lower())
+        value = re.sub(r"\b(flexi|multi|mid|small|large)\s*-?\s*cap\b", r"\1cap", value)
+        value = re.sub(r"[^a-z0-9]+", " ", value)
+        return " ".join(value.split())
+
+    canonical_q = " " + canonical(q) + " "
     for name in funds:
-        if name.lower() in q:
+        alias = canonical(name)
+        if alias and " " + alias + " " in canonical_q:
             add(name)
     if found:
+        # If another AMC/category is expressed using a recognised alias,
+        # continue matching its own clause rather than taking a cross product.
+        for clause in re.split(r"\b(?:vs|versus|and|aur|with)\b|[,;]", q):
+            amcs_in_clause = [amc for amc, pats in AMC_PATTERNS.items() if any(re.search(p, clause) for p in pats)]
+            cats_in_clause = [cat for cat, pats in CATEGORY_PATTERNS.items() if any(re.search(p, clause) for p in pats)]
+            if len(amcs_in_clause) == 1 and len(cats_in_clause) == 1:
+                for name in funds:
+                    if _fund_amc(name) == amcs_in_clause[0] and _fund_cat(name) == cats_in_clause[0]:
+                        add(name)
         return found
 
     # 2. Detect AMCs mentioned
