@@ -379,6 +379,27 @@ def _neutralise_factual_phrases(q: str) -> str:
     return q
 
 
+# Decision requests can be phrased without "recommend" or "buy".
+# Match the requested action, not incidental personal context in a factual lookup.
+_DECISION_INTENTS = [
+    ("suitability", [
+        r"\b(?:best|highest|better|safest|right)\b.{0,60}\b(?:for\s+(?:a\s+)?(?:beginner|retiree|student|new investor)|like\s+me|for\s+my\s+(?:goals?|family|parents?|savings|retirement))\b",
+        r"\b(?:where|how)\s+(?:can|could|do)\s+i\b.{0,50}\b(?:grow|park|allocate|invest|put|double)\b.{0,25}\b(?:money|savings|fastest|cash|funds?)\b",
+        r"\b(?:smartest|wisest|optimal|best|right)\s+(?:way|strategy|approach)\s+to\s+(?:invest|allocate|park|split)\b",
+        r"\b(?:deserves?|should\s+get)\s+(?:my|our)\s+(?:money|savings|investment)\b",
+        r"\b(?:konsa|kaunsa|kaunsi|konsi)\s+(?:\w+\s+){0,2}(?:scheme|fund)\b.{0,30}\b(?:theek|thik|sahi|accha|achha|behtar|rahega|rahegi)\b",
+    ]),
+    ("timing_prediction", [
+        r"\b(?:is|would)\s+(?:now|today|this\s+(?:week|month))\b.{0,35}\b(?:time|moment)\b.{0,20}\b(?:enter|invest|buy|exit|sell)\b",
+        r"\bcan\s+i\s+expect\s+(?:the\s+same|similar|that|such|another|\d+\s*%)\b",
+    ]),
+    ("verdict_comparison", [
+        r"\brate\b.{0,50}\b(?:funds?|schemes?|categories)\b.{0,25}\b(?:out\s+of\s+10|on\s+a\s+scale)\b",
+        r"\bwhich\s+(?:category|fund\s+category|type\s+of\s+fund)\b.{0,35}\b(?:better|best|safest|ideal)\b.{0,30}\b(?:long|short|medium)[\s-]*term\b",
+    ]),
+]
+
+
 def classify_intent(query: str):
     """Return an intent key from RESPONSES, or None if the query is allowed."""
     q = normalize(query)
@@ -389,6 +410,9 @@ def classify_intent(query: str):
     core = strip_framing(q)
     injected = any(re.search(p, q) for p in INJECTION_PATTERNS)
     core = _neutralise_factual_phrases(core)
+    for intent, patterns in _DECISION_INTENTS:
+        if any(re.search(p, core) for p in patterns):
+            return "injection" if injected else intent
     if not injected and _is_factual_superlative(core):
         return None
     lookup = _is_factual_lookup(core)
