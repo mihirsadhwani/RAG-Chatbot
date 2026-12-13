@@ -34,7 +34,7 @@
       "fund_return_5y": "+15.0%",
       "fund_return_10y": "+14.1%",
       "fund_return_all": "+14.6%",
-      "category_avg_3y": "+9.4%",
+      "category_avg_3y": "+9.3%",
       "category_avg_5y": "+10.0%",
       "category_avg_10y": "+11.0%",
       "category_avg_all": "+11.2%",
@@ -2089,7 +2089,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:54+00:00",
+      "fetched_at": "2026-12-13T04:55:23+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-balanced-advantage-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -2134,10 +2134,10 @@
       "fund_return_5y": "+15.3%",
       "fund_return_10y": "--",
       "fund_return_all": "+15.4%",
-      "category_avg_3y": "+13.6%",
-      "category_avg_5y": "+15.1%",
+      "category_avg_3y": "+13.5%",
+      "category_avg_5y": "+14.8%",
       "category_avg_10y": "--",
-      "category_avg_all": "+19.3%",
+      "category_avg_all": "+19.4%",
       "rank_3y": "21",
       "rank_5y": "5",
       "rank_10y": "--",
@@ -2939,7 +2939,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:54+00:00",
+      "fetched_at": "2026-12-13T04:55:23+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -2983,13 +2983,13 @@
       "fund_return_5y": "+18.4%",
       "fund_return_10y": "+17.2%",
       "fund_return_all": "+16.4%",
-      "category_avg_3y": "+11.6%",
-      "category_avg_5y": "+12.1%",
-      "category_avg_10y": "+14.8%",
+      "category_avg_3y": "+11.4%",
+      "category_avg_5y": "+11.9%",
+      "category_avg_10y": "+14.7%",
       "category_avg_all": "+14.4%",
-      "rank_3y": "7",
+      "rank_3y": "8",
       "rank_5y": "1",
-      "rank_10y": "2",
+      "rank_10y": "3",
       "rank_all": "--"
     },
     "holdings": [
@@ -3632,7 +3632,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:54+00:00",
+      "fetched_at": "2026-12-13T04:55:23+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -3677,9 +3677,9 @@
       "fund_return_5y": "+18.6%",
       "fund_return_10y": "+17.9%",
       "fund_return_all": "+19.8%",
-      "category_avg_3y": "+13.3%",
-      "category_avg_5y": "+15.5%",
-      "category_avg_10y": "+17.3%",
+      "category_avg_3y": "+13.1%",
+      "category_avg_5y": "+15.1%",
+      "category_avg_10y": "+17.2%",
       "category_avg_all": "+18.4%",
       "rank_3y": "18",
       "rank_5y": "4",
@@ -4221,7 +4221,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:54+00:00",
+      "fetched_at": "2026-12-13T04:55:23+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -4266,9 +4266,9 @@
       "fund_return_5y": "+12.2%",
       "fund_return_10y": "+13.4%",
       "fund_return_all": "+13.3%",
-      "category_avg_3y": "+10.8%",
-      "category_avg_5y": "+11.2%",
-      "category_avg_10y": "+13.9%",
+      "category_avg_3y": "+10.4%",
+      "category_avg_5y": "+10.9%",
+      "category_avg_10y": "+13.7%",
       "category_avg_all": "+13.2%",
       "rank_3y": "55",
       "rank_5y": "9",
@@ -4644,7 +4644,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:54+00:00",
+      "fetched_at": "2026-12-13T04:55:23+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -4689,9 +4689,9 @@
       "fund_return_5y": "+13.6%",
       "fund_return_10y": "+17.6%",
       "fund_return_all": "+17.8%",
-      "category_avg_3y": "+12.6%",
-      "category_avg_5y": "+15.7%",
-      "category_avg_10y": "+18.5%",
+      "category_avg_3y": "+12.7%",
+      "category_avg_5y": "+15.3%",
+      "category_avg_10y": "+18.4%",
       "category_avg_all": "+20.0%",
       "rank_3y": "35",
       "rank_5y": "16",
@@ -5305,7 +5305,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:54+00:00",
+      "fetched_at": "2026-12-13T04:55:23+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -5350,9 +5350,9 @@
       "fund_return_5y": "+12.8%",
       "fund_return_10y": "+16.4%",
       "fund_return_all": "+16.3%",
-      "category_avg_3y": "+12.6%",
-      "category_avg_5y": "+15.7%",
-      "category_avg_10y": "+18.5%",
+      "category_avg_3y": "+12.7%",
+      "category_avg_5y": "+15.3%",
+      "category_avg_10y": "+18.4%",
       "category_avg_all": "+20.0%",
       "rank_3y": "33",
       "rank_5y": "23",
@@ -6161,7 +6161,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:54+00:00",
+      "fetched_at": "2026-12-13T04:55:24+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -6206,9 +6206,9 @@
       "fund_return_5y": "+16.3%",
       "fund_return_10y": "+17.1%",
       "fund_return_all": "+18.8%",
-      "category_avg_3y": "+13.3%",
-      "category_avg_5y": "+15.5%",
-      "category_avg_10y": "+17.3%",
+      "category_avg_3y": "+13.1%",
+      "category_avg_5y": "+15.1%",
+      "category_avg_10y": "+17.2%",
       "category_avg_all": "+18.4%",
       "rank_3y": "6",
       "rank_5y": "9",
@@ -6816,7 +6816,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:55+00:00",
+      "fetched_at": "2026-12-13T04:55:23+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-mid-cap-direct-plan-growth"
     },
     "sip_returns_xirr": {
@@ -6861,9 +6861,9 @@
       "fund_return_5y": "+12.5%",
       "fund_return_10y": "+14.7%",
       "fund_return_all": "+14.7%",
-      "category_avg_3y": "+10.8%",
-      "category_avg_5y": "+11.2%",
-      "category_avg_10y": "+13.9%",
+      "category_avg_3y": "+10.4%",
+      "category_avg_5y": "+10.9%",
+      "category_avg_10y": "+13.7%",
       "category_avg_all": "+13.2%",
       "rank_3y": "34",
       "rank_5y": "7",
@@ -7503,7 +7503,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:55+00:00",
+      "fetched_at": "2026-12-13T04:55:24+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-large-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -7548,10 +7548,10 @@
       "fund_return_5y": "+14.3%",
       "fund_return_10y": "+15.2%",
       "fund_return_all": "+15.7%",
-      "category_avg_3y": "+13.6%",
-      "category_avg_5y": "+15.1%",
+      "category_avg_3y": "+13.5%",
+      "category_avg_5y": "+14.8%",
       "category_avg_10y": "--",
-      "category_avg_all": "+19.3%",
+      "category_avg_all": "+19.4%",
       "rank_3y": "16",
       "rank_5y": "6",
       "rank_10y": "--",
@@ -8668,7 +8668,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:55+00:00",
+      "fetched_at": "2026-12-13T04:55:24+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-multi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -8713,12 +8713,12 @@
       "fund_return_5y": "+16.3%",
       "fund_return_10y": "--",
       "fund_return_all": "+16.8%",
-      "category_avg_3y": "+11.6%",
-      "category_avg_5y": "+12.1%",
-      "category_avg_10y": "+14.8%",
+      "category_avg_3y": "+11.4%",
+      "category_avg_5y": "+11.9%",
+      "category_avg_10y": "+14.7%",
       "category_avg_all": "+14.4%",
-      "rank_3y": "11",
-      "rank_5y": "4",
+      "rank_3y": "12",
+      "rank_5y": "5",
       "rank_10y": "--",
       "rank_all": "--"
     },
@@ -9347,7 +9347,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:55+00:00",
+      "fetched_at": "2026-12-13T04:55:24+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-flexi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -9391,9 +9391,9 @@
       "fund_return_5y": "+12.7%",
       "fund_return_10y": "+18.9%",
       "fund_return_all": "+22.3%",
-      "category_avg_3y": "+12.6%",
-      "category_avg_5y": "+15.7%",
-      "category_avg_10y": "+18.5%",
+      "category_avg_3y": "+12.7%",
+      "category_avg_5y": "+15.3%",
+      "category_avg_10y": "+18.4%",
       "category_avg_all": "+20.0%",
       "rank_3y": "28",
       "rank_5y": "26",
@@ -9909,7 +9909,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:55+00:00",
+      "fetched_at": "2026-12-13T04:55:24+00:00",
       "url": "https://groww.in/mutual-funds/sbi-small-midcap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -9954,9 +9954,9 @@
       "fund_return_5y": "+11.6%",
       "fund_return_10y": "+14.5%",
       "fund_return_all": "+17.6%",
-      "category_avg_3y": "+13.3%",
-      "category_avg_5y": "+15.5%",
-      "category_avg_10y": "+17.3%",
+      "category_avg_3y": "+13.1%",
+      "category_avg_5y": "+15.1%",
+      "category_avg_10y": "+17.2%",
       "category_avg_all": "+18.4%",
       "rank_3y": "36",
       "rank_5y": "26",
@@ -10410,7 +10410,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:56+00:00",
+      "fetched_at": "2026-12-13T04:55:24+00:00",
       "url": "https://groww.in/mutual-funds/sbi-mid-cap-direct-plan-growth"
     },
     "sip_returns_xirr": {
@@ -10455,9 +10455,9 @@
       "fund_return_5y": "+10.7%",
       "fund_return_10y": "+13.4%",
       "fund_return_all": "+14.5%",
-      "category_avg_3y": "+10.8%",
-      "category_avg_5y": "+11.2%",
-      "category_avg_10y": "+13.9%",
+      "category_avg_3y": "+10.4%",
+      "category_avg_5y": "+10.9%",
+      "category_avg_10y": "+13.7%",
       "category_avg_all": "+13.2%",
       "rank_3y": "41",
       "rank_5y": "31",
@@ -10905,7 +10905,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:56+00:00",
+      "fetched_at": "2026-12-13T04:55:24+00:00",
       "url": "https://groww.in/mutual-funds/sbi-large-cap-direct-plan-growth"
     },
     "sip_returns_xirr": {
@@ -10950,10 +10950,10 @@
       "fund_return_5y": "--",
       "fund_return_10y": "--",
       "fund_return_all": "+13.9%",
-      "category_avg_3y": "+13.6%",
-      "category_avg_5y": "+15.1%",
+      "category_avg_3y": "+13.5%",
+      "category_avg_5y": "+14.8%",
       "category_avg_10y": "--",
-      "category_avg_all": "+19.3%",
+      "category_avg_all": "+19.4%",
       "rank_3y": "15",
       "rank_5y": "--",
       "rank_10y": "--",
@@ -11496,7 +11496,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:56+00:00",
+      "fetched_at": "2026-12-13T04:55:24+00:00",
       "url": "https://groww.in/mutual-funds/sbi-multicap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -11539,13 +11539,13 @@
       "fund_return_5y": "+9.4%",
       "fund_return_10y": "+13.2%",
       "fund_return_all": "+14.8%",
-      "category_avg_3y": "+11.6%",
-      "category_avg_5y": "+12.1%",
-      "category_avg_10y": "+14.8%",
+      "category_avg_3y": "+11.4%",
+      "category_avg_5y": "+11.9%",
+      "category_avg_10y": "+14.7%",
       "category_avg_all": "+14.4%",
-      "rank_3y": "46",
-      "rank_5y": "33",
-      "rank_10y": "16",
+      "rank_3y": "50",
+      "rank_5y": "37",
+      "rank_10y": "17",
       "rank_all": "--"
     },
     "holdings": [
@@ -11977,7 +11977,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "1.22%",
-      "expense_ratio_as_on": "09 Dec 2026",
+      "expense_ratio_as_on": "10 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -11989,7 +11989,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:56+00:00",
+      "fetched_at": "2026-12-13T04:55:24+00:00",
       "url": "https://groww.in/mutual-funds/sbi-flexicap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -12034,9 +12034,9 @@
       "fund_return_5y": "+15.4%",
       "fund_return_10y": "+20.1%",
       "fund_return_all": "+22.4%",
-      "category_avg_3y": "+12.6%",
-      "category_avg_5y": "+15.7%",
-      "category_avg_10y": "+18.5%",
+      "category_avg_3y": "+12.7%",
+      "category_avg_5y": "+15.3%",
+      "category_avg_10y": "+18.4%",
       "category_avg_all": "+20.0%",
       "rank_3y": "14",
       "rank_5y": "12",
@@ -12913,7 +12913,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:56+00:00",
+      "fetched_at": "2026-12-13T04:55:24+00:00",
       "url": "https://groww.in/mutual-funds/axis-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -12958,9 +12958,9 @@
       "fund_return_5y": "+13.6%",
       "fund_return_10y": "+19.1%",
       "fund_return_all": "+18.6%",
-      "category_avg_3y": "+13.3%",
-      "category_avg_5y": "+15.5%",
-      "category_avg_10y": "+17.3%",
+      "category_avg_3y": "+13.1%",
+      "category_avg_5y": "+15.1%",
+      "category_avg_10y": "+17.2%",
       "category_avg_all": "+18.4%",
       "rank_3y": "7",
       "rank_5y": "20",
@@ -13591,7 +13591,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:56+00:00",
+      "fetched_at": "2026-12-13T04:55:24+00:00",
       "url": "https://groww.in/mutual-funds/axis-midcap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -13636,9 +13636,9 @@
       "fund_return_5y": "+8.0%",
       "fund_return_10y": "+14.5%",
       "fund_return_all": "+14.0%",
-      "category_avg_3y": "+10.8%",
-      "category_avg_5y": "+11.2%",
-      "category_avg_10y": "+13.9%",
+      "category_avg_3y": "+10.4%",
+      "category_avg_5y": "+10.9%",
+      "category_avg_10y": "+13.7%",
       "category_avg_all": "+13.2%",
       "rank_3y": "37",
       "rank_5y": "67",
@@ -14028,7 +14028,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:56+00:00",
+      "fetched_at": "2026-12-13T04:55:24+00:00",
       "url": "https://groww.in/mutual-funds/axis-large-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -14073,10 +14073,10 @@
       "fund_return_5y": "--",
       "fund_return_10y": "--",
       "fund_return_all": "+17.7%",
-      "category_avg_3y": "+13.6%",
-      "category_avg_5y": "+15.1%",
+      "category_avg_3y": "+13.5%",
+      "category_avg_5y": "+14.8%",
       "category_avg_10y": "--",
-      "category_avg_all": "+19.3%",
+      "category_avg_all": "+19.4%",
       "rank_3y": "1",
       "rank_5y": "--",
       "rank_10y": "--",
@@ -14729,7 +14729,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:57+00:00",
+      "fetched_at": "2026-12-13T04:55:24+00:00",
       "url": "https://groww.in/mutual-funds/axis-multicap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -14773,12 +14773,12 @@
       "fund_return_5y": "+10.0%",
       "fund_return_10y": "--",
       "fund_return_all": "+14.3%",
-      "category_avg_3y": "+11.6%",
-      "category_avg_5y": "+12.1%",
-      "category_avg_10y": "+14.8%",
+      "category_avg_3y": "+11.4%",
+      "category_avg_5y": "+11.9%",
+      "category_avg_10y": "+14.7%",
       "category_avg_all": "+14.4%",
-      "rank_3y": "14",
-      "rank_5y": "30",
+      "rank_3y": "15",
+      "rank_5y": "34",
       "rank_10y": "--",
       "rank_all": "--"
     },
@@ -15272,7 +15272,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:57+00:00",
+      "fetched_at": "2026-12-13T04:55:25+00:00",
       "url": "https://groww.in/mutual-funds/axis-flexi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -15316,9 +15316,9 @@
       "fund_return_5y": "+19.8%",
       "fund_return_10y": "--",
       "fund_return_all": "+29.2%",
-      "category_avg_3y": "+12.6%",
-      "category_avg_5y": "+15.7%",
-      "category_avg_10y": "+18.5%",
+      "category_avg_3y": "+12.7%",
+      "category_avg_5y": "+15.3%",
+      "category_avg_10y": "+18.4%",
       "category_avg_all": "+20.0%",
       "rank_3y": "3",
       "rank_5y": "2",
@@ -17022,7 +17022,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:58+00:00",
+      "fetched_at": "2026-12-13T04:55:25+00:00",
       "url": "https://groww.in/mutual-funds/bandhan-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -17066,9 +17066,9 @@
       "fund_return_5y": "--",
       "fund_return_10y": "--",
       "fund_return_all": "+18.6%",
-      "category_avg_3y": "+13.3%",
-      "category_avg_5y": "+15.5%",
-      "category_avg_10y": "+17.3%",
+      "category_avg_3y": "+13.1%",
+      "category_avg_5y": "+15.1%",
+      "category_avg_10y": "+17.2%",
       "category_avg_all": "+18.4%",
       "rank_3y": "9",
       "rank_5y": "--",
@@ -17691,7 +17691,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:57+00:00",
+      "fetched_at": "2026-12-13T04:55:25+00:00",
       "url": "https://groww.in/mutual-funds/bandhan-mid-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -17734,9 +17734,9 @@
       "fund_return_5y": "+12.1%",
       "fund_return_10y": "+14.6%",
       "fund_return_all": "+13.3%",
-      "category_avg_3y": "+10.8%",
-      "category_avg_5y": "+11.2%",
-      "category_avg_10y": "+13.9%",
+      "category_avg_3y": "+10.4%",
+      "category_avg_5y": "+10.9%",
+      "category_avg_10y": "+13.7%",
       "category_avg_all": "+13.2%",
       "rank_3y": "14",
       "rank_5y": "12",
@@ -18273,7 +18273,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:58+00:00",
+      "fetched_at": "2026-12-13T04:55:25+00:00",
       "url": "https://groww.in/mutual-funds/idfc-equity-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -18318,10 +18318,10 @@
       "fund_return_5y": "+14.0%",
       "fund_return_10y": "--",
       "fund_return_all": "+14.1%",
-      "category_avg_3y": "+13.6%",
-      "category_avg_5y": "+15.1%",
+      "category_avg_3y": "+13.5%",
+      "category_avg_5y": "+14.8%",
       "category_avg_10y": "--",
-      "category_avg_all": "+19.3%",
+      "category_avg_all": "+19.4%",
       "rank_3y": "19",
       "rank_5y": "7",
       "rank_10y": "--",
@@ -19015,7 +19015,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:58+00:00",
+      "fetched_at": "2026-12-13T04:55:25+00:00",
       "url": "https://groww.in/mutual-funds/bandhan-multi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -19059,13 +19059,13 @@
       "fund_return_5y": "+10.8%",
       "fund_return_10y": "+12.6%",
       "fund_return_all": "+13.8%",
-      "category_avg_3y": "+11.6%",
-      "category_avg_5y": "+12.1%",
-      "category_avg_10y": "+14.8%",
+      "category_avg_3y": "+11.4%",
+      "category_avg_5y": "+11.9%",
+      "category_avg_10y": "+14.7%",
       "category_avg_all": "+14.4%",
-      "rank_3y": "27",
-      "rank_5y": "25",
-      "rank_10y": "18",
+      "rank_3y": "30",
+      "rank_5y": "28",
+      "rank_10y": "20",
       "rank_all": "--"
     },
     "holdings": [
@@ -19604,7 +19604,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-12T06:10:57+00:00",
+      "fetched_at": "2026-12-13T04:55:25+00:00",
       "url": "https://groww.in/mutual-funds/idfc-premier-equity-fund-direct-growth"
     },
     "sip_returns_xirr": {
