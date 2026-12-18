@@ -12,8 +12,8 @@
     "minimum_sip": "₹100",
     "fund_size_aum": "₹1,10,118.08 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+9.18%",
-      "one_day_return": "-0.69%"
+      "three_year_annualised_return": "+9.23%",
+      "one_day_return": "+0.17%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -31,7 +31,7 @@
     },
     "annualised_returns": {
       "fund_return_3y": "+9.2%",
-      "fund_return_5y": "+15.1%",
+      "fund_return_5y": "+15.4%",
       "fund_return_10y": "+14.2%",
       "fund_return_all": "+14.5%",
       "category_avg_3y": "+9.3%",
@@ -2050,15 +2050,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.69%",
-      "1w": "-0.87%",
-      "1m": "+1.24%",
-      "3m": "+5.86%",
-      "6m": "+4.82%",
-      "1y": "+2.66%",
-      "3y": "+9.18%",
-      "5y": "+15.10%",
-      "10y": "+14.17%"
+      "1d": "+0.17%",
+      "1w": "-0.09%",
+      "1m": "+1.19%",
+      "3m": "+5.64%",
+      "6m": "+4.58%",
+      "1y": "+2.96%",
+      "3y": "+9.23%",
+      "5y": "+15.41%",
+      "10y": "+14.19%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.54,
@@ -2077,7 +2077,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 5,
       "total_expense_ratio_incl_gst": "0.77%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -2089,14 +2089,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:52+00:00",
+      "fetched_at": "2026-12-18T17:54:05+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-balanced-advantage-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+9.53%",
-      "3Y": "+5.77%",
-      "5Y": "+12.00%",
-      "10Y": "+14.83%"
+      "1Y": "+9.84%",
+      "3Y": "+5.87%",
+      "5Y": "+12.06%",
+      "10Y": "+14.85%"
     }
   },
   {
@@ -2112,8 +2112,8 @@
     "minimum_sip": "₹100",
     "fund_size_aum": "₹21,151.56 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+8.99%",
-      "one_day_return": "-0.59%"
+      "three_year_annualised_return": "+9.02%",
+      "one_day_return": "+0.09%"
     },
     "historical_returns": {
       "3_months_total_investment": "₹300",
@@ -2131,7 +2131,7 @@
     },
     "annualised_returns": {
       "fund_return_3y": "+9.0%",
-      "fund_return_5y": "+15.5%",
+      "fund_return_5y": "+15.8%",
       "fund_return_10y": "--",
       "fund_return_all": "+15.3%",
       "category_avg_3y": "+13.5%",
@@ -2900,14 +2900,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.59%",
-      "1w": "-0.32%",
-      "1m": "+2.31%",
-      "3m": "+5.90%",
-      "6m": "+5.16%",
-      "1y": "+2.08%",
-      "3y": "+8.99%",
-      "5y": "+15.50%",
+      "1d": "+0.09%",
+      "1w": "+0.53%",
+      "1m": "+2.22%",
+      "3m": "+5.40%",
+      "6m": "+4.73%",
+      "1y": "+2.73%",
+      "3y": "+9.02%",
+      "5y": "+15.82%",
       "10y": "--"
     },
     "risk_ratios": {
@@ -2927,7 +2927,7 @@
       "launch_date": "10-Dec-2021",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "0.94%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -2939,13 +2939,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:51+00:00",
+      "fetched_at": "2026-12-18T17:54:05+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+11.85%",
-      "3Y": "+5.37%",
-      "5Y": "+12.96%"
+      "1Y": "+11.98%",
+      "3Y": "+5.42%",
+      "5Y": "+12.98%"
     }
   },
   {
@@ -2957,12 +2957,12 @@
     "risk_level": "Very High Risk",
     "nav": "₹2,465.44",
     "nav_date": "17 Dec '26",
-    "expense_ratio": "0.55%",
+    "expense_ratio": "0.56%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹1,24,983.04 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+15.05%",
-      "one_day_return": "-0.74%"
+      "three_year_annualised_return": "+15.11%",
+      "one_day_return": "+0.20%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -2980,14 +2980,14 @@
     },
     "annualised_returns": {
       "fund_return_3y": "+15.1%",
-      "fund_return_5y": "+18.6%",
-      "fund_return_10y": "+17.3%",
+      "fund_return_5y": "+19.1%",
+      "fund_return_10y": "+17.4%",
       "fund_return_all": "+16.4%",
       "category_avg_3y": "+11.4%",
       "category_avg_5y": "+11.9%",
       "category_avg_10y": "+14.7%",
       "category_avg_all": "+14.4%",
-      "rank_3y": "6",
+      "rank_3y": "7",
       "rank_5y": "1",
       "rank_10y": "2",
       "rank_all": "--"
@@ -3593,15 +3593,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.74%",
-      "1w": "-0.28%",
-      "1m": "+3.76%",
-      "3m": "+10.99%",
-      "6m": "+12.72%",
-      "1y": "+9.32%",
-      "3y": "+15.05%",
-      "5y": "+18.65%",
-      "10y": "+17.33%"
+      "1d": "+0.20%",
+      "1w": "+0.63%",
+      "1m": "+3.64%",
+      "3m": "+10.72%",
+      "6m": "+12.61%",
+      "1y": "+9.75%",
+      "3y": "+15.11%",
+      "5y": "+19.14%",
+      "10y": "+17.35%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.82,
@@ -3619,8 +3619,8 @@
       "benchmark": "NIFTY 500 Total Return Index",
       "launch_date": "01-Jan-2013",
       "groww_rating": 5,
-      "total_expense_ratio_incl_gst": "0.73%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "total_expense_ratio_incl_gst": "0.74%",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -3632,14 +3632,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:51+00:00",
+      "fetched_at": "2026-12-18T17:54:04+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+23.02%",
-      "3Y": "+12.26%",
-      "5Y": "+17.31%",
-      "10Y": "+18.32%"
+      "1Y": "+23.36%",
+      "3Y": "+12.38%",
+      "5Y": "+17.38%",
+      "10Y": "+18.34%"
     }
   },
   {
@@ -3655,8 +3655,8 @@
     "minimum_sip": "₹100",
     "fund_size_aum": "₹1,09,847.79 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+13.25%",
-      "one_day_return": "-0.49%"
+      "three_year_annualised_return": "+13.36%",
+      "one_day_return": "+0.32%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -3673,8 +3673,8 @@
       "10_years_return": "+170.66%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+13.2%",
-      "fund_return_5y": "+19.0%",
+      "fund_return_3y": "+13.4%",
+      "fund_return_5y": "+19.5%",
       "fund_return_10y": "+18.1%",
       "fund_return_all": "+19.8%",
       "category_avg_3y": "+13.1%",
@@ -4182,15 +4182,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.49%",
-      "1w": "-0.58%",
-      "1m": "+1.41%",
-      "3m": "+2.57%",
-      "6m": "+4.60%",
-      "1y": "+4.99%",
-      "3y": "+13.25%",
-      "5y": "+19.04%",
-      "10y": "+18.10%"
+      "1d": "+0.32%",
+      "1w": "+0.64%",
+      "1m": "+1.63%",
+      "3m": "+2.09%",
+      "6m": "+4.47%",
+      "1y": "+5.54%",
+      "3y": "+13.36%",
+      "5y": "+19.53%",
+      "10y": "+18.13%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.65,
@@ -4209,7 +4209,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
       "total_expense_ratio_incl_gst": "0.73%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -4221,14 +4221,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:51+00:00",
+      "fetched_at": "2026-12-18T17:54:04+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+10.05%",
-      "3Y": "+9.08%",
-      "5Y": "+17.14%",
-      "10Y": "+19.24%"
+      "1Y": "+10.68%",
+      "3Y": "+9.28%",
+      "5Y": "+17.26%",
+      "10Y": "+19.29%"
     }
   },
   {
@@ -4240,12 +4240,12 @@
     "risk_level": "Very High Risk",
     "nav": "₹1,296.97",
     "nav_date": "17 Dec '26",
-    "expense_ratio": "0.80%",
+    "expense_ratio": "0.81%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹41,863.23 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+7.72%",
-      "one_day_return": "-0.49%"
+      "three_year_annualised_return": "+7.79%",
+      "one_day_return": "+0.22%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -4262,15 +4262,15 @@
       "10_years_return": "+96.58%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+7.7%",
-      "fund_return_5y": "+12.4%",
-      "fund_return_10y": "+13.5%",
+      "fund_return_3y": "+7.8%",
+      "fund_return_5y": "+12.8%",
+      "fund_return_10y": "+13.6%",
       "fund_return_all": "+13.2%",
       "category_avg_3y": "+10.4%",
       "category_avg_5y": "+10.9%",
       "category_avg_10y": "+13.7%",
       "category_avg_all": "+13.2%",
-      "rank_3y": "55",
+      "rank_3y": "54",
       "rank_5y": "9",
       "rank_10y": "14",
       "rank_all": "--"
@@ -4605,15 +4605,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.49%",
-      "1w": "-0.04%",
-      "1m": "+1.70%",
-      "3m": "+8.53%",
-      "6m": "+7.52%",
-      "1y": "+2.04%",
-      "3y": "+7.72%",
-      "5y": "+12.44%",
-      "10y": "+13.54%"
+      "1d": "+0.22%",
+      "1w": "+0.83%",
+      "1m": "+1.42%",
+      "3m": "+8.38%",
+      "6m": "+7.57%",
+      "1y": "+2.61%",
+      "3y": "+7.79%",
+      "5y": "+12.84%",
+      "10y": "+13.56%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.37,
@@ -4631,8 +4631,8 @@
       "benchmark": "NIFTY 100 Total Return Index",
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
-      "total_expense_ratio_incl_gst": "0.99%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "total_expense_ratio_incl_gst": "1.00%",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -4644,14 +4644,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:51+00:00",
+      "fetched_at": "2026-12-18T17:54:05+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+13.67%",
-      "3Y": "+5.56%",
-      "5Y": "+10.63%",
-      "10Y": "+13.15%"
+      "1Y": "+14.08%",
+      "3Y": "+5.70%",
+      "5Y": "+10.70%",
+      "10Y": "+13.18%"
     }
   },
   {
@@ -4667,8 +4667,8 @@
     "minimum_sip": "₹100",
     "fund_size_aum": "₹40,825.89 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+6.52%",
-      "one_day_return": "-0.23%"
+      "three_year_annualised_return": "+6.66%",
+      "one_day_return": "+0.41%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -4685,16 +4685,16 @@
       "10_years_return": "+142.94%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+6.5%",
-      "fund_return_5y": "+13.4%",
+      "fund_return_3y": "+6.7%",
+      "fund_return_5y": "+13.8%",
       "fund_return_10y": "+17.8%",
-      "fund_return_all": "+17.7%",
+      "fund_return_all": "+17.8%",
       "category_avg_3y": "+12.7%",
       "category_avg_5y": "+15.3%",
       "category_avg_10y": "+18.4%",
       "category_avg_all": "+20.0%",
       "rank_3y": "35",
-      "rank_5y": "17",
+      "rank_5y": "19",
       "rank_10y": "7",
       "rank_all": "--"
     },
@@ -5266,15 +5266,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.23%",
-      "1w": "-1.62%",
-      "1m": "-0.35%",
-      "3m": "-1.70%",
-      "6m": "-0.48%",
-      "1y": "-1.27%",
-      "3y": "+6.52%",
-      "5y": "+13.36%",
-      "10y": "+17.79%"
+      "1d": "+0.41%",
+      "1w": "-0.36%",
+      "1m": "+0.05%",
+      "3m": "-1.85%",
+      "6m": "-0.37%",
+      "1y": "-0.34%",
+      "3y": "+6.66%",
+      "5y": "+13.81%",
+      "10y": "+17.83%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.2,
@@ -5293,7 +5293,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "0.79%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -5305,14 +5305,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:51+00:00",
+      "fetched_at": "2026-12-18T17:54:05+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+2.27%",
-      "3Y": "+2.19%",
-      "5Y": "+10.91%",
-      "10Y": "+16.88%"
+      "1Y": "+3.09%",
+      "3Y": "+2.46%",
+      "5Y": "+11.06%",
+      "10Y": "+16.94%"
     }
   },
   {
@@ -5322,14 +5322,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Small Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹101.66",
-    "nav_date": "17 Dec '26",
-    "expense_ratio": "0.70%",
+    "nav": "₹102.33",
+    "nav_date": "18 Dec '26",
+    "expense_ratio": "0.71%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹9,740.99 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+7.80%",
-      "one_day_return": "-0.38%"
+      "three_year_annualised_return": "+7.94%",
+      "one_day_return": "+0.41%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -5346,16 +5346,16 @@
       "10_years_return": "+148.03%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+7.8%",
-      "fund_return_5y": "+12.9%",
+      "fund_return_3y": "+7.9%",
+      "fund_return_5y": "+13.3%",
       "fund_return_10y": "+16.7%",
-      "fund_return_all": "+16.2%",
+      "fund_return_all": "+16.3%",
       "category_avg_3y": "+12.7%",
       "category_avg_5y": "+15.3%",
       "category_avg_10y": "+18.4%",
       "category_avg_all": "+20.0%",
       "rank_3y": "33",
-      "rank_5y": "23",
+      "rank_5y": "24",
       "rank_10y": "9",
       "rank_all": "--"
     },
@@ -6122,15 +6122,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.38%",
-      "1w": "-0.31%",
-      "1m": "+0.38%",
-      "3m": "-0.39%",
-      "6m": "+1.92%",
-      "1y": "+5.21%",
-      "3y": "+7.80%",
-      "5y": "+12.87%",
-      "10y": "+16.70%"
+      "1d": "+0.41%",
+      "1w": "+0.65%",
+      "1m": "+0.67%",
+      "3m": "-1.00%",
+      "6m": "+1.88%",
+      "1y": "+6.11%",
+      "3y": "+7.94%",
+      "5y": "+13.33%",
+      "10y": "+16.74%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.28,
@@ -6148,8 +6148,8 @@
       "benchmark": "NIFTY Smallcap 250 Total Return Index",
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
-      "total_expense_ratio_incl_gst": "1.13%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "total_expense_ratio_incl_gst": "1.14%",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -6161,14 +6161,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:52+00:00",
+      "fetched_at": "2026-12-18T17:54:05+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+7.90%",
-      "3Y": "+4.60%",
-      "5Y": "+11.02%",
-      "10Y": "+17.34%"
+      "1Y": "+8.74%",
+      "3Y": "+4.88%",
+      "5Y": "+11.18%",
+      "10Y": "+17.40%"
     }
   },
   {
@@ -6178,14 +6178,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Mid Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹380.79",
-    "nav_date": "17 Dec '26",
+    "nav": "₹383.72",
+    "nav_date": "18 Dec '26",
     "expense_ratio": "0.85%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹8,453.30 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+15.80%",
-      "one_day_return": "-0.59%"
+      "three_year_annualised_return": "+15.98%",
+      "one_day_return": "+0.52%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -6202,10 +6202,10 @@
       "10_years_return": "+158.13%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+15.8%",
-      "fund_return_5y": "+16.4%",
+      "fund_return_3y": "+16.0%",
+      "fund_return_5y": "+16.9%",
       "fund_return_10y": "+17.2%",
-      "fund_return_all": "+18.7%",
+      "fund_return_all": "+18.8%",
       "category_avg_3y": "+13.1%",
       "category_avg_5y": "+15.1%",
       "category_avg_10y": "+17.2%",
@@ -6777,15 +6777,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.59%",
-      "1w": "-2.04%",
-      "1m": "-0.01%",
-      "3m": "+0.92%",
-      "6m": "-1.55%",
-      "1y": "+9.07%",
-      "3y": "+15.80%",
-      "5y": "+16.37%",
-      "10y": "+17.20%"
+      "1d": "+0.52%",
+      "1w": "-0.37%",
+      "1m": "+0.84%",
+      "3m": "+0.48%",
+      "6m": "-1.45%",
+      "1y": "+10.40%",
+      "3y": "+15.98%",
+      "5y": "+16.91%",
+      "10y": "+17.25%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.68,
@@ -6804,7 +6804,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
       "total_expense_ratio_incl_gst": "1.06%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -6816,14 +6816,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:51+00:00",
+      "fetched_at": "2026-12-18T17:54:05+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-mid-cap-direct-plan-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+7.37%",
-      "3Y": "+10.88%",
-      "5Y": "+17.19%",
-      "10Y": "+18.26%"
+      "1Y": "+8.44%",
+      "3Y": "+11.23%",
+      "5Y": "+17.39%",
+      "10Y": "+18.35%"
     }
   },
   {
@@ -6833,14 +6833,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Large Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹126.23",
-    "nav_date": "17 Dec '26",
-    "expense_ratio": "0.71%",
+    "nav": "₹126.27",
+    "nav_date": "18 Dec '26",
+    "expense_ratio": "0.72%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹83,737.79 Cr",
     "performance_metrics": {
       "three_year_annualised_return": "+9.76%",
-      "one_day_return": "-0.62%"
+      "one_day_return": "+0.02%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -6858,7 +6858,7 @@
     },
     "annualised_returns": {
       "fund_return_3y": "+9.8%",
-      "fund_return_5y": "+12.6%",
+      "fund_return_5y": "+13.0%",
       "fund_return_10y": "+14.8%",
       "fund_return_all": "+14.7%",
       "category_avg_3y": "+10.4%",
@@ -7464,14 +7464,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.62%",
-      "1w": "-0.34%",
-      "1m": "+1.96%",
-      "3m": "+9.56%",
-      "6m": "+6.33%",
-      "1y": "-0.06%",
+      "1d": "+0.02%",
+      "1w": "+0.37%",
+      "1m": "+1.63%",
+      "3m": "+9.02%",
+      "6m": "+5.95%",
+      "1y": "+0.22%",
       "3y": "+9.76%",
-      "5y": "+12.62%",
+      "5y": "+12.96%",
       "10y": "+14.80%"
     },
     "risk_ratios": {
@@ -7490,8 +7490,8 @@
       "benchmark": "NIFTY 100 Total Return Index",
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
-      "total_expense_ratio_incl_gst": "0.99%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "total_expense_ratio_incl_gst": "1.00%",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -7503,14 +7503,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:52+00:00",
+      "fetched_at": "2026-12-18T17:54:05+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-large-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+11.97%",
+      "1Y": "+11.93%",
       "3Y": "+5.99%",
       "5Y": "+11.50%",
-      "10Y": "+14.22%"
+      "10Y": "+14.21%"
     }
   },
   {
@@ -7520,14 +7520,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Multi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹942.01",
-    "nav_date": "17 Dec '26",
+    "nav": "₹947.80",
+    "nav_date": "18 Dec '26",
     "expense_ratio": "0.77%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹19,469.49 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+11.16%",
-      "one_day_return": "-0.53%"
+      "three_year_annualised_return": "+11.21%",
+      "one_day_return": "+0.17%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -7545,8 +7545,8 @@
     },
     "annualised_returns": {
       "fund_return_3y": "+11.2%",
-      "fund_return_5y": "+14.4%",
-      "fund_return_10y": "+15.2%",
+      "fund_return_5y": "+14.7%",
+      "fund_return_10y": "+15.3%",
       "fund_return_all": "+15.6%",
       "category_avg_3y": "+13.5%",
       "category_avg_5y": "+14.8%",
@@ -8629,15 +8629,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.53%",
-      "1w": "-1.44%",
-      "1m": "+0.43%",
-      "3m": "+0.76%",
-      "6m": "-1.44%",
-      "1y": "+6.36%",
-      "3y": "+11.16%",
-      "5y": "+14.36%",
-      "10y": "+15.25%"
+      "1d": "+0.17%",
+      "1w": "-0.44%",
+      "1m": "+0.71%",
+      "3m": "-0.16%",
+      "6m": "-1.72%",
+      "1y": "+7.04%",
+      "3y": "+11.21%",
+      "5y": "+14.73%",
+      "10y": "+15.26%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.52,
@@ -8656,7 +8656,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
       "total_expense_ratio_incl_gst": "0.99%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -8668,14 +8668,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:52+00:00",
+      "fetched_at": "2026-12-18T17:54:05+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-multi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+5.88%",
-      "3Y": "+6.34%",
-      "5Y": "+13.31%",
-      "10Y": "+15.59%"
+      "1Y": "+6.20%",
+      "3Y": "+6.45%",
+      "5Y": "+13.37%",
+      "10Y": "+15.62%"
     }
   },
   {
@@ -8685,14 +8685,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Flexi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹23.00",
-    "nav_date": "17 Dec '26",
-    "expense_ratio": "0.61%",
+    "nav": "₹23.04",
+    "nav_date": "18 Dec '26",
+    "expense_ratio": "0.62%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹28,614.10 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+14.51%",
-      "one_day_return": "-0.78%"
+      "three_year_annualised_return": "+14.66%",
+      "one_day_return": "+0.44%"
     },
     "historical_returns": {
       "6_months_total_investment": "₹600",
@@ -8709,16 +8709,16 @@
       "5_years_return": "+47.92%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+14.5%",
-      "fund_return_5y": "+16.3%",
+      "fund_return_3y": "+14.7%",
+      "fund_return_5y": "+16.7%",
       "fund_return_10y": "--",
-      "fund_return_all": "+16.5%",
+      "fund_return_all": "+16.6%",
       "category_avg_3y": "+11.4%",
       "category_avg_5y": "+11.9%",
       "category_avg_10y": "+14.7%",
       "category_avg_all": "+14.4%",
       "rank_3y": "10",
-      "rank_5y": "3",
+      "rank_5y": "5",
       "rank_10y": "--",
       "rank_all": "--"
     },
@@ -9308,14 +9308,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.78%",
-      "1w": "-0.61%",
-      "1m": "+3.06%",
-      "3m": "+8.17%",
-      "6m": "+11.93%",
-      "1y": "+9.94%",
-      "3y": "+14.51%",
-      "5y": "+16.34%",
+      "1d": "+0.44%",
+      "1w": "+0.57%",
+      "1m": "+3.14%",
+      "3m": "+7.83%",
+      "6m": "+11.92%",
+      "1y": "+10.79%",
+      "3y": "+14.66%",
+      "5y": "+16.73%",
       "10y": "--"
     },
     "risk_ratios": {
@@ -9334,8 +9334,8 @@
       "benchmark": "BSE 500 Total Return Index",
       "launch_date": "17-Jul-2021",
       "groww_rating": 4,
-      "total_expense_ratio_incl_gst": "0.83%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "total_expense_ratio_incl_gst": "0.84%",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -9347,13 +9347,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:52+00:00",
+      "fetched_at": "2026-12-18T17:54:05+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-flexi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+22.44%",
-      "3Y": "+12.42%",
-      "5Y": "+16.29%"
+      "1Y": "+23.34%",
+      "3Y": "+12.70%",
+      "5Y": "+16.46%"
     }
   },
   {
@@ -9363,14 +9363,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Small Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹212.49",
-    "nav_date": "17 Dec '26",
+    "nav": "₹214.39",
+    "nav_date": "18 Dec '26",
     "expense_ratio": "0.62%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹42,243.71 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+9.30%",
-      "one_day_return": "-0.66%"
+      "three_year_annualised_return": "+9.54%",
+      "one_day_return": "+0.68%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹6,000",
@@ -9387,15 +9387,15 @@
       "10_years_return": "+146.85%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+9.3%",
-      "fund_return_5y": "+12.8%",
+      "fund_return_3y": "+9.5%",
+      "fund_return_5y": "+13.2%",
       "fund_return_10y": "+19.0%",
       "fund_return_all": "+22.2%",
       "category_avg_3y": "+12.7%",
       "category_avg_5y": "+15.3%",
       "category_avg_10y": "+18.4%",
       "category_avg_all": "+20.0%",
-      "rank_3y": "24",
+      "rank_3y": "23",
       "rank_5y": "25",
       "rank_10y": "3",
       "rank_all": "--"
@@ -9870,15 +9870,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.66%",
-      "1w": "-1.18%",
-      "1m": "+0.70%",
-      "3m": "-0.10%",
-      "6m": "+6.26%",
-      "1y": "+10.32%",
-      "3y": "+9.30%",
-      "5y": "+12.79%",
-      "10y": "+18.97%"
+      "1d": "+0.68%",
+      "1w": "-0.15%",
+      "1m": "+1.36%",
+      "3m": "+0.44%",
+      "6m": "+6.33%",
+      "1y": "+11.80%",
+      "3y": "+9.54%",
+      "5y": "+13.17%",
+      "10y": "+19.04%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.34,
@@ -9897,7 +9897,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "0.81%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -9909,14 +9909,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:53+00:00",
+      "fetched_at": "2026-12-18T17:54:05+00:00",
       "url": "https://groww.in/mutual-funds/sbi-small-midcap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+15.32%",
-      "3Y": "+6.57%",
-      "5Y": "+11.46%",
-      "10Y": "+17.29%"
+      "1Y": "+16.76%",
+      "3Y": "+7.02%",
+      "5Y": "+11.72%",
+      "10Y": "+17.41%"
     }
   },
   {
@@ -9926,14 +9926,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Mid Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹266.88",
-    "nav_date": "17 Dec '26",
+    "nav": "₹268.78",
+    "nav_date": "18 Dec '26",
     "expense_ratio": "0.73%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹23,982.33 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+7.57%",
-      "one_day_return": "-0.16%"
+      "three_year_annualised_return": "+7.55%",
+      "one_day_return": "-0.04%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹6,000",
@@ -9950,8 +9950,8 @@
       "10_years_return": "+123.05%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+7.6%",
-      "fund_return_5y": "+11.9%",
+      "fund_return_3y": "+7.5%",
+      "fund_return_5y": "+12.3%",
       "fund_return_10y": "+14.7%",
       "fund_return_all": "+17.5%",
       "category_avg_3y": "+13.1%",
@@ -10371,15 +10371,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.16%",
-      "1w": "-0.41%",
-      "1m": "+1.24%",
-      "3m": "+1.30%",
-      "6m": "+0.41%",
-      "1y": "+2.68%",
-      "3y": "+7.57%",
-      "5y": "+11.86%",
-      "10y": "+14.71%"
+      "1d": "-0.04%",
+      "1w": "+0.09%",
+      "1m": "+1.29%",
+      "3m": "+0.22%",
+      "6m": "-0.07%",
+      "1y": "+2.73%",
+      "3y": "+7.55%",
+      "5y": "+12.35%",
+      "10y": "+14.70%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.28,
@@ -10398,7 +10398,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "1.02%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -10410,14 +10410,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:53+00:00",
+      "fetched_at": "2026-12-18T17:54:05+00:00",
       "url": "https://groww.in/mutual-funds/sbi-mid-cap-direct-plan-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+3.42%",
-      "3Y": "+3.44%",
-      "5Y": "+9.92%",
-      "10Y": "+15.58%"
+      "1Y": "+3.32%",
+      "3Y": "+3.41%",
+      "5Y": "+9.90%",
+      "10Y": "+15.56%"
     }
   },
   {
@@ -10427,14 +10427,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Large Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹110.11",
-    "nav_date": "17 Dec '26",
+    "nav": "₹110.00",
+    "nav_date": "18 Dec '26",
     "expense_ratio": "0.64%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹58,228.20 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+9.38%",
-      "one_day_return": "-0.72%"
+      "three_year_annualised_return": "+9.39%",
+      "one_day_return": "+0.04%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹6,000",
@@ -10452,7 +10452,7 @@
     },
     "annualised_returns": {
       "fund_return_3y": "+9.4%",
-      "fund_return_5y": "+10.9%",
+      "fund_return_5y": "+11.3%",
       "fund_return_10y": "+13.6%",
       "fund_return_all": "+14.4%",
       "category_avg_3y": "+10.4%",
@@ -10866,14 +10866,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.72%",
-      "1w": "-0.59%",
-      "1m": "+2.07%",
-      "3m": "+9.87%",
-      "6m": "+5.82%",
-      "1y": "+3.94%",
-      "3y": "+9.38%",
-      "5y": "+10.93%",
+      "1d": "+0.04%",
+      "1w": "+0.19%",
+      "1m": "+1.52%",
+      "3m": "+9.14%",
+      "6m": "+5.56%",
+      "1y": "+4.19%",
+      "3y": "+9.39%",
+      "5y": "+11.35%",
       "10y": "+13.58%"
     },
     "risk_ratios": {
@@ -10893,7 +10893,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "0.81%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -10905,13 +10905,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:52+00:00",
+      "fetched_at": "2026-12-18T17:54:05+00:00",
       "url": "https://groww.in/mutual-funds/sbi-large-cap-direct-plan-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+13.88%",
-      "3Y": "+7.54%",
-      "5Y": "+10.78%",
+      "1Y": "+13.89%",
+      "3Y": "+7.55%",
+      "5Y": "+10.79%",
       "10Y": "+13.05%"
     }
   },
@@ -10922,14 +10922,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Multi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹18.63",
-    "nav_date": "17 Dec '26",
+    "nav": "₹18.70",
+    "nav_date": "18 Dec '26",
     "expense_ratio": "0.72%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹24,950.24 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+11.79%",
-      "one_day_return": "-0.46%"
+      "three_year_annualised_return": "+11.94%",
+      "one_day_return": "+0.42%"
     },
     "historical_returns": {
       "3_months_total_investment": "₹1,500",
@@ -10946,10 +10946,10 @@
       "3_years_return": "+10.37%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+11.8%",
+      "fund_return_3y": "+11.9%",
       "fund_return_5y": "--",
       "fund_return_10y": "--",
-      "fund_return_all": "+13.8%",
+      "fund_return_all": "+13.9%",
       "category_avg_3y": "+13.5%",
       "category_avg_5y": "+14.8%",
       "category_avg_10y": "--",
@@ -11457,13 +11457,13 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.46%",
-      "1w": "-0.13%",
+      "1d": "+0.42%",
+      "1w": "+0.77%",
       "1m": "+3.29%",
-      "3m": "+5.93%",
-      "6m": "+6.95%",
-      "1y": "+5.85%",
-      "3y": "+11.79%",
+      "3m": "+5.68%",
+      "6m": "+6.98%",
+      "1y": "+6.88%",
+      "3y": "+11.94%",
       "5y": "--",
       "10y": "--"
     },
@@ -11484,7 +11484,7 @@
       "launch_date": "08-Mar-2022",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "1.04%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -11496,12 +11496,12 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:53+00:00",
+      "fetched_at": "2026-12-18T17:54:06+00:00",
       "url": "https://groww.in/mutual-funds/sbi-multicap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+14.84%",
-      "3Y": "+7.95%"
+      "1Y": "+15.70%",
+      "3Y": "+8.23%"
     }
   },
   {
@@ -11511,14 +11511,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Flexi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹129.81",
-    "nav_date": "17 Dec '26",
+    "nav": "₹130.58",
+    "nav_date": "18 Dec '26",
     "expense_ratio": "0.71%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹23,384.38 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+8.15%",
-      "one_day_return": "-0.50%"
+      "three_year_annualised_return": "+8.34%",
+      "one_day_return": "+0.54%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹6,000",
@@ -11535,16 +11535,16 @@
       "10_years_return": "+85.52%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+8.2%",
-      "fund_return_5y": "+9.5%",
+      "fund_return_3y": "+8.3%",
+      "fund_return_5y": "+10.0%",
       "fund_return_10y": "+13.4%",
-      "fund_return_all": "+14.7%",
+      "fund_return_all": "+14.8%",
       "category_avg_3y": "+11.4%",
       "category_avg_5y": "+11.9%",
       "category_avg_10y": "+14.7%",
       "category_avg_all": "+14.4%",
-      "rank_3y": "42",
-      "rank_5y": "33",
+      "rank_3y": "41",
+      "rank_5y": "32",
       "rank_10y": "16",
       "rank_all": "--"
     },
@@ -11950,15 +11950,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.50%",
-      "1w": "-0.14%",
-      "1m": "+2.87%",
-      "3m": "+8.36%",
-      "6m": "+8.08%",
-      "1y": "+2.89%",
-      "3y": "+8.15%",
-      "5y": "+9.53%",
-      "10y": "+13.37%"
+      "1d": "+0.54%",
+      "1w": "+1.02%",
+      "1m": "+2.97%",
+      "3m": "+8.59%",
+      "6m": "+8.20%",
+      "1y": "+3.76%",
+      "3y": "+8.34%",
+      "5y": "+9.98%",
+      "10y": "+13.42%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.34,
@@ -11977,7 +11977,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "1.22%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -11989,14 +11989,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:53+00:00",
+      "fetched_at": "2026-12-18T17:54:06+00:00",
       "url": "https://groww.in/mutual-funds/sbi-flexicap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+14.56%",
-      "3Y": "+6.22%",
-      "5Y": "+9.58%",
-      "10Y": "+12.30%"
+      "1Y": "+15.69%",
+      "3Y": "+6.58%",
+      "5Y": "+9.79%",
+      "10Y": "+12.40%"
     }
   },
   {
@@ -12006,14 +12006,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Small Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹139.35",
-    "nav_date": "17 Dec '26",
+    "nav": "₹140.11",
+    "nav_date": "18 Dec '26",
     "expense_ratio": "0.51%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹31,810.11 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+12.85%",
-      "one_day_return": "-0.57%"
+      "three_year_annualised_return": "+13.12%",
+      "one_day_return": "+0.77%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -12030,15 +12030,15 @@
       "10_years_return": "+183.35%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+12.8%",
-      "fund_return_5y": "+15.4%",
-      "fund_return_10y": "+20.2%",
-      "fund_return_all": "+22.3%",
+      "fund_return_3y": "+13.1%",
+      "fund_return_5y": "+15.9%",
+      "fund_return_10y": "+20.3%",
+      "fund_return_all": "+22.4%",
       "category_avg_3y": "+12.7%",
       "category_avg_5y": "+15.3%",
       "category_avg_10y": "+18.4%",
       "category_avg_all": "+20.0%",
-      "rank_3y": "11",
+      "rank_3y": "14",
       "rank_5y": "12",
       "rank_10y": "2",
       "rank_all": "--"
@@ -12874,15 +12874,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.57%",
-      "1w": "-1.31%",
-      "1m": "+2.84%",
-      "3m": "+3.01%",
-      "6m": "+8.34%",
-      "1y": "+14.61%",
-      "3y": "+12.85%",
-      "5y": "+15.40%",
-      "10y": "+20.17%"
+      "1d": "+0.77%",
+      "1w": "+0.09%",
+      "1m": "+3.59%",
+      "3m": "+3.08%",
+      "6m": "+8.46%",
+      "1y": "+16.24%",
+      "3y": "+13.12%",
+      "5y": "+15.90%",
+      "10y": "+20.26%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.5,
@@ -12901,7 +12901,7 @@
       "launch_date": "29-Nov-2013",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "0.69%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -12913,14 +12913,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:53+00:00",
+      "fetched_at": "2026-12-18T17:54:06+00:00",
       "url": "https://groww.in/mutual-funds/axis-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+21.07%",
-      "3Y": "+11.11%",
-      "5Y": "+15.42%",
-      "10Y": "+20.23%"
+      "1Y": "+22.75%",
+      "3Y": "+11.63%",
+      "5Y": "+15.72%",
+      "10Y": "+20.37%"
     }
   },
   {
@@ -12930,14 +12930,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Mid Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹149.81",
-    "nav_date": "17 Dec '26",
+    "nav": "₹150.47",
+    "nav_date": "18 Dec '26",
     "expense_ratio": "0.48%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹36,266.16 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+15.14%",
-      "one_day_return": "-0.60%"
+      "three_year_annualised_return": "+15.47%",
+      "one_day_return": "+0.91%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -12954,9 +12954,9 @@
       "10_years_return": "+152.29%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+15.1%",
-      "fund_return_5y": "+13.8%",
-      "fund_return_10y": "+19.2%",
+      "fund_return_3y": "+15.5%",
+      "fund_return_5y": "+14.3%",
+      "fund_return_10y": "+19.3%",
       "fund_return_all": "+18.6%",
       "category_avg_3y": "+13.1%",
       "category_avg_5y": "+15.1%",
@@ -13552,15 +13552,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.60%",
-      "1w": "-0.85%",
-      "1m": "+2.66%",
-      "3m": "+5.88%",
-      "6m": "+7.49%",
-      "1y": "+13.03%",
-      "3y": "+15.14%",
-      "5y": "+13.78%",
-      "10y": "+19.21%"
+      "1d": "+0.91%",
+      "1w": "+0.67%",
+      "1m": "+3.56%",
+      "3m": "+6.07%",
+      "6m": "+7.85%",
+      "1y": "+14.75%",
+      "3y": "+15.47%",
+      "5y": "+14.32%",
+      "10y": "+19.31%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.68,
@@ -13579,7 +13579,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "0.77%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -13591,14 +13591,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:53+00:00",
+      "fetched_at": "2026-12-18T17:54:06+00:00",
       "url": "https://groww.in/mutual-funds/axis-midcap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+19.36%",
-      "3Y": "+11.65%",
-      "5Y": "+15.67%",
-      "10Y": "+18.10%"
+      "1Y": "+21.36%",
+      "3Y": "+12.27%",
+      "5Y": "+16.03%",
+      "10Y": "+18.26%"
     }
   },
   {
@@ -13608,14 +13608,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Large Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹75.75",
-    "nav_date": "17 Dec '26",
-    "expense_ratio": "0.61%",
+    "nav": "₹75.85",
+    "nav_date": "18 Dec '26",
+    "expense_ratio": "0.62%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹33,371.92 Cr",
     "performance_metrics": {
       "three_year_annualised_return": "+9.60%",
-      "one_day_return": "-0.79%"
+      "one_day_return": "+0.01%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -13633,14 +13633,14 @@
     },
     "annualised_returns": {
       "fund_return_3y": "+9.6%",
-      "fund_return_5y": "+8.2%",
+      "fund_return_5y": "+8.5%",
       "fund_return_10y": "+14.7%",
       "fund_return_all": "+13.9%",
       "category_avg_3y": "+10.4%",
       "category_avg_5y": "+10.9%",
       "category_avg_10y": "+13.7%",
       "category_avg_all": "+13.2%",
-      "rank_3y": "33",
+      "rank_3y": "32",
       "rank_5y": "67",
       "rank_10y": "8",
       "rank_all": "--"
@@ -13989,14 +13989,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.79%",
-      "1w": "-0.38%",
-      "1m": "+2.34%",
-      "3m": "+11.76%",
-      "6m": "+11.86%",
-      "1y": "+6.59%",
+      "1d": "+0.01%",
+      "1w": "+0.29%",
+      "1m": "+1.92%",
+      "3m": "+11.38%",
+      "6m": "+11.38%",
+      "1y": "+6.83%",
       "3y": "+9.60%",
-      "5y": "+8.21%",
+      "5y": "+8.48%",
       "10y": "+14.65%"
     },
     "risk_ratios": {
@@ -14015,8 +14015,8 @@
       "benchmark": "BSE 100 Total Return Index",
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
-      "total_expense_ratio_incl_gst": "0.88%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "total_expense_ratio_incl_gst": "0.89%",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -14028,13 +14028,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:54+00:00",
+      "fetched_at": "2026-12-18T17:54:06+00:00",
       "url": "https://groww.in/mutual-funds/axis-large-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+21.34%",
+      "1Y": "+21.25%",
       "3Y": "+8.36%",
-      "5Y": "+10.30%",
+      "5Y": "+10.29%",
       "10Y": "+12.22%"
     }
   },
@@ -14045,14 +14045,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Multi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹22.61",
-    "nav_date": "17 Dec '26",
+    "nav": "₹22.74",
+    "nav_date": "18 Dec '26",
     "expense_ratio": "0.56%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹14,021.18 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+17.67%",
-      "one_day_return": "-0.75%"
+      "three_year_annualised_return": "+18.04%",
+      "one_day_return": "+0.98%"
     },
     "historical_returns": {
       "3_months_total_investment": "₹300",
@@ -14069,10 +14069,10 @@
       "3_years_return": "+22.36%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+17.7%",
+      "fund_return_3y": "+18.0%",
       "fund_return_5y": "--",
       "fund_return_10y": "--",
-      "fund_return_all": "+17.5%",
+      "fund_return_all": "+17.7%",
       "category_avg_3y": "+13.5%",
       "category_avg_5y": "+14.8%",
       "category_avg_10y": "--",
@@ -14690,13 +14690,13 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.75%",
-      "1w": "-0.80%",
-      "1m": "+3.75%",
-      "3m": "+9.43%",
-      "6m": "+15.59%",
-      "1y": "+18.84%",
-      "3y": "+17.67%",
+      "1d": "+0.98%",
+      "1w": "+0.76%",
+      "1m": "+4.68%",
+      "3m": "+9.76%",
+      "6m": "+16.13%",
+      "1y": "+20.46%",
+      "3y": "+18.04%",
       "5y": "--",
       "10y": "--"
     },
@@ -14717,7 +14717,7 @@
       "launch_date": "17-Dec-2021",
       "groww_rating": 5,
       "total_expense_ratio_incl_gst": "0.90%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -14729,13 +14729,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:53+00:00",
+      "fetched_at": "2026-12-18T17:54:06+00:00",
       "url": "https://groww.in/mutual-funds/axis-multicap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+31.42%",
-      "3Y": "+15.54%",
-      "5Y": "+19.71%"
+      "1Y": "+33.70%",
+      "3Y": "+16.21%",
+      "5Y": "+20.10%"
     }
   },
   {
@@ -14745,14 +14745,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Flexi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹33.46",
-    "nav_date": "17 Dec '26",
-    "expense_ratio": "0.61%",
+    "nav": "₹33.55",
+    "nav_date": "18 Dec '26",
+    "expense_ratio": "0.62%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹14,359.02 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+13.21%",
-      "one_day_return": "-1.04%"
+      "three_year_annualised_return": "+13.39%",
+      "one_day_return": "+0.51%"
     },
     "historical_returns": {
       "6_months_total_investment": "₹600",
@@ -14769,16 +14769,16 @@
       "5_years_return": "+35.92%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+13.2%",
-      "fund_return_5y": "+10.1%",
+      "fund_return_3y": "+13.4%",
+      "fund_return_5y": "+10.6%",
       "fund_return_10y": "--",
       "fund_return_all": "+14.2%",
       "category_avg_3y": "+11.4%",
       "category_avg_5y": "+11.9%",
       "category_avg_10y": "+14.7%",
       "category_avg_all": "+14.4%",
-      "rank_3y": "15",
-      "rank_5y": "30",
+      "rank_3y": "14",
+      "rank_5y": "29",
       "rank_10y": "--",
       "rank_all": "--"
     },
@@ -15233,14 +15233,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-1.04%",
-      "1w": "-1.10%",
-      "1m": "+2.84%",
-      "3m": "+7.39%",
-      "6m": "+11.79%",
-      "1y": "+13.23%",
-      "3y": "+13.21%",
-      "5y": "+10.12%",
+      "1d": "+0.51%",
+      "1w": "+0.06%",
+      "1m": "+3.34%",
+      "3m": "+7.17%",
+      "6m": "+11.38%",
+      "1y": "+14.51%",
+      "3y": "+13.39%",
+      "5y": "+10.55%",
       "10y": "--"
     },
     "risk_ratios": {
@@ -15259,8 +15259,8 @@
       "benchmark": "NIFTY 500 Total Return Index",
       "launch_date": "20-Nov-2017",
       "groww_rating": 3,
-      "total_expense_ratio_incl_gst": "0.83%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "total_expense_ratio_incl_gst": "0.84%",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -15272,13 +15272,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:54+00:00",
+      "fetched_at": "2026-12-18T17:54:06+00:00",
       "url": "https://groww.in/mutual-funds/axis-flexi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+24.48%",
-      "3Y": "+11.54%",
-      "5Y": "+13.41%"
+      "1Y": "+25.56%",
+      "3Y": "+11.87%",
+      "5Y": "+13.60%"
     }
   },
   {
@@ -15288,14 +15288,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Small Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹56.70",
-    "nav_date": "17 Dec '26",
+    "nav": "₹57.05",
+    "nav_date": "18 Dec '26",
     "expense_ratio": "0.43%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹38,707.51 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+17.99%",
-      "one_day_return": "-0.55%"
+      "three_year_annualised_return": "+18.09%",
+      "one_day_return": "+0.31%"
     },
     "historical_returns": {
       "6_months_total_investment": "₹600",
@@ -15312,8 +15312,8 @@
       "5_years_return": "+68.37%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+18.0%",
-      "fund_return_5y": "+19.8%",
+      "fund_return_3y": "+18.1%",
+      "fund_return_5y": "+20.2%",
       "fund_return_10y": "--",
       "fund_return_all": "+29.0%",
       "category_avg_3y": "+12.7%",
@@ -15321,7 +15321,7 @@
       "category_avg_10y": "+18.4%",
       "category_avg_all": "+20.0%",
       "rank_3y": "3",
-      "rank_5y": "2",
+      "rank_5y": "3",
       "rank_10y": "--",
       "rank_all": "--"
     },
@@ -16983,14 +16983,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.55%",
-      "1w": "-1.24%",
-      "1m": "-0.21%",
-      "3m": "+0.12%",
-      "6m": "+4.72%",
-      "1y": "+11.90%",
-      "3y": "+17.99%",
-      "5y": "+19.75%",
+      "1d": "+0.31%",
+      "1w": "-0.36%",
+      "1m": "-0.14%",
+      "3m": "-0.17%",
+      "6m": "+4.68%",
+      "1y": "+12.80%",
+      "3y": "+18.09%",
+      "5y": "+20.25%",
       "10y": "--"
     },
     "risk_ratios": {
@@ -17010,7 +17010,7 @@
       "launch_date": "25-Feb-2020",
       "groww_rating": 5,
       "total_expense_ratio_incl_gst": "0.69%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -17022,13 +17022,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:53+00:00",
+      "fetched_at": "2026-12-18T17:54:06+00:00",
       "url": "https://groww.in/mutual-funds/bandhan-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+15.20%",
-      "3Y": "+11.57%",
-      "5Y": "+20.98%"
+      "1Y": "+15.82%",
+      "3Y": "+11.77%",
+      "5Y": "+21.09%"
     }
   },
   {
@@ -17038,14 +17038,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Mid Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹21.07",
-    "nav_date": "17 Dec '26",
-    "expense_ratio": "0.54%",
+    "nav": "₹21.19",
+    "nav_date": "18 Dec '26",
+    "expense_ratio": "0.55%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹2,805.56 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+14.94%",
-      "one_day_return": "-0.61%"
+      "three_year_annualised_return": "+15.33%",
+      "one_day_return": "+1.08%"
     },
     "historical_returns": {
       "3_months_total_investment": "₹300",
@@ -17062,10 +17062,10 @@
       "3_years_return": "+18.28%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+14.9%",
+      "fund_return_3y": "+15.3%",
       "fund_return_5y": "--",
       "fund_return_10y": "--",
-      "fund_return_all": "+18.5%",
+      "fund_return_all": "+18.8%",
       "category_avg_3y": "+13.1%",
       "category_avg_5y": "+15.1%",
       "category_avg_10y": "+17.2%",
@@ -17652,13 +17652,13 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.61%",
-      "1w": "-1.26%",
-      "1m": "+1.24%",
-      "3m": "+3.98%",
-      "6m": "+7.24%",
-      "1y": "+14.51%",
-      "3y": "+14.94%",
+      "1d": "+1.08%",
+      "1w": "+0.61%",
+      "1m": "+2.75%",
+      "3m": "+4.11%",
+      "6m": "+7.55%",
+      "1y": "+16.59%",
+      "3y": "+15.33%",
       "5y": "--",
       "10y": "--"
     },
@@ -17678,8 +17678,8 @@
       "benchmark": "BSE 150 MidCap Index",
       "launch_date": "18-Aug-2022",
       "groww_rating": 3,
-      "total_expense_ratio_incl_gst": "0.78%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "total_expense_ratio_incl_gst": "0.79%",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -17691,12 +17691,12 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:54+00:00",
+      "fetched_at": "2026-12-18T17:54:06+00:00",
       "url": "https://groww.in/mutual-funds/bandhan-mid-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+21.17%",
-      "3Y": "+12.18%"
+      "1Y": "+23.59%",
+      "3Y": "+12.92%"
     }
   },
   {
@@ -17706,14 +17706,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Large Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹98.39",
-    "nav_date": "17 Dec '26",
+    "nav": "₹98.75",
+    "nav_date": "18 Dec '26",
     "expense_ratio": "0.75%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹2,473.86 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+12.10%",
-      "one_day_return": "-0.82%"
+      "three_year_annualised_return": "+12.20%",
+      "one_day_return": "+0.30%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -17730,16 +17730,16 @@
       "10_years_return": "+108.11%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+12.1%",
-      "fund_return_5y": "+12.2%",
-      "fund_return_10y": "+14.7%",
+      "fund_return_3y": "+12.2%",
+      "fund_return_5y": "+12.6%",
+      "fund_return_10y": "+14.8%",
       "fund_return_all": "+13.2%",
       "category_avg_3y": "+10.4%",
       "category_avg_5y": "+10.9%",
       "category_avg_10y": "+13.7%",
       "category_avg_all": "+13.2%",
-      "rank_3y": "17",
-      "rank_5y": "12",
+      "rank_3y": "15",
+      "rank_5y": "11",
       "rank_10y": "7",
       "rank_all": "--"
     },
@@ -18234,15 +18234,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.82%",
-      "1w": "-0.73%",
-      "1m": "+2.13%",
-      "3m": "+10.50%",
-      "6m": "+10.59%",
-      "1y": "+6.87%",
-      "3y": "+12.10%",
-      "5y": "+12.15%",
-      "10y": "+14.72%"
+      "1d": "+0.30%",
+      "1w": "+0.28%",
+      "1m": "+2.00%",
+      "3m": "+10.62%",
+      "6m": "+10.42%",
+      "1y": "+7.65%",
+      "3y": "+12.20%",
+      "5y": "+12.60%",
+      "10y": "+14.75%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.62,
@@ -18261,7 +18261,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
       "total_expense_ratio_incl_gst": "1.07%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "17 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -18273,14 +18273,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:54+00:00",
+      "fetched_at": "2026-12-18T17:54:07+00:00",
       "url": "https://groww.in/mutual-funds/idfc-equity-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+19.97%",
-      "3Y": "+9.87%",
-      "5Y": "+13.46%",
-      "10Y": "+14.29%"
+      "1Y": "+20.56%",
+      "3Y": "+10.07%",
+      "5Y": "+13.57%",
+      "10Y": "+14.34%"
     }
   },
   {
@@ -18290,14 +18290,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Multi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹19.25",
-    "nav_date": "17 Dec '26",
+    "nav": "₹19.30",
+    "nav_date": "18 Dec '26",
     "expense_ratio": "0.57%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹3,184.44 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+10.51%",
-      "one_day_return": "-0.66%"
+      "three_year_annualised_return": "+10.55%",
+      "one_day_return": "+0.15%"
     },
     "historical_returns": {
       "3_months_total_investment": "₹300",
@@ -18314,10 +18314,10 @@
       "3_years_return": "+11.22%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+10.5%",
-      "fund_return_5y": "+13.9%",
+      "fund_return_3y": "+10.6%",
+      "fund_return_5y": "+14.1%",
       "fund_return_10y": "--",
-      "fund_return_all": "+13.8%",
+      "fund_return_all": "+13.9%",
       "category_avg_3y": "+13.5%",
       "category_avg_5y": "+14.8%",
       "category_avg_10y": "--",
@@ -18976,14 +18976,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.66%",
-      "1w": "-1.13%",
-      "1m": "+0.67%",
-      "3m": "+4.71%",
-      "6m": "+3.75%",
-      "1y": "+4.24%",
-      "3y": "+10.51%",
-      "5y": "+13.95%",
+      "1d": "+0.15%",
+      "1w": "-0.24%",
+      "1m": "+0.63%",
+      "3m": "+4.32%",
+      "6m": "+3.51%",
+      "1y": "+4.63%",
+      "3y": "+10.55%",
+      "5y": "+14.10%",
       "10y": "--"
     },
     "risk_ratios": {
@@ -19003,7 +19003,7 @@
       "launch_date": "02-Dec-2021",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "0.94%",
-      "expense_ratio_as_on": "14 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -19015,13 +19015,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:54+00:00",
+      "fetched_at": "2026-12-18T17:54:07+00:00",
       "url": "https://groww.in/mutual-funds/bandhan-multi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+11.11%",
-      "3Y": "+6.71%",
-      "5Y": "+12.58%"
+      "1Y": "+11.36%",
+      "3Y": "+6.80%",
+      "5Y": "+12.63%"
     }
   },
   {
@@ -19031,14 +19031,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Flexi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹244.39",
-    "nav_date": "17 Dec '26",
+    "nav": "₹244.43",
+    "nav_date": "18 Dec '26",
     "expense_ratio": "0.99%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹7,985.70 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+10.32%",
-      "one_day_return": "-0.79%"
+      "three_year_annualised_return": "+10.29%",
+      "one_day_return": "-0.07%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,000",
@@ -19056,14 +19056,14 @@
     },
     "annualised_returns": {
       "fund_return_3y": "+10.3%",
-      "fund_return_5y": "+10.7%",
+      "fund_return_5y": "+11.0%",
       "fund_return_10y": "+12.8%",
       "fund_return_all": "+13.7%",
       "category_avg_3y": "+11.4%",
       "category_avg_5y": "+11.9%",
       "category_avg_10y": "+14.7%",
       "category_avg_all": "+14.4%",
-      "rank_3y": "27",
+      "rank_3y": "28",
       "rank_5y": "27",
       "rank_10y": "18",
       "rank_all": "--"
@@ -19565,15 +19565,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.79%",
-      "1w": "-0.92%",
-      "1m": "+1.28%",
-      "3m": "+8.26%",
-      "6m": "+6.70%",
-      "1y": "+4.20%",
-      "3y": "+10.32%",
-      "5y": "+10.69%",
-      "10y": "+12.77%"
+      "1d": "-0.07%",
+      "1w": "-0.33%",
+      "1m": "+1.23%",
+      "3m": "+7.76%",
+      "6m": "+6.25%",
+      "1y": "+4.54%",
+      "3y": "+10.29%",
+      "5y": "+10.98%",
+      "10y": "+12.76%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.51,
@@ -19592,7 +19592,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "1.52%",
-      "expense_ratio_as_on": "15 Dec 2026",
+      "expense_ratio_as_on": "16 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -19604,14 +19604,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-17T18:04:54+00:00",
+      "fetched_at": "2026-12-18T17:54:06+00:00",
       "url": "https://groww.in/mutual-funds/idfc-premier-equity-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+14.82%",
-      "3Y": "+7.72%",
-      "5Y": "+11.52%",
-      "10Y": "+12.55%"
+      "1Y": "+14.58%",
+      "3Y": "+7.66%",
+      "5Y": "+11.48%",
+      "10Y": "+12.53%"
     }
   }
 ]
