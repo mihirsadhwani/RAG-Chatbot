@@ -6,8 +6,8 @@
     "fund_category": "Hybrid",
     "fund_sub_category": "Dynamic Asset Allocation",
     "risk_level": "Very High Risk",
-    "nav": "₹583.14",
-    "nav_date": "24 Dec '26",
+    "nav": "₹584.35",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.65%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹1,10,118.08 Cr",
@@ -2089,7 +2089,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:06+00:00",
+      "fetched_at": "2026-12-28T23:00:18+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-balanced-advantage-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -2106,8 +2106,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Multi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹20.09",
-    "nav_date": "24 Dec '26",
+    "nav": "₹20.16",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.70%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹21,151.56 Cr",
@@ -2939,7 +2939,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:06+00:00",
+      "fetched_at": "2026-12-28T23:00:18+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -2955,8 +2955,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Flexi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹2,425.28",
-    "nav_date": "24 Dec '26",
+    "nav": "₹2,432.29",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.56%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹1,24,983.04 Cr",
@@ -3620,7 +3620,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 5,
       "total_expense_ratio_incl_gst": "0.74%",
-      "expense_ratio_as_on": "21 Dec 2026",
+      "expense_ratio_as_on": "24 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -3632,7 +3632,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:06+00:00",
+      "fetched_at": "2026-12-28T23:00:18+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -3649,8 +3649,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Mid Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹230.81",
-    "nav_date": "24 Dec '26",
+    "nav": "₹231.53",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.59%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹1,09,847.79 Cr",
@@ -4209,7 +4209,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
       "total_expense_ratio_incl_gst": "0.73%",
-      "expense_ratio_as_on": "22 Dec 2026",
+      "expense_ratio_as_on": "24 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -4221,7 +4221,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:06+00:00",
+      "fetched_at": "2026-12-28T23:00:18+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -4238,8 +4238,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Large Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹1,272.42",
-    "nav_date": "24 Dec '26",
+    "nav": "₹1,278.41",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.81%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹41,863.23 Cr",
@@ -4632,7 +4632,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
       "total_expense_ratio_incl_gst": "1.00%",
-      "expense_ratio_as_on": "22 Dec 2026",
+      "expense_ratio_as_on": "24 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -4644,7 +4644,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:06+00:00",
+      "fetched_at": "2026-12-28T23:00:18+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -4661,8 +4661,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Small Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹155.08",
-    "nav_date": "24 Dec '26",
+    "nav": "₹154.94",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.64%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹40,825.89 Cr",
@@ -5305,7 +5305,7 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:06+00:00",
+      "fetched_at": "2026-12-28T23:00:18+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
@@ -5322,9 +5322,9 @@
     "fund_category": "Equity",
     "fund_sub_category": "Small Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹100.53",
-    "nav_date": "24 Dec '26",
-    "expense_ratio": "0.71%",
+    "nav": "₹100.14",
+    "nav_date": "28 Dec '26",
+    "expense_ratio": "0.73%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹9,740.99 Cr",
     "performance_metrics": {
@@ -6148,8 +6148,8 @@
       "benchmark": "NIFTY Smallcap 250 Total Return Index",
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
-      "total_expense_ratio_incl_gst": "1.14%",
-      "expense_ratio_as_on": "22 Dec 2026",
+      "total_expense_ratio_incl_gst": "1.17%",
+      "expense_ratio_as_on": "27 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -6161,14 +6161,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:07+00:00",
+      "fetched_at": "2026-12-28T23:00:18+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+6.13%",
-      "3Y": "+4.06%",
-      "5Y": "+10.64%",
-      "10Y": "+17.14%"
+      "1Y": "+5.23%",
+      "3Y": "+3.78%",
+      "5Y": "+10.44%",
+      "10Y": "+17.03%"
     }
   },
   {
@@ -6178,8 +6178,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Mid Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹373.70",
-    "nav_date": "24 Dec '26",
+    "nav": "₹374.66",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.85%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹8,453.30 Cr",
@@ -6804,7 +6804,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
       "total_expense_ratio_incl_gst": "1.06%",
-      "expense_ratio_as_on": "22 Dec 2026",
+      "expense_ratio_as_on": "27 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -6816,14 +6816,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:07+00:00",
+      "fetched_at": "2026-12-28T23:00:18+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-mid-cap-direct-plan-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+4.31%",
-      "3Y": "+9.78%",
-      "5Y": "+16.49%",
-      "10Y": "+17.94%"
+      "1Y": "+4.73%",
+      "3Y": "+9.89%",
+      "5Y": "+16.52%",
+      "10Y": "+17.95%"
     }
   },
   {
@@ -6833,8 +6833,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Large Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹123.83",
-    "nav_date": "24 Dec '26",
+    "nav": "₹124.25",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.72%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹83,737.79 Cr",
@@ -7491,7 +7491,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
       "total_expense_ratio_incl_gst": "1.00%",
-      "expense_ratio_as_on": "22 Dec 2026",
+      "expense_ratio_as_on": "27 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -7503,14 +7503,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:07+00:00",
+      "fetched_at": "2026-12-28T23:00:18+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-large-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+7.49%",
-      "3Y": "+4.62%",
-      "5Y": "+10.64%",
-      "10Y": "+13.81%"
+      "1Y": "+8.02%",
+      "3Y": "+4.81%",
+      "5Y": "+10.73%",
+      "10Y": "+13.84%"
     }
   },
   {
@@ -7520,8 +7520,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Multi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹928.49",
-    "nav_date": "24 Dec '26",
+    "nav": "₹929.28",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.77%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹19,469.49 Cr",
@@ -8656,7 +8656,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
       "total_expense_ratio_incl_gst": "0.99%",
-      "expense_ratio_as_on": "22 Dec 2026",
+      "expense_ratio_as_on": "27 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -8668,14 +8668,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:07+00:00",
+      "fetched_at": "2026-12-28T23:00:19+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-multi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+3.08%",
-      "3Y": "+5.38%",
-      "5Y": "+12.68%",
-      "10Y": "+15.29%"
+      "1Y": "+3.18%",
+      "3Y": "+5.40%",
+      "5Y": "+12.66%",
+      "10Y": "+15.28%"
     }
   },
   {
@@ -8685,8 +8685,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Flexi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹22.56",
-    "nav_date": "24 Dec '26",
+    "nav": "₹22.61",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.62%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹28,614.10 Cr",
@@ -9347,13 +9347,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:07+00:00",
+      "fetched_at": "2026-12-28T23:00:19+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-flexi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+18.08%",
-      "3Y": "+11.20%",
-      "5Y": "+15.54%"
+      "1Y": "+18.17%",
+      "3Y": "+11.27%",
+      "5Y": "+15.57%"
     }
   },
   {
@@ -9363,8 +9363,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Small Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹212.20",
-    "nav_date": "24 Dec '26",
+    "nav": "₹212.08",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.61%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹42,243.71 Cr",
@@ -9897,7 +9897,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "0.80%",
-      "expense_ratio_as_on": "23 Dec 2026",
+      "expense_ratio_as_on": "27 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -9909,14 +9909,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:07+00:00",
+      "fetched_at": "2026-12-28T23:00:19+00:00",
       "url": "https://groww.in/mutual-funds/sbi-small-midcap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+15.81%",
-      "3Y": "+6.84%",
-      "5Y": "+11.58%",
-      "10Y": "+17.32%"
+      "1Y": "+15.35%",
+      "3Y": "+6.75%",
+      "5Y": "+11.51%",
+      "10Y": "+17.28%"
     }
   },
   {
@@ -9926,8 +9926,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Mid Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹263.05",
-    "nav_date": "24 Dec '26",
+    "nav": "₹264.37",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.73%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹23,982.33 Cr",
@@ -10398,7 +10398,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "1.02%",
-      "expense_ratio_as_on": "23 Dec 2026",
+      "expense_ratio_as_on": "27 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -10410,14 +10410,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:07+00:00",
+      "fetched_at": "2026-12-28T23:00:19+00:00",
       "url": "https://groww.in/mutual-funds/sbi-mid-cap-direct-plan-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+0.37%",
-      "3Y": "+2.40%",
-      "5Y": "+9.24%",
-      "10Y": "+15.24%"
+      "1Y": "+1.31%",
+      "3Y": "+2.71%",
+      "5Y": "+9.40%",
+      "10Y": "+15.31%"
     }
   },
   {
@@ -10427,9 +10427,9 @@
     "fund_category": "Equity",
     "fund_sub_category": "Large Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹108.04",
-    "nav_date": "24 Dec '26",
-    "expense_ratio": "0.67%",
+    "nav": "₹108.50",
+    "nav_date": "28 Dec '26",
+    "expense_ratio": "0.68%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹58,228.20 Cr",
     "performance_metrics": {
@@ -10892,8 +10892,8 @@
       "benchmark": "BSE 100 Total Return Index",
       "launch_date": "01-Jan-2013",
       "groww_rating": 3,
-      "total_expense_ratio_incl_gst": "0.84%",
-      "expense_ratio_as_on": "23 Dec 2026",
+      "total_expense_ratio_incl_gst": "0.85%",
+      "expense_ratio_as_on": "27 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -10905,14 +10905,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:07+00:00",
+      "fetched_at": "2026-12-28T23:00:19+00:00",
       "url": "https://groww.in/mutual-funds/sbi-large-cap-direct-plan-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+9.37%",
-      "3Y": "+6.17%",
-      "5Y": "+9.94%",
-      "10Y": "+12.65%"
+      "1Y": "+10.03%",
+      "3Y": "+6.41%",
+      "5Y": "+10.07%",
+      "10Y": "+12.70%"
     }
   },
   {
@@ -10922,9 +10922,9 @@
     "fund_category": "Equity",
     "fund_sub_category": "Multi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹18.33",
-    "nav_date": "24 Dec '26",
-    "expense_ratio": "0.72%",
+    "nav": "₹18.40",
+    "nav_date": "28 Dec '26",
+    "expense_ratio": "0.71%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹24,950.24 Cr",
     "performance_metrics": {
@@ -11483,8 +11483,8 @@
       "benchmark": "Nifty 500 Multicap 50:25:25 Total Return Index",
       "launch_date": "08-Mar-2022",
       "groww_rating": 3,
-      "total_expense_ratio_incl_gst": "1.04%",
-      "expense_ratio_as_on": "20 Dec 2026",
+      "total_expense_ratio_incl_gst": "1.03%",
+      "expense_ratio_as_on": "27 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -11496,12 +11496,12 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:07+00:00",
+      "fetched_at": "2026-12-28T23:00:19+00:00",
       "url": "https://groww.in/mutual-funds/sbi-multicap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+11.68%",
-      "3Y": "+7.04%"
+      "1Y": "+12.14%",
+      "3Y": "+7.22%"
     }
   },
   {
@@ -11511,8 +11511,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Flexi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹128.06",
-    "nav_date": "24 Dec '26",
+    "nav": "₹128.44",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.73%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹23,384.38 Cr",
@@ -11977,7 +11977,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "1.24%",
-      "expense_ratio_as_on": "22 Dec 2026",
+      "expense_ratio_as_on": "27 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -11989,14 +11989,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:07+00:00",
+      "fetched_at": "2026-12-28T23:00:19+00:00",
       "url": "https://groww.in/mutual-funds/sbi-flexicap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+12.17%",
-      "3Y": "+5.58%",
-      "5Y": "+9.17%",
-      "10Y": "+12.10%"
+      "1Y": "+12.54%",
+      "3Y": "+5.74%",
+      "5Y": "+9.25%",
+      "10Y": "+12.14%"
     }
   },
   {
@@ -12006,8 +12006,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Small Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹138.58",
-    "nav_date": "24 Dec '26",
+    "nav": "₹138.28",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.51%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹31,810.11 Cr",
@@ -12901,7 +12901,7 @@
       "launch_date": "29-Nov-2013",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "0.69%",
-      "expense_ratio_as_on": "23 Dec 2026",
+      "expense_ratio_as_on": "24 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -12913,14 +12913,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:07+00:00",
+      "fetched_at": "2026-12-28T23:00:19+00:00",
       "url": "https://groww.in/mutual-funds/axis-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+20.60%",
-      "3Y": "+11.10%",
-      "5Y": "+15.38%",
-      "10Y": "+20.20%"
+      "1Y": "+19.67%",
+      "3Y": "+10.87%",
+      "5Y": "+15.23%",
+      "10Y": "+20.12%"
     }
   },
   {
@@ -12930,9 +12930,9 @@
     "fund_category": "Equity",
     "fund_sub_category": "Mid Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹147.75",
-    "nav_date": "24 Dec '26",
-    "expense_ratio": "0.48%",
+    "nav": "₹148.47",
+    "nav_date": "28 Dec '26",
+    "expense_ratio": "0.51%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹36,266.16 Cr",
     "performance_metrics": {
@@ -13578,8 +13578,8 @@
       "benchmark": "BSE 150 MidCap Total Return Index",
       "launch_date": "01-Jan-2013",
       "groww_rating": 3,
-      "total_expense_ratio_incl_gst": "0.77%",
-      "expense_ratio_as_on": "18 Dec 2026",
+      "total_expense_ratio_incl_gst": "0.81%",
+      "expense_ratio_as_on": "24 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -13591,14 +13591,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:08+00:00",
+      "fetched_at": "2026-12-28T23:00:19+00:00",
       "url": "https://groww.in/mutual-funds/axis-midcap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+17.44%",
-      "3Y": "+11.15%",
-      "5Y": "+15.35%",
-      "10Y": "+17.95%"
+      "1Y": "+18.11%",
+      "3Y": "+11.41%",
+      "5Y": "+15.48%",
+      "10Y": "+18.00%"
     }
   },
   {
@@ -13608,8 +13608,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Large Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹74.58",
-    "nav_date": "24 Dec '26",
+    "nav": "₹74.94",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.62%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹33,371.92 Cr",
@@ -14016,7 +14016,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "0.89%",
-      "expense_ratio_as_on": "21 Dec 2026",
+      "expense_ratio_as_on": "24 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -14028,14 +14028,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:08+00:00",
+      "fetched_at": "2026-12-28T23:00:19+00:00",
       "url": "https://groww.in/mutual-funds/axis-large-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+16.95%",
-      "3Y": "+7.19%",
-      "5Y": "+9.59%",
-      "10Y": "+11.88%"
+      "1Y": "+17.62%",
+      "3Y": "+7.46%",
+      "5Y": "+9.74%",
+      "10Y": "+11.95%"
     }
   },
   {
@@ -14045,8 +14045,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Multi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹22.41",
-    "nav_date": "24 Dec '26",
+    "nav": "₹22.42",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.55%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹14,021.18 Cr",
@@ -14717,7 +14717,7 @@
       "launch_date": "17-Dec-2021",
       "groww_rating": 5,
       "total_expense_ratio_incl_gst": "0.89%",
-      "expense_ratio_as_on": "23 Dec 2026",
+      "expense_ratio_as_on": "24 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -14729,13 +14729,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:08+00:00",
+      "fetched_at": "2026-12-28T23:00:19+00:00",
       "url": "https://groww.in/mutual-funds/axis-multicap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+30.19%",
-      "3Y": "+15.38%",
-      "5Y": "+19.58%"
+      "1Y": "+29.62%",
+      "3Y": "+15.30%",
+      "5Y": "+19.52%"
     }
   },
   {
@@ -14745,8 +14745,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Flexi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹33.16",
-    "nav_date": "24 Dec '26",
+    "nav": "₹33.30",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.62%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹14,359.02 Cr",
@@ -15272,13 +15272,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:08+00:00",
+      "fetched_at": "2026-12-28T23:00:19+00:00",
       "url": "https://groww.in/mutual-funds/axis-flexi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+22.48%",
-      "3Y": "+11.10%",
-      "5Y": "+13.14%"
+      "1Y": "+22.92%",
+      "3Y": "+11.31%",
+      "5Y": "+13.25%"
     }
   },
   {
@@ -15288,8 +15288,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Small Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹55.87",
-    "nav_date": "24 Dec '26",
+    "nav": "₹55.78",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.43%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹38,707.51 Cr",
@@ -17010,7 +17010,7 @@
       "launch_date": "25-Feb-2020",
       "groww_rating": 5,
       "total_expense_ratio_incl_gst": "0.69%",
-      "expense_ratio_as_on": "23 Dec 2026",
+      "expense_ratio_as_on": "27 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -17022,13 +17022,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:08+00:00",
+      "fetched_at": "2026-12-28T23:00:20+00:00",
       "url": "https://groww.in/mutual-funds/bandhan-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+12.05%",
-      "3Y": "+10.59%",
-      "5Y": "+20.33%"
+      "1Y": "+11.45%",
+      "3Y": "+10.41%",
+      "5Y": "+20.17%"
     }
   },
   {
@@ -17038,8 +17038,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Mid Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹20.87",
-    "nav_date": "24 Dec '26",
+    "nav": "₹20.95",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.54%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹2,805.56 Cr",
@@ -17679,7 +17679,7 @@
       "launch_date": "18-Aug-2022",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "0.78%",
-      "expense_ratio_as_on": "23 Dec 2026",
+      "expense_ratio_as_on": "27 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -17691,12 +17691,12 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:08+00:00",
+      "fetched_at": "2026-12-28T23:00:20+00:00",
       "url": "https://groww.in/mutual-funds/bandhan-mid-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+20.51%",
-      "3Y": "+12.09%"
+      "1Y": "+20.85%",
+      "3Y": "+12.25%"
     }
   },
   {
@@ -17706,8 +17706,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Large Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹97.23",
-    "nav_date": "24 Dec '26",
+    "nav": "₹97.65",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.75%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹2,473.86 Cr",
@@ -18261,7 +18261,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
       "total_expense_ratio_incl_gst": "1.07%",
-      "expense_ratio_as_on": "21 Dec 2026",
+      "expense_ratio_as_on": "23 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -18273,14 +18273,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:08+00:00",
+      "fetched_at": "2026-12-28T23:00:20+00:00",
       "url": "https://groww.in/mutual-funds/idfc-equity-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+17.11%",
-      "3Y": "+9.12%",
-      "5Y": "+12.99%",
-      "10Y": "+14.07%"
+      "1Y": "+17.68%",
+      "3Y": "+9.35%",
+      "5Y": "+13.11%",
+      "10Y": "+14.12%"
     }
   },
   {
@@ -18290,14 +18290,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Multi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹18.93",
-    "nav_date": "24 Dec '26",
+    "nav": "₹19.00",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.57%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹3,184.44 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+9.94%",
-      "one_day_return": "-0.71%"
+      "three_year_annualised_return": "+9.65%",
+      "one_day_return": "+0.37%"
     },
     "historical_returns": {
       "3_months_total_investment": "₹300",
@@ -18314,16 +18314,16 @@
       "3_years_return": "+11.22%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+9.9%",
+      "fund_return_3y": "+9.7%",
       "fund_return_5y": "+13.7%",
       "fund_return_10y": "--",
-      "fund_return_all": "+13.4%",
+      "fund_return_all": "+13.5%",
       "category_avg_3y": "+12.4%",
       "category_avg_5y": "+15.2%",
       "category_avg_10y": "--",
       "category_avg_all": "+19.0%",
-      "rank_3y": "19",
-      "rank_5y": "8",
+      "rank_3y": "18",
+      "rank_5y": "7",
       "rank_10y": "--",
       "rank_all": "--"
     },
@@ -18976,14 +18976,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.71%",
-      "1w": "-1.65%",
-      "1m": "-1.13%",
-      "3m": "+2.82%",
-      "6m": "+1.17%",
-      "1y": "+1.71%",
-      "3y": "+9.94%",
-      "5y": "+13.74%",
+      "1d": "+0.37%",
+      "1w": "-0.91%",
+      "1m": "-1.62%",
+      "3m": "+4.34%",
+      "6m": "+1.49%",
+      "1y": "+2.33%",
+      "3y": "+9.65%",
+      "5y": "+13.66%",
       "10y": "--"
     },
     "risk_ratios": {
@@ -19015,13 +19015,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:08+00:00",
+      "fetched_at": "2026-12-28T23:00:20+00:00",
       "url": "https://groww.in/mutual-funds/bandhan-multi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+7.48%",
-      "3Y": "+5.58%",
-      "5Y": "+11.86%"
+      "1Y": "+8.06%",
+      "3Y": "+5.79%",
+      "5Y": "+11.96%"
     }
   },
   {
@@ -19031,8 +19031,8 @@
     "fund_category": "Equity",
     "fund_sub_category": "Flexi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹240.28",
-    "nav_date": "24 Dec '26",
+    "nav": "₹241.02",
+    "nav_date": "28 Dec '26",
     "expense_ratio": "0.99%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹7,985.70 Cr",
@@ -19592,7 +19592,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "1.52%",
-      "expense_ratio_as_on": "22 Dec 2026",
+      "expense_ratio_as_on": "27 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -19604,14 +19604,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-26T17:51:08+00:00",
+      "fetched_at": "2026-12-28T23:00:20+00:00",
       "url": "https://groww.in/mutual-funds/idfc-premier-equity-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+10.43%",
-      "3Y": "+6.41%",
-      "5Y": "+10.71%",
-      "10Y": "+12.17%"
+      "1Y": "+10.83%",
+      "3Y": "+6.57%",
+      "5Y": "+10.79%",
+      "10Y": "+12.20%"
     }
   }
 ]
