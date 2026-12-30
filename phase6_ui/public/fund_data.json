@@ -6,14 +6,14 @@
     "fund_category": "Hybrid",
     "fund_sub_category": "Dynamic Asset Allocation",
     "risk_level": "Very High Risk",
-    "nav": "₹582.50",
-    "nav_date": "29 Dec '26",
+    "nav": "₹579.51",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.65%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹1,10,118.08 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+8.92%",
-      "one_day_return": "+0.21%"
+      "three_year_annualised_return": "+8.45%",
+      "one_day_return": "-0.32%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -30,9 +30,9 @@
       "10_years_return": "+115.96%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+8.9%",
-      "fund_return_5y": "+15.3%",
-      "fund_return_10y": "+14.3%",
+      "fund_return_3y": "+8.4%",
+      "fund_return_5y": "+15.1%",
+      "fund_return_10y": "+14.4%",
       "fund_return_all": "+14.4%",
       "category_avg_3y": "+8.4%",
       "category_avg_5y": "+10.0%",
@@ -95,7 +95,7 @@
       {
         "company_name": "GOI Sec 7.18 14/08/2033",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "1.89%"
       },
       {
@@ -203,7 +203,7 @@
       {
         "company_name": "Embassy Office Parks REIT",
         "sector": "Real Estate",
-        "instrument_type": "Real Estate Investment Trusts",
+        "instrument_type": "REITs",
         "allocation_percentage": "0.74%"
       },
       {
@@ -215,7 +215,7 @@
       {
         "company_name": "GOVERNMENT OF INDIA 34238 GOI 22AP64 7.34 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.62%"
       },
       {
@@ -239,7 +239,7 @@
       {
         "company_name": "LIC HOUSING FINANCE LTD TR 447 7.57 NCD 18OT29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds/Debentures",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.58%"
       },
       {
@@ -275,13 +275,13 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.52%"
       },
       {
         "company_name": "STATE BANK OF INDIA SR 2 7.33 BD 20SP39 FVRS1CR",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.51%"
       },
       {
@@ -311,7 +311,7 @@
       {
         "company_name": "PIPELINE INFRASTRUCTURE LIMITED SR 3 7.96 NCD 11MR29 FVRS1LAC",
         "sector": "Industrials",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.46%"
       },
       {
@@ -335,7 +335,7 @@
       {
         "company_name": "Brookfield India Real Estate Trust REIT",
         "sector": "Real Estate",
-        "instrument_type": "Real Estate Investment Trusts",
+        "instrument_type": "REITs",
         "allocation_percentage": "0.45%"
       },
       {
@@ -347,7 +347,7 @@
       {
         "company_name": "GOVERNMENT OF INDIA 34208 GOI 08AP34 7.1 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.44%"
       },
       {
@@ -359,13 +359,13 @@
       {
         "company_name": "GOVERNMENT OF INDIA 35840 GOI 15AP65 6.9 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.42%"
       },
       {
         "company_name": "STATE BANK OF INDIA SR I 7.42 BD 29AG39 FVRS1CR",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.41%"
       },
       {
@@ -383,13 +383,13 @@
       {
         "company_name": "GOI Sec 7.18 24/07/2037",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.39%"
       },
       {
         "company_name": "TORRENT POWER LIMITED SR 15 TR D 8.20 NCD 24JU36 FVRS1LAC",
         "sector": "Energy & Utilities",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.38%"
       },
       {
@@ -419,7 +419,7 @@
       {
         "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR VII 7.42 BD 12MR29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds/NCDs",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.36%"
       },
       {
@@ -431,7 +431,7 @@
       {
         "company_name": "REC LIMITED SR 201B 6.90 BD 31MR31 FVRS10LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.35%"
       },
       {
@@ -455,7 +455,7 @@
       {
         "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR V 7.83 BD 24NV28 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.34%"
       },
       {
@@ -479,7 +479,7 @@
       {
         "company_name": "HDFC BANK LIMITED SR AA010 7.80 NCD 06SP32 FVRS10LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.31%"
       },
       {
@@ -491,19 +491,19 @@
       {
         "company_name": "GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.31%"
       },
       {
         "company_name": "STATE DEVELOPMENT LOAN 36823 GUJ 17DC34 7.27 FV RS 100",
         "sector": "Industrials",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.31%"
       },
       {
         "company_name": "HOUSING AND URBAN DEVELOPMENT CORPORATION LIMITED SR E 7.29 NCD 12FB35 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.30%"
       },
       {
@@ -515,13 +515,13 @@
       {
         "company_name": "BAJAJ FINANCE LIMITED 7.55 NCD 03AP35 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds/NCDs",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.30%"
       },
       {
         "company_name": "INVIT POWERGRID INFRASTRUCTURE INVESTMENT TRUST",
         "sector": "Industrials",
-        "instrument_type": "Infrastructure Investment Trust",
+        "instrument_type": "InvITs",
         "allocation_percentage": "0.29%"
       },
       {
@@ -557,19 +557,19 @@
       {
         "company_name": "MUTHOOT FINANCE LIMITED RR NCD 04SP29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.27%"
       },
       {
         "company_name": "BAJAJ FINANCE LIMITED 7.82% NCD 31JN34 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.27%"
       },
       {
         "company_name": "ULTRATECH CEMENT LIMITED SR I 7.22 NCD 02FB29 FVRS1LAC",
         "sector": "Materials",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.27%"
       },
       {
@@ -581,19 +581,19 @@
       {
         "company_name": "INDIAN RAILWAY FINANCE CORPORATION LIMITED SR 179 7.44 BD 13JU34 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.26%"
       },
       {
         "company_name": "HDFC BANK LIMITED SR US006 7.75 NCD 13JU33 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.26%"
       },
       {
         "company_name": "JAMNAGAR UTILITIES & POWER PRIVATE LIMITED SR PPD7 7.90 LOA 10AG28 FVRS1LAC",
         "sector": "Industrials",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.26%"
       },
       {
@@ -635,31 +635,31 @@
       {
         "company_name": "HDB FINANCIAL SERVICES LIMITED SR A/1 FX 198 7.988 LOA 08DC26 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.23%"
       },
       {
         "company_name": "LIC HOUSING FINANCE LTD TR 439 7.73 NCD 22MR34 FVRS 1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.23%"
       },
       {
         "company_name": "BANK OF BARODA CD 06JAN27",
         "sector": "Financial",
-        "instrument_type": "Certificate of Deposit",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.23%"
       },
       {
         "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 25E 7.53 BD 24MR28 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.22%"
       },
       {
         "company_name": "BAJAJ HOUSING FINANCE LIMITED 7.66 NCD 20MR28 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.22%"
       },
       {
@@ -671,7 +671,7 @@
       {
         "company_name": "BANK OF BARODA SR XXV 7.75 BD 21DC33 FVRS1CR",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.22%"
       },
       {
@@ -683,7 +683,7 @@
       {
         "company_name": "BAJAJ FINANCE LIMITED 7.57 NCD 03AP30 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.22%"
       },
       {
@@ -695,13 +695,13 @@
       {
         "company_name": "BAJAJ HOUSING FINANCE LIMITED 7.89 NCD 14JL34 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.22%"
       },
       {
         "company_name": "PUNJAB NATIONAL BANK SR III 7.34 BD 14FB35 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.22%"
       },
       {
@@ -737,13 +737,13 @@
       {
         "company_name": "7.90% Reliance Industries Ltd. (01/10/2036) **",
         "sector": "Energy & Utilities",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.21%"
       },
       {
         "company_name": "INDIA UNIVERSAL TRUST AL1 SERIES A3 PTC 25SEP24",
         "sector": "Unspecified",
-        "instrument_type": "Securitised Debt",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.20%"
       },
       {
@@ -755,7 +755,7 @@
       {
         "company_name": "NATIONAL HOUSING BANK 7.35 BD 02JN32 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.20%"
       },
       {
@@ -779,31 +779,31 @@
       {
         "company_name": "CHOLAMANDALAM INVESTMENT AND FINANCE COMPANY LIMITED SR SD72 9.10 NCD 27JU31 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.18%"
       },
       {
         "company_name": "NATIONAL HOUSING BANK 7.59 BD 08SP27 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.18%"
       },
       {
         "company_name": "INDIAN RAILWAY FINANCE CORPORATION LIMITED SR 175 7.57 BD 18AP29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.18%"
       },
       {
         "company_name": "STATE BANK OF INDIA SR I 7.81 BD 02NV38 FVRS1CR",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.18%"
       },
       {
         "company_name": "SUNDARAM FINANCE LIMITED SR Z7 7.24 NCD 14FB28 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.18%"
       },
       {
@@ -815,25 +815,25 @@
       {
         "company_name": "MAHANAGAR TELEPHONE NIGAM LIMITED. SR VIII TR C 7.80 BD 07NV33 FVRS1LAC",
         "sector": "Technology",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.18%"
       },
       {
         "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 25D 7.40 BD 29AP30 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.18%"
       },
       {
         "company_name": "LIC HOUSING FINANCE LTD TR 446 7.65 NCD 19AG31 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.18%"
       },
       {
         "company_name": "STATE DEVELOPMENT LOAN 36288 MP 06AG43 7.22 FV RS 100",
         "sector": "Unspecified",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.17%"
       },
       {
@@ -845,19 +845,19 @@
       {
         "company_name": "CHOLAMANDALAM INVESTMENT AND FINANCE COMPANY LIMITED SR SD80 8.88 NCD 25JU33 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.16%"
       },
       {
         "company_name": "\"TORRENT POWER LIMITED SR 16 TR 16A 8.64 NCD 26NV29 FVRS1LAC\"",
         "sector": "Energy & Utilities",
-        "instrument_type": "Bonds/NCDs",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.15%"
       },
       {
         "company_name": "INDIAN RAILWAY FINANCE CORPORATION LIMITED SR 180 7.39 BD 15JL34 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.15%"
       },
       {
@@ -887,7 +887,7 @@
       {
         "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 24E 7.80 BD 15MR27 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.15%"
       },
       {
@@ -905,7 +905,7 @@
       {
         "company_name": "7.35% RECL 31 JULY 2034",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.15%"
       },
       {
@@ -917,7 +917,7 @@
       {
         "company_name": "LIC HOUSING FINANCE LTD TR 438 7.8350 NCD 11MY27 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.14%"
       },
       {
@@ -929,43 +929,43 @@
       {
         "company_name": "MUTHOOT FINANCE LIMITED RR NCD 26JL29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.14%"
       },
       {
         "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR VI 7.79 BD 14MY27 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.14%"
       },
       {
         "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 23I 7.62 LOA 31JN28 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.13%"
       },
       {
         "company_name": "LIC HOUSING FINANCE LTD TR 451 7.66 NCD 11DC29 FVRS 1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.13%"
       },
       {
         "company_name": "YES BANK LIMITED CD 11MAR27",
         "sector": "Financial",
-        "instrument_type": "Certificate of Deposit",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.13%"
       },
       {
         "company_name": "INDIAN RAILWAY FINANCE CORPORATION LIMITED SR 192 BD 01DC35 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.13%"
       },
       {
         "company_name": "POWER GRID CORPORATION OF INDIA LIMITED SR LXXX 7.12 BD 24DC34 FVRS1LAC",
         "sector": "Energy & Utilities",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.13%"
       },
       {
@@ -989,13 +989,13 @@
       {
         "company_name": "INDIAN RAILWAY FINANCE CORPORATION LIMITED SR 187 7.28 BD 14FB40 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.12%"
       },
       {
         "company_name": "SUNDARAM FINANCE LIMITED SR Z8 7.45 NCD 16MR29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.12%"
       },
       {
@@ -1007,7 +1007,7 @@
       {
         "company_name": "TATA CAPITAL HOUSING FINANCE LIMITED SR D OP II 7.8 NCD 05AG27 FVRS10LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.12%"
       },
       {
@@ -1031,7 +1031,7 @@
       {
         "company_name": "HOUSING AND URBAN DEVELOPMENT CORPORATION LIMITED SR F 7.37 NCD 12MR35 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.11%"
       },
       {
@@ -1043,7 +1043,7 @@
       {
         "company_name": "BAJAJ HOUSING FINANCE LIMITED NCD 7.50 09AP35 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.11%"
       },
       {
@@ -1061,13 +1061,13 @@
       {
         "company_name": "PIPELINE INFRASTRUCTURE LIMITED SR 2 7.96 NCD 11MR28 FVRS1AC",
         "sector": "Industrials",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.10%"
       },
       {
         "company_name": "JAMNAGAR UTILITIES & POWER PRIVATE LIMITED SR PPD8 7.43 LOA 24OT34 FVRS1LAC",
         "sector": "Industrials",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.10%"
       },
       {
@@ -1091,13 +1091,13 @@
       {
         "company_name": "REC LIMITED SR 199 7.96 BD 15JU30 FVRS10LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.10%"
       },
       {
         "company_name": "POWER FINANCE CORPORATION LIMITED SR 246B 7.38 BD 15JN32 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.10%"
       },
       {
@@ -1121,127 +1121,127 @@
       {
         "company_name": "LIC Housing Finance Ltd Debenture 8.75 08/12/2028",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "Lakshminarayan Securitisation Trust (28/09/2031) **",
         "sector": "Unspecified",
-        "instrument_type": "Securitised Debt",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "\"PERSISTENT SYSTEMS LIMITED SR 1 8.95 NCD 04NV28 FVRS1LAC\"",
         "sector": "Technology",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "KOTAK MAHINDRA INVESTMENTS LIMITED 8.1929 NCD 28JN27 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds/NCDs",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR IV 7.79 BD 19AP27 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "NATIONAL HOUSING BANK 7.59 BD 14JL27 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "CHOLAMANDALAM INVESTMENT AND FINANCE COMPANY LIMITED SR 665 RR NCD 27FB29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "LIC HOUSING FINANCE LIMITED TR- 353 7.75 LOA 23NV27 FVRS10LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "TATA CAPITAL LIMITED SR B RR NCD 21FB29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "UNION BANK OF INDIA CD 19JAN27",
         "sector": "Financial",
-        "instrument_type": "Certificate of Deposit",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "LIC HOUSING FINANCE LIMITED TR 434 OP I 7.70 LOA 16MY28 FVRS10LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "LIC HOUSING FINANCE LTD TR 440 7.87 NCD 14MY29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "BAJAJ FINANCE LIMITED 8.08 NCD 20MY36 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "POWER FINANCE CORPORATION LIMITED SR 258A 6.92 BD 16FB28 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "INDIAN RAILWAY FINANCE CORPORATION LIMITED SR 181 7.37 BD 31JL29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR I 7.61 BD 10AG29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "NATIONAL HOUSING BANK 7.51 BD 04AP31 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds/NCDs",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "POWER FINANCE CORPORATION LIMITED SR 247A 7.44 BD 15JN30 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 26F 7.44 BD 17JL29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "HOUSING AND URBAN DEVELOPMENT CORPORATION LIMITED SR D 6.64 NCD 17JL28 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "India Universal Trust AL1 Sec. Debt 8.09 21/11/2027",
         "sector": "Unspecified",
-        "instrument_type": "Securitised Debt",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
@@ -1253,7 +1253,7 @@
       {
         "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 25F 7.37 BD 28MY35 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
@@ -1265,7 +1265,7 @@
       {
         "company_name": "BAJAJ FINANCE LIMITED 7.70 NCD 04OT34 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds/Debentures",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.09%"
       },
       {
@@ -1277,13 +1277,13 @@
       {
         "company_name": "STATE DEVELOPMENT LOAN 36558 MP 01OT45 7.48 FV RS 100",
         "sector": "Unspecified",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "STATE DEVELOPMENT LOAN 30969 MP 17NV41 6.99 FV RS 100",
         "sector": "Unspecified",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.08%"
       },
       {
@@ -1301,7 +1301,7 @@
       {
         "company_name": "STATE DEVELOPMENT LOAN 36739 GUJ 26NV33 7.07 FV RS 100",
         "sector": "Industrials",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.08%"
       },
       {
@@ -1331,7 +1331,7 @@
       {
         "company_name": "STATE DEVELOPMENT LOAN 36381 AP 03SP33 7.48 FV RS 100",
         "sector": "Financial",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.07%"
       },
       {
@@ -1343,25 +1343,25 @@
       {
         "company_name": "REC LIMITED SR 233 7.53 BD 31MY34 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.07%"
       },
       {
         "company_name": "GOVERNMENT OF INDIA 31909 GOI 22AG32 7.26 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.07%"
       },
       {
         "company_name": "Indian Railway Finance Corporation Ltd Debenture 7.49 30/05/2027",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.07%"
       },
       {
         "company_name": "INDIAN RAILWAY FINANCE CORPORATION LIMITED SR 178 7.46 BD 18JU29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.07%"
       },
       {
@@ -1379,19 +1379,19 @@
       {
         "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR V 7.22 BD 10AP29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.07%"
       },
       {
         "company_name": "L&T METRO RAIL (HYDERABAD) LIMITED 7.55 NCD 28AP35 FVRS1LAC",
         "sector": "Industrials",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.07%"
       },
       {
         "company_name": "POWER FINANCE CORPORATION LIMITED SR 247B 7.40 BD 15JN35 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.07%"
       },
       {
@@ -1421,19 +1421,19 @@
       {
         "company_name": "STATE DEVELOPMENT LOAN 36382 AP 03SP34 7.48 FV RS 100",
         "sector": "Financial",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.05%"
       },
       {
         "company_name": "BHARTI TELECOM LIMITED SR XXIX 7.75 NCD 29FB28 FVRS1LAC",
         "sector": "Technology",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.05%"
       },
       {
         "company_name": "HDFC BANK LIMITED SR Y005 6.83 NCD 08JN31 FVRS10LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.05%"
       },
       {
@@ -1475,115 +1475,115 @@
       {
         "company_name": "STATE DEVELOPMENT LOAN 37672 TN 15JL34 7.39 FV RS 100",
         "sector": "Unspecified",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.05%"
       },
       {
         "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 24C 7.83 BD 30DC26 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds/NCDs",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.05%"
       },
       {
         "company_name": "\"SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR VIII 8.17 BD 06NV31 FVRS1LAC\"",
         "sector": "Financial",
-        "instrument_type": "Bonds/Debentures",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.05%"
       },
       {
         "company_name": "7.90% LIC Housing Finance Ltd NCD 23-06-2027",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.05%"
       },
       {
         "company_name": "GRASIM INDUSTRIES LIMITED SR II 7.63 LOA 01DC27 FVRS10LAC",
         "sector": "Materials",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.05%"
       },
       {
         "company_name": "GRASIM INDUSTRIES LIMITED SR I 7.50 LOA 10JU27 FVRS10LAC",
         "sector": "Materials",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.05%"
       },
       {
         "company_name": "Power Grid Corporation of India Ltd Debenture 7.30 19/06/2027",
         "sector": "Energy & Utilities",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.05%"
       },
       {
         "company_name": "STATE DEVELOPMENT LOAN 33844 GUJ 17JN33 7.64 FV RS 100",
         "sector": "Industrials",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.04%"
       },
       {
         "company_name": "HDFC BANK LIMITED SR US003 7.70 NCD 16MY28 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.04%"
       },
       {
         "company_name": "INDIAN RAILWAY FINANCE CORPORATION LIMITED SR 172B 7.45 BD 13OT28 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds/NCDs",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.04%"
       },
       {
         "company_name": "BHARTI TELECOM LIMITED SR XXX 7.85 NCD 20MR29 FVRS1LAC",
         "sector": "Technology",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.04%"
       },
       {
         "company_name": "INDIAN OIL CORPORATION LIMITED SR XXVII 7.25 NCD 06JN30 FVRS1LAC",
         "sector": "Energy & Utilities",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.04%"
       },
       {
         "company_name": "HDFC BANK LIMITED SR US002 7.80 NCD 03MY33 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.04%"
       },
       {
         "company_name": "7.48 SIDBI 24.05.2029",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.04%"
       },
       {
         "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR III 7.34 BD 26FB29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.04%"
       },
       {
         "company_name": "STATE DEVELOPMENT LOAN 37119 BH 25FB41 7.72 FV RS 100",
         "sector": "Unspecified",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.04%"
       },
       {
         "company_name": "HOUSING AND URBAN DEVELOPMENT CORPORATION LIMITED SR B 6.90 NCD 06MY30 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.04%"
       },
       {
         "company_name": "NATIONAL HOUSING BANK 6.80 BD 02AP32 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.04%"
       },
       {
         "company_name": "STATE DEVELOPMENT LOAN 36634 MH 23OT36 7.2 FV RS 100",
         "sector": "Unspecified",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.04%"
       },
       {
@@ -1595,7 +1595,7 @@
       {
         "company_name": "STATE DEVELOPMENT LOAN 33876 GUJ 24JN33 7.63 FV RS 100",
         "sector": "Industrials",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.04%"
       },
       {
@@ -1607,7 +1607,7 @@
       {
         "company_name": "STATE DEVELOPMENT LOAN 37125 HAR 25FB41 7.67 FV RS 100",
         "sector": "Unspecified",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.04%"
       },
       {
@@ -1631,13 +1631,13 @@
       {
         "company_name": "STATE DEVELOPMENT LOAN 33845 GUJ 17JN34 7.64 FV RS 100",
         "sector": "Industrials",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.03%"
       },
       {
         "company_name": "LIC HOUSING FINANCE LTD TR 454 7.58 NCD 23MR35 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.03%"
       },
       {
@@ -1649,31 +1649,31 @@
       {
         "company_name": "RURAL ELECTRIFICATION CORPORATION LIMITED SR GOI-IV 8.70 BD 28SP28 FVRS10LAC",
         "sector": "Financial",
-        "instrument_type": "Zero Coupon Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.03%"
       },
       {
         "company_name": "STATE DEVELOPMENT LOAN 37493 GUJ 10JU37 7.63 FV RS 100",
         "sector": "Industrials",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.03%"
       },
       {
         "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 25A 7.70 BD 30SP27 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.03%"
       },
       {
         "company_name": "HDFC BANK LIMITED SR W010 7.40 NCD 28FB30 FVRS10LAC",
         "sector": "Financial",
-        "instrument_type": "Fixed Deposits",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.03%"
       },
       {
         "company_name": "GOVERNMENT OF INDIA 35031 GOI 07OT34 6.79 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.03%"
       },
       {
@@ -1685,13 +1685,13 @@
       {
         "company_name": "Uttar Pradesh State Government Securities (20/03/2036)",
         "sector": "Unspecified",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.03%"
       },
       {
         "company_name": "\"360 ONE PRIME LIMITED 9.8 NCD 12NV29 FVRS1LAC\"",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.03%"
       },
       {
@@ -1709,19 +1709,19 @@
       {
         "company_name": "\"PERSISTENT SYSTEMS LIMITED SR 2 8.95 NCD 04NV29 FVRS1LAC\"",
         "sector": "Technology",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.03%"
       },
       {
         "company_name": "STATE DEVELOPMENT LOAN 33877 GUJ 24JN34 7.63 FV RS 100",
         "sector": "Industrials",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.03%"
       },
       {
         "company_name": "HDFC BANK LIMITED SR Z007 7.10 NCD 12NV31 FVRS10LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.03%"
       },
       {
@@ -1751,31 +1751,31 @@
       {
         "company_name": "Tamil Nadu State Government Securities  (14/10/2051)",
         "sector": "Unspecified",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.02%"
       },
       {
         "company_name": "AXIS FINANCE LIMITED SR 03 RR NCD 11JN29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.02%"
       },
       {
         "company_name": "MUTHOOT FINANCE LIMITED 9.02 NCD 14JL27 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.02%"
       },
       {
         "company_name": "7.75% IRFC NCD RED 15-04-2033**",
         "sector": "Financial",
-        "instrument_type": "Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.02%"
       },
       {
         "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 25B 7.64 BD 06DC29 FVRS1LAC",
         "sector": "Financial",
-        "instrument_type": "Bonds",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.02%"
       },
       {
@@ -1787,13 +1787,13 @@
       {
         "company_name": "GOI Sec 7.23 15/04/2039",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.02%"
       },
       {
         "company_name": "STATE DEVELOPMENT LOAN 34136 MH 22MR39 7.45 FV RS 100",
         "sector": "Unspecified",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.02%"
       },
       {
@@ -1817,7 +1817,7 @@
       {
         "company_name": "Gsec C-STRIPS Mat 17-June-2028",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.02%"
       },
       {
@@ -1853,7 +1853,7 @@
       {
         "company_name": "GOVERNMENT OF INDIA 33071 GOI 19JU53 7.3 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.01%"
       },
       {
@@ -1901,13 +1901,13 @@
       {
         "company_name": "STATE DEVELOPMENT LOAN 33896 MH 31JN35 7.63 FV RS 100",
         "sector": "Unspecified",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.01%"
       },
       {
         "company_name": "SANSAR TRUST JULY 2023 II SERIES A1 PTC 07AUG23",
         "sector": "Financial",
-        "instrument_type": "Securitised Debt",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.01%"
       },
       {
@@ -1925,7 +1925,7 @@
       {
         "company_name": "Raajmarg Infra Investment Trust",
         "sector": "Industrials",
-        "instrument_type": "Infrastructure Investment Trust",
+        "instrument_type": "InvITs",
         "allocation_percentage": "0.01%"
       },
       {
@@ -1943,31 +1943,31 @@
       {
         "company_name": "GOI Sec 7.17 17/04/2030",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.00%"
       },
       {
         "company_name": "CENTRAL GOVERNMENT LOAN 30951 GOI 15DC51 6.99 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.00%"
       },
       {
         "company_name": "CENTRAL GOVERNMENT LOAN 29633 GOI 17DC50 6.67 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.00%"
       },
       {
         "company_name": "GOVERNMENT OF INDIA 33002 GOI 12JU63 7.25 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.00%"
       },
       {
         "company_name": "STATE DEVELOPMENT LOAN 34101 CHT 20MR34 7.47 FV RS 100",
         "sector": "Unspecified",
-        "instrument_type": "State Development Loan",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.00%"
       },
       {
@@ -1985,7 +1985,7 @@
       {
         "company_name": "GOVERNMENT OF INDIA 32584 GOI 06FB33 7.26 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.00%"
       },
       {
@@ -2050,15 +2050,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.21%",
-      "1w": "-0.57%",
-      "1m": "-0.48%",
-      "3m": "+6.05%",
-      "6m": "+3.26%",
-      "1y": "+0.69%",
-      "3y": "+8.92%",
-      "5y": "+15.28%",
-      "10y": "+14.31%"
+      "1d": "-0.32%",
+      "1w": "-0.52%",
+      "1m": "-0.79%",
+      "3m": "+5.96%",
+      "6m": "+3.22%",
+      "1y": "+1.06%",
+      "3y": "+8.45%",
+      "5y": "+15.11%",
+      "10y": "+14.38%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.54,
@@ -2077,7 +2077,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 5,
       "total_expense_ratio_incl_gst": "0.77%",
-      "expense_ratio_as_on": "24 Dec 2026",
+      "expense_ratio_as_on": "28 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -2089,14 +2089,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:30+00:00",
+      "fetched_at": "2026-12-30T19:55:08+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-balanced-advantage-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+6.95%",
-      "3Y": "+4.97%",
-      "5Y": "+11.47%",
-      "10Y": "+14.57%"
+      "1Y": "+7.22%",
+      "3Y": "+5.08%",
+      "5Y": "+11.51%",
+      "10Y": "+14.58%"
     }
   },
   {
@@ -2106,14 +2106,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Multi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹20.15",
-    "nav_date": "29 Dec '26",
+    "nav": "₹19.94",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.70%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹21,151.56 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+8.62%",
-      "one_day_return": "+0.39%"
+      "three_year_annualised_return": "+8.21%",
+      "one_day_return": "-0.09%"
     },
     "historical_returns": {
       "3_months_total_investment": "₹300",
@@ -2130,10 +2130,10 @@
       "3_years_return": "+7.08%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+8.6%",
-      "fund_return_5y": "+15.3%",
+      "fund_return_3y": "+8.2%",
+      "fund_return_5y": "+15.1%",
       "fund_return_10y": "--",
-      "fund_return_all": "+14.8%",
+      "fund_return_all": "+14.9%",
       "category_avg_3y": "+12.4%",
       "category_avg_5y": "+15.2%",
       "category_avg_10y": "--",
@@ -2219,7 +2219,7 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "1.42%"
       },
       {
@@ -2693,7 +2693,7 @@
       {
         "company_name": "Embassy Office Parks REIT",
         "sector": "Real Estate",
-        "instrument_type": "Real Estate Investment Trusts",
+        "instrument_type": "REITs",
         "allocation_percentage": "0.44%"
       },
       {
@@ -2801,7 +2801,7 @@
       {
         "company_name": "GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.23%"
       },
       {
@@ -2867,7 +2867,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.15%"
       }
     ],
@@ -2900,14 +2900,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.39%",
-      "1w": "-0.92%",
-      "1m": "-0.37%",
-      "3m": "+5.69%",
-      "6m": "+2.40%",
-      "1y": "-0.47%",
-      "3y": "+8.62%",
-      "5y": "+15.33%",
+      "1d": "-0.09%",
+      "1w": "-0.30%",
+      "1m": "-0.45%",
+      "3m": "+6.34%",
+      "6m": "+2.89%",
+      "1y": "+0.43%",
+      "3y": "+8.21%",
+      "5y": "+15.08%",
       "10y": "--"
     },
     "risk_ratios": {
@@ -2927,7 +2927,7 @@
       "launch_date": "10-Dec-2021",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "0.94%",
-      "expense_ratio_as_on": "24 Dec 2026",
+      "expense_ratio_as_on": "28 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -2939,13 +2939,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:31+00:00",
+      "fetched_at": "2026-12-30T19:55:07+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+7.57%",
-      "3Y": "+4.07%",
-      "5Y": "+12.11%"
+      "1Y": "+8.20%",
+      "3Y": "+4.30%",
+      "5Y": "+12.22%"
     }
   },
   {
@@ -2955,14 +2955,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Flexi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹2,425.94",
-    "nav_date": "29 Dec '26",
+    "nav": "₹2,412.57",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.56%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹1,24,983.04 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+14.82%",
-      "one_day_return": "+0.29%"
+      "three_year_annualised_return": "+14.13%",
+      "one_day_return": "-0.26%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -2979,8 +2979,8 @@
       "10_years_return": "+154.31%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+14.8%",
-      "fund_return_5y": "+18.9%",
+      "fund_return_3y": "+14.1%",
+      "fund_return_5y": "+18.6%",
       "fund_return_10y": "+17.5%",
       "fund_return_all": "+16.2%",
       "category_avg_3y": "+10.1%",
@@ -3104,7 +3104,7 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "1.52%"
       },
       {
@@ -3122,7 +3122,7 @@
       {
         "company_name": "Nexus Select Trust",
         "sector": "Industrials",
-        "instrument_type": "Real Estate Investment Trusts",
+        "instrument_type": "REITs",
         "allocation_percentage": "1.40%"
       },
       {
@@ -3290,7 +3290,7 @@
       {
         "company_name": "Embassy Office Parks REIT",
         "sector": "Real Estate",
-        "instrument_type": "Real Estate Investment Trusts",
+        "instrument_type": "REITs",
         "allocation_percentage": "0.48%"
       },
       {
@@ -3446,7 +3446,7 @@
       {
         "company_name": "GOVERNMENT OF INDIA 31719 GOI 20JU27 7.38 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.23%"
       },
       {
@@ -3518,13 +3518,13 @@
       {
         "company_name": "GOVERNMENT OF INDIA 33618 GOI 13NV30 7.32 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "7.37% GOI CG 23-10-2028",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.08%"
       },
       {
@@ -3560,7 +3560,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.11%"
       }
     ],
@@ -3593,15 +3593,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.29%",
-      "1w": "-0.63%",
-      "1m": "+0.91%",
-      "3m": "+11.52%",
-      "6m": "+9.81%",
-      "1y": "+7.01%",
-      "3y": "+14.82%",
-      "5y": "+18.86%",
-      "10y": "+17.47%"
+      "1d": "-0.26%",
+      "1w": "-0.35%",
+      "1m": "+0.65%",
+      "3m": "+11.66%",
+      "6m": "+10.17%",
+      "1y": "+7.60%",
+      "3y": "+14.13%",
+      "5y": "+18.59%",
+      "10y": "+17.52%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.82,
@@ -3620,7 +3620,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 5,
       "total_expense_ratio_incl_gst": "0.74%",
-      "expense_ratio_as_on": "24 Dec 2026",
+      "expense_ratio_as_on": "28 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -3632,14 +3632,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:30+00:00",
+      "fetched_at": "2026-12-30T19:55:07+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+18.74%",
-      "3Y": "+11.08%",
-      "5Y": "+16.57%",
-      "10Y": "+17.98%"
+      "1Y": "+18.96%",
+      "3Y": "+11.20%",
+      "5Y": "+16.62%",
+      "10Y": "+18.00%"
     }
   },
   {
@@ -3649,14 +3649,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Mid Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹230.96",
-    "nav_date": "29 Dec '26",
+    "nav": "₹230.11",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.59%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹1,09,847.79 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+13.38%",
-      "one_day_return": "+0.31%"
+      "three_year_annualised_return": "+12.94%",
+      "one_day_return": "-0.25%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -3673,8 +3673,8 @@
       "10_years_return": "+170.66%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+13.4%",
-      "fund_return_5y": "+19.3%",
+      "fund_return_3y": "+12.9%",
+      "fund_return_5y": "+19.0%",
       "fund_return_10y": "+18.3%",
       "fund_return_all": "+19.6%",
       "category_avg_3y": "+12.0%",
@@ -3690,7 +3690,7 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "6.04%"
       },
       {
@@ -4152,7 +4152,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.06%"
       }
     ],
@@ -4182,15 +4182,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.31%",
-      "1w": "-0.61%",
-      "1m": "-0.21%",
-      "3m": "+3.74%",
-      "6m": "+2.03%",
-      "1y": "+3.27%",
-      "3y": "+13.38%",
-      "5y": "+19.29%",
-      "10y": "+18.32%"
+      "1d": "-0.25%",
+      "1w": "-0.30%",
+      "1m": "-0.46%",
+      "3m": "+4.34%",
+      "6m": "+2.50%",
+      "1y": "+3.91%",
+      "3y": "+12.94%",
+      "5y": "+19.04%",
+      "10y": "+18.31%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.65,
@@ -4209,7 +4209,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
       "total_expense_ratio_incl_gst": "0.73%",
-      "expense_ratio_as_on": "24 Dec 2026",
+      "expense_ratio_as_on": "28 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -4221,14 +4221,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:31+00:00",
+      "fetched_at": "2026-12-30T19:55:08+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+7.18%",
-      "3Y": "+8.13%",
-      "5Y": "+16.52%",
-      "10Y": "+18.95%"
+      "1Y": "+7.65%",
+      "3Y": "+8.29%",
+      "5Y": "+16.57%",
+      "10Y": "+18.97%"
     }
   },
   {
@@ -4238,14 +4238,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Large Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹1,273.38",
-    "nav_date": "29 Dec '26",
+    "nav": "₹1,264.07",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.81%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹41,863.23 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+7.29%",
-      "one_day_return": "+0.47%"
+      "three_year_annualised_return": "+6.72%",
+      "one_day_return": "-0.39%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -4262,9 +4262,9 @@
       "10_years_return": "+96.58%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+7.3%",
-      "fund_return_5y": "+12.4%",
-      "fund_return_10y": "+13.6%",
+      "fund_return_3y": "+6.7%",
+      "fund_return_5y": "+12.2%",
+      "fund_return_10y": "+13.7%",
       "fund_return_all": "+13.1%",
       "category_avg_3y": "+8.9%",
       "category_avg_5y": "+11.0%",
@@ -4399,7 +4399,7 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "1.71%"
       },
       {
@@ -4537,7 +4537,7 @@
       {
         "company_name": "GOVERNMENT OF INDIA 36185 GOI 07JL40 6.68 FV RS 100",
         "sector": "Entities",
-        "instrument_type": "GOI Securities",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.45%"
       },
       {
@@ -4573,7 +4573,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.10%"
       }
     ],
@@ -4605,15 +4605,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.47%",
-      "1w": "-0.72%",
-      "1m": "-0.42%",
-      "3m": "+9.26%",
-      "6m": "+5.01%",
-      "1y": "-0.35%",
-      "3y": "+7.29%",
-      "5y": "+12.43%",
-      "10y": "+13.63%"
+      "1d": "-0.39%",
+      "1w": "-0.45%",
+      "1m": "-0.81%",
+      "3m": "+9.23%",
+      "6m": "+5.15%",
+      "1y": "+0.31%",
+      "3y": "+6.72%",
+      "5y": "+12.21%",
+      "10y": "+13.68%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.37,
@@ -4632,7 +4632,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
       "total_expense_ratio_incl_gst": "1.00%",
-      "expense_ratio_as_on": "24 Dec 2026",
+      "expense_ratio_as_on": "28 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -4644,14 +4644,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:30+00:00",
+      "fetched_at": "2026-12-30T19:55:07+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+9.51%",
-      "3Y": "+4.34%",
-      "5Y": "+9.85%",
-      "10Y": "+12.78%"
+      "1Y": "+10.27%",
+      "3Y": "+4.63%",
+      "5Y": "+10.00%",
+      "10Y": "+12.84%"
     }
   },
   {
@@ -4661,14 +4661,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Small Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹154.59",
-    "nav_date": "29 Dec '26",
+    "nav": "₹153.04",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.64%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹40,825.89 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+6.61%",
-      "one_day_return": "-0.09%"
+      "three_year_annualised_return": "+6.38%",
+      "one_day_return": "-0.23%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -4685,8 +4685,8 @@
       "10_years_return": "+142.94%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+6.6%",
-      "fund_return_5y": "+13.7%",
+      "fund_return_3y": "+6.4%",
+      "fund_return_5y": "+13.3%",
       "fund_return_10y": "+18.1%",
       "fund_return_all": "+17.7%",
       "category_avg_3y": "+11.8%",
@@ -4702,7 +4702,7 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "8.99%"
       },
       {
@@ -5236,7 +5236,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.08%"
       }
     ],
@@ -5266,15 +5266,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.09%",
-      "1w": "-0.32%",
-      "1m": "-0.33%",
-      "3m": "-1.47%",
-      "6m": "-1.98%",
-      "1y": "-2.25%",
-      "3y": "+6.61%",
-      "5y": "+13.67%",
-      "10y": "+18.07%"
+      "1d": "-0.23%",
+      "1w": "-0.33%",
+      "1m": "-0.55%",
+      "3m": "-0.87%",
+      "6m": "-1.38%",
+      "1y": "-1.72%",
+      "3y": "+6.38%",
+      "5y": "+13.35%",
+      "10y": "+18.08%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.2,
@@ -5293,7 +5293,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "0.78%",
-      "expense_ratio_as_on": "24 Dec 2026",
+      "expense_ratio_as_on": "28 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -5305,14 +5305,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:30+00:00",
+      "fetched_at": "2026-12-30T19:55:07+00:00",
       "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+1.84%",
-      "3Y": "+2.05%",
-      "5Y": "+10.75%",
-      "10Y": "+16.78%"
+      "1Y": "+1.63%",
+      "3Y": "+1.98%",
+      "5Y": "+10.67%",
+      "10Y": "+16.73%"
     }
   },
   {
@@ -5322,14 +5322,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Small Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹99.92",
-    "nav_date": "29 Dec '26",
+    "nav": "₹98.38",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.73%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹9,740.99 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+7.03%",
-      "one_day_return": "-0.39%"
+      "three_year_annualised_return": "+6.64%",
+      "one_day_return": "-0.22%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -5346,15 +5346,15 @@
       "10_years_return": "+148.03%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+7.0%",
-      "fund_return_5y": "+12.9%",
-      "fund_return_10y": "+16.7%",
+      "fund_return_3y": "+6.6%",
+      "fund_return_5y": "+12.8%",
+      "fund_return_10y": "+16.6%",
       "fund_return_all": "+16.1%",
       "category_avg_3y": "+11.8%",
       "category_avg_5y": "+15.8%",
       "category_avg_10y": "+18.8%",
       "category_avg_all": "+19.9%",
-      "rank_3y": "31",
+      "rank_3y": "34",
       "rank_5y": "22",
       "rank_10y": "8",
       "rank_all": "--"
@@ -5381,7 +5381,7 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "2.43%"
       },
       {
@@ -5747,7 +5747,7 @@
       {
         "company_name": "KAYNES TECHNOLOGY INDIA LTD^",
         "sector": "Technology",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "0.60%"
       },
       {
@@ -5891,7 +5891,7 @@
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.37%"
       },
       {
@@ -6035,7 +6035,7 @@
       {
         "company_name": "91 DAY T-BILL 28.01.27",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.13%"
       },
       {
@@ -6053,13 +6053,13 @@
       {
         "company_name": "\"GOVERNMENT OF INDIA 38016 091 DAYS TBILL 04FB27 FV RS 100\"",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.10%"
       },
       {
         "company_name": "TVS Holdings Ltd. (Non-convertible Preference Share) A**",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.05%"
       },
       {
@@ -6071,7 +6071,7 @@
       {
         "company_name": "364 Days T Bill 04-02-2027",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.03%"
       },
       {
@@ -6089,7 +6089,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.67%"
       }
     ],
@@ -6122,15 +6122,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.39%",
-      "1w": "-1.44%",
-      "1m": "-1.14%",
-      "3m": "-3.12%",
-      "6m": "-1.41%",
-      "1y": "+3.77%",
-      "3y": "+7.03%",
-      "5y": "+12.94%",
-      "10y": "+16.69%"
+      "1d": "-0.22%",
+      "1w": "-0.64%",
+      "1m": "-1.35%",
+      "3m": "-3.07%",
+      "6m": "-0.80%",
+      "1y": "+3.85%",
+      "3y": "+6.64%",
+      "5y": "+12.84%",
+      "10y": "+16.58%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.28,
@@ -6161,14 +6161,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:31+00:00",
+      "fetched_at": "2026-12-30T19:55:08+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+5.23%",
-      "3Y": "+3.78%",
-      "5Y": "+10.44%",
-      "10Y": "+17.03%"
+      "1Y": "+4.77%",
+      "3Y": "+3.62%",
+      "5Y": "+10.34%",
+      "10Y": "+16.99%"
     }
   },
   {
@@ -6178,14 +6178,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Mid Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹373.68",
-    "nav_date": "29 Dec '26",
+    "nav": "₹367.43",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.85%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹8,453.30 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+15.00%",
-      "one_day_return": "+0.26%"
+      "three_year_annualised_return": "+14.75%",
+      "one_day_return": "-0.26%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -6202,16 +6202,16 @@
       "10_years_return": "+158.13%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+15.0%",
+      "fund_return_3y": "+14.8%",
       "fund_return_5y": "+16.4%",
-      "fund_return_10y": "+17.3%",
+      "fund_return_10y": "+17.1%",
       "fund_return_all": "+18.6%",
       "category_avg_3y": "+12.0%",
       "category_avg_5y": "+15.5%",
       "category_avg_10y": "+17.5%",
       "category_avg_all": "+18.2%",
-      "rank_3y": "6",
-      "rank_5y": "8",
+      "rank_3y": "7",
+      "rank_5y": "9",
       "rank_10y": "10",
       "rank_all": "--"
     },
@@ -6327,7 +6327,7 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "1.91%"
       },
       {
@@ -6585,7 +6585,7 @@
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.25%"
       },
       {
@@ -6741,13 +6741,13 @@
       {
         "company_name": "SBI Cards & Payments Services Ltd Futures",
         "sector": "Financial",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "-0.16%"
       },
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.23%"
       }
     ],
@@ -6777,15 +6777,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.26%",
-      "1w": "-1.36%",
-      "1m": "-0.41%",
-      "3m": "+0.52%",
-      "6m": "-1.96%",
-      "1y": "+6.27%",
-      "3y": "+15.00%",
-      "5y": "+16.43%",
-      "10y": "+17.26%"
+      "1d": "-0.26%",
+      "1w": "-0.57%",
+      "1m": "-0.68%",
+      "3m": "+0.90%",
+      "6m": "-1.66%",
+      "1y": "+6.36%",
+      "3y": "+14.75%",
+      "5y": "+16.41%",
+      "10y": "+17.09%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.68,
@@ -6816,14 +6816,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:31+00:00",
+      "fetched_at": "2026-12-30T19:55:08+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-mid-cap-direct-plan-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+4.73%",
-      "3Y": "+9.89%",
-      "5Y": "+16.52%",
-      "10Y": "+17.95%"
+      "1Y": "+4.19%",
+      "3Y": "+9.69%",
+      "5Y": "+16.40%",
+      "10Y": "+17.90%"
     }
   },
   {
@@ -6833,14 +6833,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Large Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹123.77",
-    "nav_date": "29 Dec '26",
+    "nav": "₹122.66",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.72%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹83,737.79 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+8.66%",
-      "one_day_return": "+0.34%"
+      "three_year_annualised_return": "+8.59%",
+      "one_day_return": "-0.39%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -6857,17 +6857,17 @@
       "10_years_return": "+108.44%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+8.7%",
-      "fund_return_5y": "+12.3%",
-      "fund_return_10y": "+14.8%",
+      "fund_return_3y": "+8.6%",
+      "fund_return_5y": "+12.2%",
+      "fund_return_10y": "+14.6%",
       "fund_return_all": "+14.5%",
       "category_avg_3y": "+8.9%",
       "category_avg_5y": "+11.0%",
       "category_avg_10y": "+13.8%",
       "category_avg_all": "+13.0%",
-      "rank_3y": "27",
+      "rank_3y": "28",
       "rank_5y": "7",
-      "rank_10y": "6",
+      "rank_10y": "7",
       "rank_all": "--"
     },
     "holdings": [
@@ -6916,7 +6916,7 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "3.03%"
       },
       {
@@ -7288,7 +7288,7 @@
       {
         "company_name": "91 DTB  (17-DEC-2026)",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.25%"
       },
       {
@@ -7306,7 +7306,7 @@
       {
         "company_name": "GOVERNMENT OF INDIA 36814 364 DAYS TBILL 10DC26 FV RS 100",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.21%"
       },
       {
@@ -7324,19 +7324,19 @@
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.14%"
       },
       {
         "company_name": "91 DAY T-BILL 28.01.27",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.08%"
       },
       {
         "company_name": "Tata Steel Ltd Futures",
         "sector": "Materials",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "0.08%"
       },
       {
@@ -7348,19 +7348,19 @@
       {
         "company_name": "91 Days Treasury Bill 03-Dec-2026",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.07%"
       },
       {
         "company_name": "HDFC Life Insurance Co Ltd Futures",
         "sector": "Financial",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "0.07%"
       },
       {
         "company_name": "91 DTB  (24-DEC-2026)",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.06%"
       },
       {
@@ -7378,61 +7378,61 @@
       {
         "company_name": "91 Days Tbill (MD 31/12/2026)",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.03%"
       },
       {
         "company_name": "Tata Motors Ltd Futures",
         "sector": "Consumer Discretionary",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "0.01%"
       },
       {
         "company_name": "GOVERNMENT OF INDIA 37630 182 DAYS TBILL 31DC26 FV RS 100",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.01%"
       },
       {
         "company_name": "91 DAY T-BILL 07.01.27",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.01%"
       },
       {
         "company_name": "91 Days Tbill (MD 14/01/2027)",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.01%"
       },
       {
         "company_name": "GOVERNMENT OF INDIA 36940 364 DAYS TBILL 15JN27 FV RS 100",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.01%"
       },
       {
         "company_name": "91 DAYS TBILL RED 10-12-2026",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.01%"
       },
       {
         "company_name": "Interglobe Aviation Ltd Futures",
         "sector": "Industrials",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "-0.00%"
       },
       {
         "company_name": "Hindustan Unilever Ltd Futures",
         "sector": "Consumer Staples",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "-0.00%"
       },
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.01%"
       }
     ],
@@ -7464,15 +7464,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.34%",
-      "1w": "-0.94%",
-      "1m": "-1.11%",
-      "3m": "+9.15%",
-      "6m": "+3.81%",
-      "1y": "-1.84%",
-      "3y": "+8.66%",
-      "5y": "+12.28%",
-      "10y": "+14.78%"
+      "1d": "-0.39%",
+      "1w": "-0.83%",
+      "1m": "-1.49%",
+      "3m": "+9.30%",
+      "6m": "+4.09%",
+      "1y": "-1.93%",
+      "3y": "+8.59%",
+      "5y": "+12.20%",
+      "10y": "+14.62%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.49,
@@ -7503,14 +7503,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:31+00:00",
+      "fetched_at": "2026-12-30T19:55:08+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-large-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+8.02%",
-      "3Y": "+4.81%",
-      "5Y": "+10.73%",
-      "10Y": "+13.84%"
+      "1Y": "+7.20%",
+      "3Y": "+4.55%",
+      "5Y": "+10.56%",
+      "10Y": "+13.76%"
     }
   },
   {
@@ -7520,14 +7520,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Multi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹925.55",
-    "nav_date": "29 Dec '26",
+    "nav": "₹911.39",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.77%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹19,469.49 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+10.19%",
-      "one_day_return": "+0.09%"
+      "three_year_annualised_return": "+9.95%",
+      "one_day_return": "-0.40%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -7544,16 +7544,16 @@
       "10_years_return": "+123.64%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+10.2%",
-      "fund_return_5y": "+14.2%",
-      "fund_return_10y": "+15.3%",
-      "fund_return_all": "+15.5%",
+      "fund_return_3y": "+9.9%",
+      "fund_return_5y": "+14.1%",
+      "fund_return_10y": "+15.2%",
+      "fund_return_all": "+15.4%",
       "category_avg_3y": "+12.4%",
       "category_avg_5y": "+15.2%",
       "category_avg_10y": "--",
       "category_avg_all": "+19.0%",
       "rank_3y": "16",
-      "rank_5y": "6",
+      "rank_5y": "5",
       "rank_10y": "--",
       "rank_all": "--"
     },
@@ -7669,7 +7669,7 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "1.42%"
       },
       {
@@ -8035,7 +8035,7 @@
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.41%"
       },
       {
@@ -8593,13 +8593,13 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.00%"
       },
       {
         "company_name": "SBI Cards & Payments Services Ltd Futures",
         "sector": "Financial",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "-0.25%"
       }
     ],
@@ -8629,15 +8629,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.09%",
-      "1w": "-0.98%",
-      "1m": "-0.56%",
-      "3m": "-0.23%",
-      "6m": "-2.71%",
-      "1y": "+3.65%",
-      "3y": "+10.19%",
-      "5y": "+14.16%",
-      "10y": "+15.30%"
+      "1d": "-0.40%",
+      "1w": "-0.49%",
+      "1m": "-0.96%",
+      "3m": "-0.04%",
+      "6m": "-2.69%",
+      "1y": "+3.59%",
+      "3y": "+9.95%",
+      "5y": "+14.11%",
+      "10y": "+15.18%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.52,
@@ -8668,14 +8668,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:31+00:00",
+      "fetched_at": "2026-12-30T19:55:08+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-multi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+3.18%",
-      "3Y": "+5.40%",
-      "5Y": "+12.66%",
-      "10Y": "+15.28%"
+      "1Y": "+2.40%",
+      "3Y": "+5.12%",
+      "5Y": "+12.49%",
+      "10Y": "+15.20%"
     }
   },
   {
@@ -8685,14 +8685,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Flexi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹22.63",
-    "nav_date": "29 Dec '26",
+    "nav": "₹22.51",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.62%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹28,614.10 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+13.79%",
-      "one_day_return": "+0.22%"
+      "three_year_annualised_return": "+13.68%",
+      "one_day_return": "+0.09%"
     },
     "historical_returns": {
       "6_months_total_investment": "₹600",
@@ -8709,7 +8709,7 @@
       "5_years_return": "+47.92%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+13.8%",
+      "fund_return_3y": "+13.7%",
       "fund_return_5y": "+16.1%",
       "fund_return_10y": "--",
       "fund_return_all": "+16.1%",
@@ -8717,8 +8717,8 @@
       "category_avg_5y": "+12.1%",
       "category_avg_10y": "+15.0%",
       "category_avg_all": "+14.3%",
-      "rank_3y": "9",
-      "rank_5y": "4",
+      "rank_3y": "8",
+      "rank_5y": "2",
       "rank_10y": "--",
       "rank_all": "--"
     },
@@ -8762,7 +8762,7 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "3.28%"
       },
       {
@@ -9152,7 +9152,7 @@
       {
         "company_name": "91 DAY T-BILL 28.01.27",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.15%"
       },
       {
@@ -9164,7 +9164,7 @@
       {
         "company_name": "KAYNES TECHNOLOGY INDIA LTD^",
         "sector": "Technology",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "0.14%"
       },
       {
@@ -9182,19 +9182,19 @@
       {
         "company_name": "91 Days Tbill (MD 14/01/2027)",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "GOVERNMENT OF INDIA 37817 182 DAYS TBILL 04FB27 FV RS 100",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.09%"
       },
       {
         "company_name": "GOVERNMENT OF INDIA 37831 182 DAYS TBILL 11FB27 FV RS 100",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.09%"
       },
       {
@@ -9212,7 +9212,7 @@
       {
         "company_name": "\"GOVERNMENT OF INDIA 38016 091 DAYS TBILL 04FB27 FV RS 100\"",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.07%"
       },
       {
@@ -9230,7 +9230,7 @@
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.04%"
       },
       {
@@ -9242,43 +9242,43 @@
       {
         "company_name": "91 Days Tbill (MD 31/12/2026)",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.02%"
       },
       {
         "company_name": "364 Days T Bill 04-02-2027",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.02%"
       },
       {
         "company_name": "TVS Holdings Ltd. (Non-convertible Preference Share) A**",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.02%"
       },
       {
         "company_name": "GOVERNMENT OF INDIA 37630 182 DAYS TBILL 31DC26 FV RS 100",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.01%"
       },
       {
         "company_name": "91 DAY T-BILL 07.01.27",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.01%"
       },
       {
         "company_name": "GOVERNMENT OF INDIA 36940 364 DAYS TBILL 15JN27 FV RS 100",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.01%"
       },
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.35%"
       }
     ],
@@ -9308,14 +9308,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.22%",
-      "1w": "-1.05%",
-      "1m": "+0.00%",
-      "3m": "+7.41%",
-      "6m": "+8.29%",
-      "1y": "+8.60%",
-      "3y": "+13.79%",
-      "5y": "+16.07%",
+      "1d": "+0.09%",
+      "1w": "-0.22%",
+      "1m": "+0.09%",
+      "3m": "+7.81%",
+      "6m": "+9.43%",
+      "1y": "+9.32%",
+      "3y": "+13.68%",
+      "5y": "+16.09%",
       "10y": "--"
     },
     "risk_ratios": {
@@ -9347,13 +9347,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:31+00:00",
+      "fetched_at": "2026-12-30T19:55:08+00:00",
       "url": "https://groww.in/mutual-funds/icici-prudential-flexi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+18.17%",
-      "3Y": "+11.27%",
-      "5Y": "+15.57%"
+      "1Y": "+18.26%",
+      "3Y": "+11.31%",
+      "5Y": "+15.59%"
     }
   },
   {
@@ -9363,14 +9363,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Small Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹211.37",
-    "nav_date": "29 Dec '26",
+    "nav": "₹209.47",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.61%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹42,243.71 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+9.85%",
-      "one_day_return": "-0.06%"
+      "three_year_annualised_return": "+9.44%",
+      "one_day_return": "-0.33%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹6,000",
@@ -9387,16 +9387,16 @@
       "10_years_return": "+146.85%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+9.8%",
-      "fund_return_5y": "+13.2%",
-      "fund_return_10y": "+19.4%",
-      "fund_return_all": "+22.2%",
+      "fund_return_3y": "+9.4%",
+      "fund_return_5y": "+12.9%",
+      "fund_return_10y": "+19.2%",
+      "fund_return_all": "+22.1%",
       "category_avg_3y": "+11.8%",
       "category_avg_5y": "+15.8%",
       "category_avg_10y": "+18.8%",
       "category_avg_all": "+19.9%",
-      "rank_3y": "21",
-      "rank_5y": "18",
+      "rank_3y": "23",
+      "rank_5y": "20",
       "rank_10y": "3",
       "rank_all": "--"
     },
@@ -9404,13 +9404,13 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "14.63%"
       },
       {
         "company_name": "NIFTY Dec26",
         "sector": "Financial",
-        "instrument_type": "Index Derivatives",
+        "instrument_type": "Index F&O (Hedge)",
         "allocation_percentage": "6.84%"
       },
       {
@@ -9728,13 +9728,13 @@
       {
         "company_name": "91 Days Treasury Bill 03-Dec-2026",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.51%"
       },
       {
         "company_name": "** TREASURY BILL 182 DAYS (11/03/2027)",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.47%"
       },
       {
@@ -9770,25 +9770,25 @@
       {
         "company_name": "GOVERNMENT OF INDIA 37831 182 DAYS TBILL 11FB27 FV RS 100",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.35%"
       },
       {
         "company_name": "GOVERNMENT OF INDIA 37862 182 DAYS TBILL 26FB27 FV RS 100",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.33%"
       },
       {
         "company_name": "182 Days Tbill (MD 24/12/2026)",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.24%"
       },
       {
         "company_name": "GOVERNMENT OF INDIA 37630 182 DAYS TBILL 31DC26 FV RS 100",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.24%"
       },
       {
@@ -9800,7 +9800,7 @@
       {
         "company_name": "GOVERNMENT OF INDIA 37847 182 DAYS TBILL 18FB27 FV RS 100",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.20%"
       },
       {
@@ -9824,19 +9824,19 @@
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.14%"
       },
       {
         "company_name": "** TREASURY BILL 182 DAYS (04/03/2027)",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.13%"
       },
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-7.39%"
       }
     ],
@@ -9870,15 +9870,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.06%",
-      "1w": "-0.30%",
-      "1m": "+0.81%",
-      "3m": "+1.22%",
-      "6m": "+4.00%",
-      "1y": "+10.06%",
-      "3y": "+9.85%",
-      "5y": "+13.17%",
-      "10y": "+19.36%"
+      "1d": "-0.33%",
+      "1w": "+0.14%",
+      "1m": "+0.47%",
+      "3m": "+1.60%",
+      "6m": "+3.05%",
+      "1y": "+9.78%",
+      "3y": "+9.44%",
+      "5y": "+12.92%",
+      "10y": "+19.24%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.34,
@@ -9897,7 +9897,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "0.80%",
-      "expense_ratio_as_on": "27 Dec 2026",
+      "expense_ratio_as_on": "28 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -9909,14 +9909,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:31+00:00",
+      "fetched_at": "2026-12-30T19:55:09+00:00",
       "url": "https://groww.in/mutual-funds/sbi-small-midcap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+15.35%",
-      "3Y": "+6.75%",
-      "5Y": "+11.51%",
-      "10Y": "+17.28%"
+      "1Y": "+14.56%",
+      "3Y": "+6.52%",
+      "5Y": "+11.36%",
+      "10Y": "+17.21%"
     }
   },
   {
@@ -9926,14 +9926,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Mid Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹264.61",
-    "nav_date": "29 Dec '26",
+    "nav": "₹263.01",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.73%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹23,982.33 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+7.17%",
-      "one_day_return": "+0.50%"
+      "three_year_annualised_return": "+6.98%",
+      "one_day_return": "+0.09%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹6,000",
@@ -9950,9 +9950,9 @@
       "10_years_return": "+123.05%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+7.2%",
-      "fund_return_5y": "+11.8%",
-      "fund_return_10y": "+14.9%",
+      "fund_return_3y": "+7.0%",
+      "fund_return_5y": "+11.7%",
+      "fund_return_10y": "+14.8%",
       "fund_return_all": "+17.4%",
       "category_avg_3y": "+12.0%",
       "category_avg_5y": "+15.5%",
@@ -9967,7 +9967,7 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "3.59%"
       },
       {
@@ -10273,7 +10273,7 @@
       {
         "company_name": "\"GOVERNMENT OF INDIA 38046 091 DAYS TBILL 18FB27 FV RS 100\"",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.62%"
       },
       {
@@ -10303,13 +10303,13 @@
       {
         "company_name": "Net Receivables",
         "sector": "Unspecified",
-        "instrument_type": "Net Receivables",
+        "instrument_type": "Receivables (Due In)",
         "allocation_percentage": "0.21%"
       },
       {
         "company_name": "\"GOVERNMENT OF INDIA 11/11/2027 MATURING 364 DTB\"",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.12%"
       },
       {
@@ -10321,7 +10321,7 @@
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.10%"
       },
       {
@@ -10339,7 +10339,7 @@
       {
         "company_name": "JSW Energy Ltd. 29.12.2026",
         "sector": "Energy & Utilities",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "-0.09%"
       }
     ],
@@ -10371,15 +10371,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.50%",
-      "1w": "-0.68%",
-      "1m": "+0.21%",
-      "3m": "+0.18%",
-      "6m": "-2.80%",
-      "1y": "+0.44%",
-      "3y": "+7.17%",
-      "5y": "+11.80%",
-      "10y": "+14.87%"
+      "1d": "+0.09%",
+      "1w": "+0.30%",
+      "1m": "+0.30%",
+      "3m": "+1.45%",
+      "6m": "-2.35%",
+      "1y": "+0.63%",
+      "3y": "+6.98%",
+      "5y": "+11.74%",
+      "10y": "+14.76%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.28,
@@ -10398,7 +10398,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "1.02%",
-      "expense_ratio_as_on": "27 Dec 2026",
+      "expense_ratio_as_on": "28 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -10410,14 +10410,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:32+00:00",
+      "fetched_at": "2026-12-30T19:55:09+00:00",
       "url": "https://groww.in/mutual-funds/sbi-mid-cap-direct-plan-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+1.31%",
-      "3Y": "+2.71%",
-      "5Y": "+9.40%",
-      "10Y": "+15.31%"
+      "1Y": "+1.48%",
+      "3Y": "+2.77%",
+      "5Y": "+9.43%",
+      "10Y": "+15.32%"
     }
   },
   {
@@ -10427,14 +10427,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Large Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹108.15",
-    "nav_date": "29 Dec '26",
+    "nav": "₹107.09",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.68%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹58,228.20 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+8.27%",
-      "one_day_return": "+0.42%"
+      "three_year_annualised_return": "+8.13%",
+      "one_day_return": "-0.32%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹6,000",
@@ -10451,17 +10451,17 @@
       "10_years_return": "+94.52%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+8.3%",
-      "fund_return_5y": "+10.7%",
-      "fund_return_10y": "+13.6%",
+      "fund_return_3y": "+8.1%",
+      "fund_return_5y": "+10.6%",
+      "fund_return_10y": "+13.5%",
       "fund_return_all": "+14.2%",
       "category_avg_3y": "+8.9%",
       "category_avg_5y": "+11.0%",
       "category_avg_10y": "+13.8%",
       "category_avg_all": "+13.0%",
-      "rank_3y": "36",
-      "rank_5y": "26",
-      "rank_10y": "13",
+      "rank_3y": "35",
+      "rank_5y": "25",
+      "rank_10y": "12",
       "rank_all": "--"
     },
     "holdings": [
@@ -10642,7 +10642,7 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.94%"
       },
       {
@@ -10774,7 +10774,7 @@
       {
         "company_name": "Prestige Estates Projects Limited_29/12/2026",
         "sector": "Real Estate",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "0.15%"
       },
       {
@@ -10786,13 +10786,13 @@
       {
         "company_name": "** TREASURY BILL 182 DAYS (04/03/2027)",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.12%"
       },
       {
         "company_name": "91 Days Treasury Bill 03-Dec-2026",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.08%"
       },
       {
@@ -10810,7 +10810,7 @@
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.03%"
       },
       {
@@ -10834,7 +10834,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.24%"
       }
     ],
@@ -10866,15 +10866,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.42%",
-      "1w": "-0.55%",
-      "1m": "+0.07%",
-      "3m": "+8.70%",
-      "6m": "+3.11%",
-      "1y": "+1.88%",
-      "3y": "+8.27%",
-      "5y": "+10.70%",
-      "10y": "+13.62%"
+      "1d": "-0.32%",
+      "1w": "-0.38%",
+      "1m": "-0.25%",
+      "3m": "+8.63%",
+      "6m": "+3.39%",
+      "1y": "+1.72%",
+      "3y": "+8.13%",
+      "5y": "+10.64%",
+      "10y": "+13.46%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.44,
@@ -10893,7 +10893,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "0.85%",
-      "expense_ratio_as_on": "27 Dec 2026",
+      "expense_ratio_as_on": "28 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -10905,14 +10905,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:32+00:00",
+      "fetched_at": "2026-12-30T19:55:08+00:00",
       "url": "https://groww.in/mutual-funds/sbi-large-cap-direct-plan-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+10.03%",
-      "3Y": "+6.41%",
-      "5Y": "+10.07%",
-      "10Y": "+12.70%"
+      "1Y": "+9.33%",
+      "3Y": "+6.18%",
+      "5Y": "+9.93%",
+      "10Y": "+12.64%"
     }
   },
   {
@@ -10922,14 +10922,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Multi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹18.40",
-    "nav_date": "29 Dec '26",
+    "nav": "₹18.32",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.71%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹24,950.24 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+11.39%",
-      "one_day_return": "+0.34%"
+      "three_year_annualised_return": "+11.33%",
+      "one_day_return": "+0.00%"
     },
     "historical_returns": {
       "3_months_total_investment": "₹1,500",
@@ -10946,7 +10946,7 @@
       "3_years_return": "+10.37%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+11.4%",
+      "fund_return_3y": "+11.3%",
       "fund_return_5y": "--",
       "fund_return_10y": "--",
       "fund_return_all": "+13.5%",
@@ -11221,7 +11221,7 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "1.08%"
       },
       {
@@ -11347,7 +11347,7 @@
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.46%"
       },
       {
@@ -11389,13 +11389,13 @@
       {
         "company_name": "Muthoot Finance Ltd. 29.12.2026",
         "sector": "Financial",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "0.28%"
       },
       {
         "company_name": "Hyundai Motor India Ltd. 29.12.2026",
         "sector": "Consumer Discretionary",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "0.23%"
       },
       {
@@ -11413,7 +11413,7 @@
       {
         "company_name": "\"GOVERNMENT OF INDIA 11/11/2027 MATURING 364 DTB\"",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.08%"
       },
       {
@@ -11425,7 +11425,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.49%"
       }
     ],
@@ -11457,13 +11457,13 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.34%",
-      "1w": "-0.54%",
-      "1m": "+0.86%",
-      "3m": "+5.21%",
-      "6m": "+4.38%",
-      "1y": "+4.97%",
-      "3y": "+11.39%",
+      "1d": "+0.00%",
+      "1w": "+0.04%",
+      "1m": "+0.85%",
+      "3m": "+5.59%",
+      "6m": "+5.05%",
+      "1y": "+5.35%",
+      "3y": "+11.33%",
       "5y": "--",
       "10y": "--"
     },
@@ -11484,7 +11484,7 @@
       "launch_date": "08-Mar-2022",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "1.03%",
-      "expense_ratio_as_on": "27 Dec 2026",
+      "expense_ratio_as_on": "28 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -11496,12 +11496,12 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:32+00:00",
+      "fetched_at": "2026-12-30T19:55:08+00:00",
       "url": "https://groww.in/mutual-funds/sbi-multicap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+12.14%",
-      "3Y": "+7.22%"
+      "1Y": "+12.08%",
+      "3Y": "+7.20%"
     }
   },
   {
@@ -11511,14 +11511,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Flexi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹128.17",
-    "nav_date": "29 Dec '26",
+    "nav": "₹127.38",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.73%",
     "minimum_sip": "₹500",
     "fund_size_aum": "₹23,384.38 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+7.51%",
-      "one_day_return": "+0.30%"
+      "three_year_annualised_return": "+7.40%",
+      "one_day_return": "-0.21%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹6,000",
@@ -11535,10 +11535,10 @@
       "10_years_return": "+85.52%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+7.5%",
-      "fund_return_5y": "+9.6%",
-      "fund_return_10y": "+13.6%",
-      "fund_return_all": "+14.7%",
+      "fund_return_3y": "+7.4%",
+      "fund_return_5y": "+9.5%",
+      "fund_return_10y": "+13.4%",
+      "fund_return_all": "+14.6%",
       "category_avg_3y": "+10.1%",
       "category_avg_5y": "+12.1%",
       "category_avg_10y": "+15.0%",
@@ -11576,7 +11576,7 @@
       {
         "company_name": "Repo",
         "sector": "Unspecified",
-        "instrument_type": "Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "3.09%"
       },
       {
@@ -11858,7 +11858,7 @@
       {
         "company_name": "Bharat Electronics Ltd 29/12/2026",
         "sector": "Industrials",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "0.33%"
       },
       {
@@ -11870,7 +11870,7 @@
       {
         "company_name": "91 Days Treasury Bill 03-Dec-2026",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.24%"
       },
       {
@@ -11900,13 +11900,13 @@
       {
         "company_name": "\"GOVERNMENT OF INDIA 11/11/2027 MATURING 364 DTB\"",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.12%"
       },
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.02%"
       },
       {
@@ -11918,7 +11918,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.62%"
       }
     ],
@@ -11950,15 +11950,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.30%",
-      "1w": "-0.92%",
-      "1m": "+1.69%",
-      "3m": "+7.93%",
-      "6m": "+6.72%",
-      "1y": "+1.70%",
-      "3y": "+7.51%",
-      "5y": "+9.56%",
-      "10y": "+13.59%"
+      "1d": "-0.21%",
+      "1w": "-0.42%",
+      "1m": "+1.48%",
+      "3m": "+8.07%",
+      "6m": "+6.77%",
+      "1y": "+1.86%",
+      "3y": "+7.40%",
+      "5y": "+9.51%",
+      "10y": "+13.44%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.34,
@@ -11977,7 +11977,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "1.24%",
-      "expense_ratio_as_on": "27 Dec 2026",
+      "expense_ratio_as_on": "28 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -11989,14 +11989,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:32+00:00",
+      "fetched_at": "2026-12-30T19:55:08+00:00",
       "url": "https://groww.in/mutual-funds/sbi-flexicap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+12.54%",
-      "3Y": "+5.74%",
-      "5Y": "+9.25%",
-      "10Y": "+12.14%"
+      "1Y": "+12.03%",
+      "3Y": "+5.59%",
+      "5Y": "+9.15%",
+      "10Y": "+12.09%"
     }
   },
   {
@@ -12006,14 +12006,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Small Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹137.85",
-    "nav_date": "29 Dec '26",
+    "nav": "₹136.91",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.51%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹31,810.11 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+12.65%",
-      "one_day_return": "-0.22%"
+      "three_year_annualised_return": "+12.36%",
+      "one_day_return": "-0.31%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -12030,15 +12030,15 @@
       "10_years_return": "+183.35%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+12.7%",
-      "fund_return_5y": "+15.3%",
-      "fund_return_10y": "+20.3%",
+      "fund_return_3y": "+12.4%",
+      "fund_return_5y": "+15.1%",
+      "fund_return_10y": "+20.1%",
       "fund_return_all": "+22.2%",
       "category_avg_3y": "+11.8%",
       "category_avg_5y": "+15.8%",
       "category_avg_10y": "+18.8%",
       "category_avg_all": "+19.9%",
-      "rank_3y": "11",
+      "rank_3y": "12",
       "rank_5y": "11",
       "rank_10y": "2",
       "rank_all": "--"
@@ -12047,7 +12047,7 @@
       {
         "company_name": "Others CBLO",
         "sector": "Unspecified",
-        "instrument_type": "CBLO",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "6.15%"
       },
       {
@@ -12191,7 +12191,7 @@
       {
         "company_name": "CNX NIFTY-DEC2026",
         "sector": "Financial",
-        "instrument_type": "Index Derivatives",
+        "instrument_type": "Index F&O (Hedge)",
         "allocation_percentage": "1.17%"
       },
       {
@@ -12575,7 +12575,7 @@
       {
         "company_name": "GOVERNMENT OF INDIA 37817 182 DAYS TBILL 04FB27 FV RS 100",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.47%"
       },
       {
@@ -12839,7 +12839,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.64%"
       }
     ],
@@ -12874,15 +12874,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.22%",
-      "1w": "-0.47%",
-      "1m": "+1.44%",
-      "3m": "+3.11%",
-      "6m": "+6.32%",
-      "1y": "+13.32%",
-      "3y": "+12.65%",
-      "5y": "+15.31%",
-      "10y": "+20.27%"
+      "1d": "-0.31%",
+      "1w": "+0.02%",
+      "1m": "+1.12%",
+      "3m": "+3.19%",
+      "6m": "+6.28%",
+      "1y": "+13.87%",
+      "3y": "+12.36%",
+      "5y": "+15.14%",
+      "10y": "+20.13%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.5,
@@ -12901,7 +12901,7 @@
       "launch_date": "29-Nov-2013",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "0.69%",
-      "expense_ratio_as_on": "24 Dec 2026",
+      "expense_ratio_as_on": "28 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -12913,14 +12913,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:32+00:00",
+      "fetched_at": "2026-12-30T19:55:09+00:00",
       "url": "https://groww.in/mutual-funds/axis-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+19.67%",
-      "3Y": "+10.87%",
-      "5Y": "+15.23%",
-      "10Y": "+20.12%"
+      "1Y": "+18.89%",
+      "3Y": "+10.64%",
+      "5Y": "+15.08%",
+      "10Y": "+20.05%"
     }
   },
   {
@@ -12930,14 +12930,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Mid Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹148.36",
-    "nav_date": "29 Dec '26",
+    "nav": "₹147.81",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.51%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹36,266.16 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+14.95%",
-      "one_day_return": "+0.49%"
+      "three_year_annualised_return": "+14.61%",
+      "one_day_return": "-0.07%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -12954,17 +12954,17 @@
       "10_years_return": "+152.29%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+14.9%",
+      "fund_return_3y": "+14.6%",
       "fund_return_5y": "+14.0%",
-      "fund_return_10y": "+19.5%",
+      "fund_return_10y": "+19.3%",
       "fund_return_all": "+18.5%",
       "category_avg_3y": "+12.0%",
       "category_avg_5y": "+15.5%",
       "category_avg_10y": "+17.5%",
       "category_avg_all": "+18.2%",
-      "rank_3y": "7",
+      "rank_3y": "8",
       "rank_5y": "19",
-      "rank_10y": "2",
+      "rank_10y": "3",
       "rank_all": "--"
     },
     "holdings": [
@@ -12977,7 +12977,7 @@
       {
         "company_name": "Others CBLO",
         "sector": "Unspecified",
-        "instrument_type": "CBLO",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "3.60%"
       },
       {
@@ -13265,7 +13265,7 @@
       {
         "company_name": "Axis Money Market Fund Direct-Growth",
         "sector": "Unspecified",
-        "instrument_type": "Mutual Fund",
+        "instrument_type": "MF Units",
         "allocation_percentage": "0.87%"
       },
       {
@@ -13349,7 +13349,7 @@
       {
         "company_name": "CNX BANK INDEX-DEC2026",
         "sector": "Financial",
-        "instrument_type": "Index Derivatives",
+        "instrument_type": "Index F&O (Hedge)",
         "allocation_percentage": "0.56%"
       },
       {
@@ -13517,7 +13517,7 @@
       {
         "company_name": "Net Receivables",
         "sector": "Unspecified",
-        "instrument_type": "Net Receivables",
+        "instrument_type": "Receivables (Due In)",
         "allocation_percentage": "0.07%"
       }
     ],
@@ -13552,15 +13552,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.49%",
-      "1w": "-0.11%",
-      "1m": "+2.27%",
-      "3m": "+6.98%",
-      "6m": "+6.33%",
-      "1y": "+12.41%",
-      "3y": "+14.95%",
-      "5y": "+14.04%",
-      "10y": "+19.49%"
+      "1d": "-0.07%",
+      "1w": "+0.43%",
+      "1m": "+2.20%",
+      "3m": "+7.63%",
+      "6m": "+6.83%",
+      "1y": "+12.74%",
+      "3y": "+14.61%",
+      "5y": "+14.00%",
+      "10y": "+19.28%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.68,
@@ -13579,7 +13579,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "0.81%",
-      "expense_ratio_as_on": "24 Dec 2026",
+      "expense_ratio_as_on": "29 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -13591,14 +13591,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:32+00:00",
+      "fetched_at": "2026-12-30T19:55:09+00:00",
       "url": "https://groww.in/mutual-funds/axis-midcap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+18.11%",
-      "3Y": "+11.41%",
-      "5Y": "+15.48%",
-      "10Y": "+18.00%"
+      "1Y": "+17.85%",
+      "3Y": "+11.33%",
+      "5Y": "+15.44%",
+      "10Y": "+17.98%"
     }
   },
   {
@@ -13608,14 +13608,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Large Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹74.86",
-    "nav_date": "29 Dec '26",
+    "nav": "₹74.48",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.62%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹33,371.92 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+8.86%",
-      "one_day_return": "+0.48%"
+      "three_year_annualised_return": "+8.75%",
+      "one_day_return": "-0.11%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -13632,17 +13632,17 @@
       "10_years_return": "+86.21%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+8.9%",
-      "fund_return_5y": "+8.0%",
-      "fund_return_10y": "+14.8%",
+      "fund_return_3y": "+8.8%",
+      "fund_return_5y": "+7.9%",
+      "fund_return_10y": "+14.7%",
       "fund_return_all": "+13.8%",
       "category_avg_3y": "+8.9%",
       "category_avg_5y": "+11.0%",
       "category_avg_10y": "+13.8%",
       "category_avg_all": "+13.0%",
-      "rank_3y": "24",
-      "rank_5y": "60",
-      "rank_10y": "7",
+      "rank_3y": "25",
+      "rank_5y": "59",
+      "rank_10y": "6",
       "rank_all": "--"
     },
     "holdings": [
@@ -13679,7 +13679,7 @@
       {
         "company_name": "Others CBLO",
         "sector": "Unspecified",
-        "instrument_type": "CBLO",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "4.11%"
       },
       {
@@ -13817,7 +13817,7 @@
       {
         "company_name": "Axis Money Market Fund Direct-Growth",
         "sector": "Unspecified",
-        "instrument_type": "Mutual Fund",
+        "instrument_type": "MF Units",
         "allocation_percentage": "1.10%"
       },
       {
@@ -13871,7 +13871,7 @@
       {
         "company_name": "CNX BANK INDEX-DEC2026",
         "sector": "Financial",
-        "instrument_type": "Index Derivatives",
+        "instrument_type": "Index F&O (Hedge)",
         "allocation_percentage": "0.71%"
       },
       {
@@ -13955,7 +13955,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.55%"
       }
     ],
@@ -13989,15 +13989,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.48%",
-      "1w": "-0.49%",
-      "1m": "+0.33%",
-      "3m": "+11.92%",
-      "6m": "+8.94%",
-      "1y": "+4.77%",
-      "3y": "+8.86%",
-      "5y": "+7.95%",
-      "10y": "+14.77%"
+      "1d": "-0.11%",
+      "1w": "-0.20%",
+      "1m": "+0.23%",
+      "3m": "+12.50%",
+      "6m": "+9.44%",
+      "1y": "+5.08%",
+      "3y": "+8.75%",
+      "5y": "+7.94%",
+      "10y": "+14.66%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.46,
@@ -14016,7 +14016,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 2,
       "total_expense_ratio_incl_gst": "0.89%",
-      "expense_ratio_as_on": "24 Dec 2026",
+      "expense_ratio_as_on": "29 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -14028,14 +14028,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:32+00:00",
+      "fetched_at": "2026-12-30T19:55:09+00:00",
       "url": "https://groww.in/mutual-funds/axis-large-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+17.62%",
-      "3Y": "+7.46%",
-      "5Y": "+9.74%",
-      "10Y": "+11.95%"
+      "1Y": "+17.30%",
+      "3Y": "+7.38%",
+      "5Y": "+9.69%",
+      "10Y": "+11.92%"
     }
   },
   {
@@ -14045,14 +14045,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Multi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹22.40",
-    "nav_date": "29 Dec '26",
+    "nav": "₹22.28",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.55%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹14,021.18 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+17.40%",
-      "one_day_return": "+0.04%"
+      "three_year_annualised_return": "+17.22%",
+      "one_day_return": "-0.09%"
     },
     "historical_returns": {
       "3_months_total_investment": "₹300",
@@ -14069,7 +14069,7 @@
       "3_years_return": "+22.36%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+17.4%",
+      "fund_return_3y": "+17.2%",
       "fund_return_5y": "+17.4%",
       "fund_return_10y": "--",
       "fund_return_all": "+17.4%",
@@ -14078,7 +14078,7 @@
       "category_avg_10y": "--",
       "category_avg_all": "+19.0%",
       "rank_3y": "1",
-      "rank_5y": "2",
+      "rank_5y": "1",
       "rank_10y": "--",
       "rank_all": "--"
     },
@@ -14110,7 +14110,7 @@
       {
         "company_name": "Others CBLO",
         "sector": "Unspecified",
-        "instrument_type": "CBLO",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "2.51%"
       },
       {
@@ -14656,7 +14656,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.29%"
       }
     ],
@@ -14690,14 +14690,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.04%",
-      "1w": "-0.44%",
-      "1m": "+2.94%",
-      "3m": "+9.79%",
-      "6m": "+14.39%",
-      "1y": "+17.83%",
-      "3y": "+17.40%",
-      "5y": "+17.40%",
+      "1d": "-0.09%",
+      "1w": "+0.04%",
+      "1m": "+2.85%",
+      "3m": "+9.91%",
+      "6m": "+14.40%",
+      "1y": "+18.46%",
+      "3y": "+17.22%",
+      "5y": "+17.38%",
       "10y": "--"
     },
     "risk_ratios": {
@@ -14717,7 +14717,7 @@
       "launch_date": "17-Dec-2021",
       "groww_rating": 5,
       "total_expense_ratio_incl_gst": "0.89%",
-      "expense_ratio_as_on": "24 Dec 2026",
+      "expense_ratio_as_on": "29 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -14729,13 +14729,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:32+00:00",
+      "fetched_at": "2026-12-30T19:55:09+00:00",
       "url": "https://groww.in/mutual-funds/axis-multicap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+29.62%",
-      "3Y": "+15.30%",
-      "5Y": "+19.52%"
+      "1Y": "+29.24%",
+      "3Y": "+15.21%",
+      "5Y": "+19.47%"
     }
   },
   {
@@ -14745,14 +14745,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Flexi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹33.15",
-    "nav_date": "29 Dec '26",
+    "nav": "₹33.08",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.62%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹14,359.02 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+12.82%",
-      "one_day_return": "+0.42%"
+      "three_year_annualised_return": "+12.49%",
+      "one_day_return": "-0.45%"
     },
     "historical_returns": {
       "6_months_total_investment": "₹600",
@@ -14769,15 +14769,15 @@
       "5_years_return": "+35.92%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+12.8%",
-      "fund_return_5y": "+10.2%",
+      "fund_return_3y": "+12.5%",
+      "fund_return_5y": "+10.1%",
       "fund_return_10y": "--",
       "fund_return_all": "+14.1%",
       "category_avg_3y": "+10.1%",
       "category_avg_5y": "+12.1%",
       "category_avg_10y": "+15.0%",
       "category_avg_all": "+14.3%",
-      "rank_3y": "11",
+      "rank_3y": "13",
       "rank_5y": "25",
       "rank_10y": "--",
       "rank_all": "--"
@@ -14810,7 +14810,7 @@
       {
         "company_name": "Others CBLO",
         "sector": "Unspecified",
-        "instrument_type": "CBLO",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "4.07%"
       },
       {
@@ -14846,7 +14846,7 @@
       {
         "company_name": "91 Days Tbill (MD 31/12/2026)",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "2.70%"
       },
       {
@@ -14930,7 +14930,7 @@
       {
         "company_name": "Net Receivables",
         "sector": "Unspecified",
-        "instrument_type": "Net Receivables",
+        "instrument_type": "Receivables (Due In)",
         "allocation_percentage": "1.35%"
       },
       {
@@ -15233,14 +15233,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.42%",
-      "1w": "-0.12%",
-      "1m": "+2.40%",
-      "3m": "+8.79%",
-      "6m": "+9.50%",
-      "1y": "+12.73%",
-      "3y": "+12.82%",
-      "5y": "+10.16%",
+      "1d": "-0.45%",
+      "1w": "+0.03%",
+      "1m": "+1.94%",
+      "3m": "+8.48%",
+      "6m": "+9.15%",
+      "1y": "+12.83%",
+      "3y": "+12.49%",
+      "5y": "+10.06%",
       "10y": "--"
     },
     "risk_ratios": {
@@ -15260,7 +15260,7 @@
       "launch_date": "20-Nov-2017",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "0.84%",
-      "expense_ratio_as_on": "24 Dec 2026",
+      "expense_ratio_as_on": "28 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -15272,13 +15272,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:33+00:00",
+      "fetched_at": "2026-12-30T19:55:09+00:00",
       "url": "https://groww.in/mutual-funds/axis-flexi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+22.92%",
-      "3Y": "+11.31%",
-      "5Y": "+13.25%"
+      "1Y": "+21.80%",
+      "3Y": "+10.98%",
+      "5Y": "+13.06%"
     }
   },
   {
@@ -15288,14 +15288,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Small Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹55.47",
-    "nav_date": "29 Dec '26",
+    "nav": "₹54.66",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.43%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹38,707.51 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+17.00%",
-      "one_day_return": "-0.16%"
+      "three_year_annualised_return": "+16.57%",
+      "one_day_return": "-0.55%"
     },
     "historical_returns": {
       "6_months_total_investment": "₹600",
@@ -15312,15 +15312,15 @@
       "5_years_return": "+68.37%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+17.0%",
-      "fund_return_5y": "+19.5%",
+      "fund_return_3y": "+16.6%",
+      "fund_return_5y": "+19.1%",
       "fund_return_10y": "--",
-      "fund_return_all": "+28.6%",
+      "fund_return_all": "+28.4%",
       "category_avg_3y": "+11.8%",
       "category_avg_5y": "+15.8%",
       "category_avg_10y": "+18.8%",
       "category_avg_all": "+19.9%",
-      "rank_3y": "3",
+      "rank_3y": "4",
       "rank_5y": "3",
       "rank_10y": "--",
       "rank_all": "--"
@@ -15329,7 +15329,7 @@
       {
         "company_name": "Reverse Repo",
         "sector": "Unspecified",
-        "instrument_type": "Reverse Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "9.06%"
       },
       {
@@ -15659,7 +15659,7 @@
       {
         "company_name": "Knowledge Realty Trust",
         "sector": "Real Estate",
-        "instrument_type": "Real Estate Investment Trusts",
+        "instrument_type": "REITs",
         "allocation_percentage": "0.47%"
       },
       {
@@ -16403,7 +16403,7 @@
       {
         "company_name": "Bagmane Prime Office REIT",
         "sector": "Real Estate",
-        "instrument_type": "Real Estate Investment Trusts",
+        "instrument_type": "REITs",
         "allocation_percentage": "0.12%"
       },
       {
@@ -16691,13 +16691,13 @@
       {
         "company_name": "Others Mrgn Money",
         "sector": "Unspecified",
-        "instrument_type": "Margin Money",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.05%"
       },
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.05%"
       },
       {
@@ -16871,7 +16871,7 @@
       {
         "company_name": "TVS Holdings Ltd. (Non-convertible Preference Share) A**",
         "sector": "Financial",
-        "instrument_type": "Non Convertible Debenture",
+        "instrument_type": "Debt",
         "allocation_percentage": "0.02%"
       },
       {
@@ -16949,7 +16949,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.48%"
       }
     ],
@@ -16983,14 +16983,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "-0.16%",
-      "1w": "-1.13%",
-      "1m": "-1.13%",
-      "3m": "-1.76%",
-      "6m": "+2.22%",
-      "1y": "+9.48%",
-      "3y": "+17.00%",
-      "5y": "+19.50%",
+      "1d": "-0.55%",
+      "1w": "-0.70%",
+      "1m": "-1.67%",
+      "3m": "-2.10%",
+      "6m": "+2.06%",
+      "1y": "+9.80%",
+      "3y": "+16.57%",
+      "5y": "+19.05%",
       "10y": "--"
     },
     "risk_ratios": {
@@ -17010,7 +17010,7 @@
       "launch_date": "25-Feb-2020",
       "groww_rating": 5,
       "total_expense_ratio_incl_gst": "0.69%",
-      "expense_ratio_as_on": "28 Dec 2026",
+      "expense_ratio_as_on": "29 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -17022,13 +17022,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:33+00:00",
+      "fetched_at": "2026-12-30T19:55:09+00:00",
       "url": "https://groww.in/mutual-funds/bandhan-small-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+11.45%",
-      "3Y": "+10.41%",
-      "5Y": "+20.17%"
+      "1Y": "+10.27%",
+      "3Y": "+10.01%",
+      "5Y": "+19.93%"
     }
   },
   {
@@ -17038,14 +17038,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Mid Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹20.95",
-    "nav_date": "29 Dec '26",
+    "nav": "₹20.89",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.54%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹2,805.56 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+15.06%",
-      "one_day_return": "+0.36%"
+      "three_year_annualised_return": "+14.83%",
+      "one_day_return": "+0.02%"
     },
     "historical_returns": {
       "3_months_total_investment": "₹300",
@@ -17062,7 +17062,7 @@
       "3_years_return": "+18.28%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+15.1%",
+      "fund_return_3y": "+14.8%",
       "fund_return_5y": "--",
       "fund_return_10y": "--",
       "fund_return_all": "+18.5%",
@@ -17070,7 +17070,7 @@
       "category_avg_5y": "+15.5%",
       "category_avg_10y": "+17.5%",
       "category_avg_all": "+18.2%",
-      "rank_3y": "5",
+      "rank_3y": "6",
       "rank_5y": "--",
       "rank_10y": "--",
       "rank_all": "--"
@@ -17079,7 +17079,7 @@
       {
         "company_name": "Reverse Repo",
         "sector": "Unspecified",
-        "instrument_type": "Reverse Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "4.38%"
       },
       {
@@ -17595,7 +17595,7 @@
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.07%"
       },
       {
@@ -17607,7 +17607,7 @@
       {
         "company_name": "Others Mrgn Money",
         "sector": "Unspecified",
-        "instrument_type": "Margin Money",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.02%"
       },
       {
@@ -17619,7 +17619,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.20%"
       }
     ],
@@ -17652,13 +17652,13 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.36%",
-      "1w": "-0.21%",
-      "1m": "+1.94%",
-      "3m": "+5.18%",
-      "6m": "+6.61%",
-      "1y": "+14.47%",
-      "3y": "+15.06%",
+      "1d": "+0.02%",
+      "1w": "+0.51%",
+      "1m": "+1.96%",
+      "3m": "+5.64%",
+      "6m": "+7.24%",
+      "1y": "+15.15%",
+      "3y": "+14.83%",
       "5y": "--",
       "10y": "--"
     },
@@ -17691,11 +17691,11 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:33+00:00",
+      "fetched_at": "2026-12-30T19:55:10+00:00",
       "url": "https://groww.in/mutual-funds/bandhan-mid-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+20.85%",
+      "1Y": "+20.78%",
       "3Y": "+12.25%"
     }
   },
@@ -17706,14 +17706,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Large Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹97.50",
-    "nav_date": "29 Dec '26",
+    "nav": "₹96.99",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.75%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹2,473.86 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+11.41%",
-      "one_day_return": "+0.44%"
+      "three_year_annualised_return": "+11.37%",
+      "one_day_return": "-0.16%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,200",
@@ -17732,8 +17732,8 @@
     "annualised_returns": {
       "fund_return_3y": "+11.4%",
       "fund_return_5y": "+12.1%",
-      "fund_return_10y": "+14.8%",
-      "fund_return_all": "+13.2%",
+      "fund_return_10y": "+14.7%",
+      "fund_return_all": "+13.1%",
       "category_avg_3y": "+8.9%",
       "category_avg_5y": "+11.0%",
       "category_avg_10y": "+13.8%",
@@ -18125,7 +18125,7 @@
       {
         "company_name": "Reverse Repo",
         "sector": "Unspecified",
-        "instrument_type": "Reverse Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.39%"
       },
       {
@@ -18185,13 +18185,13 @@
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.08%"
       },
       {
         "company_name": "Others Mrgn Money",
         "sector": "Unspecified",
-        "instrument_type": "Margin Money",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.00%"
       },
       {
@@ -18203,7 +18203,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.35%"
       }
     ],
@@ -18234,15 +18234,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.44%",
-      "1w": "-0.41%",
-      "1m": "+0.50%",
-      "3m": "+11.91%",
-      "6m": "+9.38%",
-      "1y": "+5.69%",
-      "3y": "+11.41%",
-      "5y": "+12.12%",
-      "10y": "+14.82%"
+      "1d": "-0.16%",
+      "1w": "-0.10%",
+      "1m": "+0.34%",
+      "3m": "+11.93%",
+      "6m": "+9.65%",
+      "1y": "+5.96%",
+      "3y": "+11.37%",
+      "5y": "+12.10%",
+      "10y": "+14.70%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.62,
@@ -18261,7 +18261,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 4,
       "total_expense_ratio_incl_gst": "1.07%",
-      "expense_ratio_as_on": "23 Dec 2026",
+      "expense_ratio_as_on": "28 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -18273,14 +18273,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:33+00:00",
+      "fetched_at": "2026-12-30T19:55:09+00:00",
       "url": "https://groww.in/mutual-funds/idfc-equity-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+17.68%",
-      "3Y": "+9.35%",
-      "5Y": "+13.11%",
-      "10Y": "+14.12%"
+      "1Y": "+17.25%",
+      "3Y": "+9.23%",
+      "5Y": "+13.03%",
+      "10Y": "+14.09%"
     }
   },
   {
@@ -18290,14 +18290,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Multi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹18.96",
-    "nav_date": "29 Dec '26",
+    "nav": "₹18.77",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.57%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹3,184.44 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+9.65%",
-      "one_day_return": "+0.37%"
+      "three_year_annualised_return": "+9.44%",
+      "one_day_return": "-0.18%"
     },
     "historical_returns": {
       "3_months_total_investment": "₹300",
@@ -18314,16 +18314,16 @@
       "3_years_return": "+11.22%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+9.7%",
-      "fund_return_5y": "+13.7%",
+      "fund_return_3y": "+9.4%",
+      "fund_return_5y": "+13.6%",
       "fund_return_10y": "--",
-      "fund_return_all": "+13.5%",
+      "fund_return_all": "+13.4%",
       "category_avg_3y": "+12.4%",
       "category_avg_5y": "+15.2%",
       "category_avg_10y": "--",
       "category_avg_all": "+19.0%",
       "rank_3y": "18",
-      "rank_5y": "7",
+      "rank_5y": "6",
       "rank_10y": "--",
       "rank_all": "--"
     },
@@ -18391,7 +18391,7 @@
       {
         "company_name": "Reverse Repo",
         "sector": "Unspecified",
-        "instrument_type": "Reverse Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "1.82%"
       },
       {
@@ -18925,13 +18925,13 @@
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.06%"
       },
       {
         "company_name": "Others Mrgn Money",
         "sector": "Unspecified",
-        "instrument_type": "Margin Money",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.01%"
       },
       {
@@ -18943,7 +18943,7 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.24%"
       }
     ],
@@ -18976,14 +18976,14 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.37%",
-      "1w": "-0.91%",
-      "1m": "-1.62%",
-      "3m": "+4.34%",
-      "6m": "+1.49%",
-      "1y": "+2.33%",
-      "3y": "+9.65%",
-      "5y": "+13.66%",
+      "1d": "-0.18%",
+      "1w": "-0.47%",
+      "1m": "-1.79%",
+      "3m": "+4.83%",
+      "6m": "+1.96%",
+      "1y": "+2.56%",
+      "3y": "+9.44%",
+      "5y": "+13.58%",
       "10y": "--"
     },
     "risk_ratios": {
@@ -19003,7 +19003,7 @@
       "launch_date": "02-Dec-2021",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "0.94%",
-      "expense_ratio_as_on": "28 Dec 2026",
+      "expense_ratio_as_on": "29 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -19015,13 +19015,13 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:33+00:00",
+      "fetched_at": "2026-12-30T19:55:10+00:00",
       "url": "https://groww.in/mutual-funds/bandhan-multi-cap-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+8.06%",
-      "3Y": "+5.79%",
-      "5Y": "+11.96%"
+      "1Y": "+7.66%",
+      "3Y": "+5.66%",
+      "5Y": "+11.87%"
     }
   },
   {
@@ -19031,14 +19031,14 @@
     "fund_category": "Equity",
     "fund_sub_category": "Flexi Cap",
     "risk_level": "Very High Risk",
-    "nav": "₹240.27",
-    "nav_date": "29 Dec '26",
+    "nav": "₹237.87",
+    "nav_date": "30 Dec '26",
     "expense_ratio": "0.99%",
     "minimum_sip": "₹100",
     "fund_size_aum": "₹7,985.70 Cr",
     "performance_metrics": {
-      "three_year_annualised_return": "+9.22%",
-      "one_day_return": "+0.31%"
+      "three_year_annualised_return": "+8.98%",
+      "one_day_return": "-0.31%"
     },
     "historical_returns": {
       "1_year_total_investment": "₹1,000",
@@ -19055,10 +19055,10 @@
       "10_years_return": "+228.80%"
     },
     "annualised_returns": {
-      "fund_return_3y": "+9.2%",
-      "fund_return_5y": "+10.2%",
-      "fund_return_10y": "+12.8%",
-      "fund_return_all": "+13.6%",
+      "fund_return_3y": "+9.0%",
+      "fund_return_5y": "+10.3%",
+      "fund_return_10y": "+12.7%",
+      "fund_return_all": "+13.5%",
       "category_avg_3y": "+10.1%",
       "category_avg_5y": "+12.1%",
       "category_avg_10y": "+15.0%",
@@ -19096,7 +19096,7 @@
       {
         "company_name": "Reverse Repo",
         "sector": "Unspecified",
-        "instrument_type": "Reverse Repo",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "3.75%"
       },
       {
@@ -19336,7 +19336,7 @@
       {
         "company_name": "364 Days T Bill 04-02-2027",
         "sector": "Financial",
-        "instrument_type": "Treasury Bills",
+        "instrument_type": "Govt. Bond",
         "allocation_percentage": "0.62%"
       },
       {
@@ -19348,7 +19348,7 @@
       {
         "company_name": "Cash Margin",
         "sector": "Unspecified",
-        "instrument_type": "Cash Margin",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.57%"
       },
       {
@@ -19510,7 +19510,7 @@
       {
         "company_name": "Others Mrgn Money",
         "sector": "Unspecified",
-        "instrument_type": "Margin Money",
+        "instrument_type": "Margin (Deposit)",
         "allocation_percentage": "0.02%"
       },
       {
@@ -19528,13 +19528,13 @@
       {
         "company_name": "Net Payables",
         "sector": "Unspecified",
-        "instrument_type": "Net Payables",
+        "instrument_type": "Payables (Due Out)",
         "allocation_percentage": "-0.16%"
       },
       {
         "company_name": "Titan Company Ltd.-DEC2026",
         "sector": "Consumer Discretionary",
-        "instrument_type": "Futures",
+        "instrument_type": "Futures (Price Lock)",
         "allocation_percentage": "-0.42%"
       }
     ],
@@ -19565,15 +19565,15 @@
       "tax_implication": "Tax implicationIf you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
     },
     "trailing_returns": {
-      "1d": "+0.31%",
-      "1w": "-0.86%",
-      "1m": "-1.51%",
-      "3m": "+8.40%",
-      "6m": "+4.81%",
-      "1y": "+2.15%",
-      "3y": "+9.22%",
-      "5y": "+10.25%",
-      "10y": "+12.85%"
+      "1d": "-0.31%",
+      "1w": "-0.68%",
+      "1m": "-1.82%",
+      "3m": "+8.59%",
+      "6m": "+4.88%",
+      "1y": "+2.16%",
+      "3y": "+8.98%",
+      "5y": "+10.26%",
+      "10y": "+12.68%"
     },
     "risk_ratios": {
       "sharpe_ratio": 0.51,
@@ -19592,7 +19592,7 @@
       "launch_date": "01-Jan-2013",
       "groww_rating": 3,
       "total_expense_ratio_incl_gst": "1.52%",
-      "expense_ratio_as_on": "27 Dec 2026",
+      "expense_ratio_as_on": "29 Dec 2026",
       "lock_in": {
         "years": null,
         "months": null,
@@ -19604,14 +19604,14 @@
     },
     "snapshot_meta": {
       "source": "groww_live",
-      "fetched_at": "2026-12-29T20:29:33+00:00",
+      "fetched_at": "2026-12-30T19:55:10+00:00",
       "url": "https://groww.in/mutual-funds/idfc-premier-equity-fund-direct-growth"
     },
     "sip_returns_xirr": {
-      "1Y": "+10.83%",
-      "3Y": "+6.57%",
-      "5Y": "+10.79%",
-      "10Y": "+12.20%"
+      "1Y": "+10.14%",
+      "3Y": "+6.34%",
+      "5Y": "+10.65%",
+      "10Y": "+12.14%"
     }
   }
 ]
